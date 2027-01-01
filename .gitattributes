@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.bin -text
+translation-work/docs/Genesis-FR.txt -text
+EN/** -text
+PTBR/** -text

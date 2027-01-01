@@ -1,0 +1,147 @@
+{
+  "esm": {
+    "ACTI": "ATTX",
+    "ALCH": "DNAM",
+    "AMMO": "ONAM",
+    "BOOK": "ENAM FNAM",
+    "BPTD": "BPTN",
+    "FLOR": "ATTX",
+    "FURN": "ATTX",
+    "GPOF": "NNAM DNAM VOVS RESN",
+    "GPOG": "NNAM",
+    "INFO": "NAM1 RNAM",
+    "INNR": "WNAM",
+    "IRES": "NNAM",
+    "LVLI": "ONAM",
+    "MESG": "NNAM ITXT",
+    "MGEF": "DNAM",
+    "MISC": "NNAM",
+    "NPC_": "SHRT LNAM ATTX",
+    "PERK": "DNAM EPF2",
+    "PNDT": "ANAM",
+    "QUST": "CNAM NNAM QMSU QMDT QMDP QMDS",
+    "RACE": "FMRN FDSL SNAM",
+    "REFR": "UNAM",
+    "STDT": "ANAM",
+    "STMP": "CNAM",
+    "TMLM": "INAM BTXT ITXT UNAM ISTX"
+  },
+  "pex": {
+    "Scripts/EAA_BSQModScript.pex": [
+      86,
+      87,
+      88,
+      89,
+      90,
+      94,
+      99,
+      100,
+      101,
+      102,
+      103,
+      107,
+      108,
+      109,
+      110,
+      111,
+      170,
+      181
+    ],
+    "Scripts/EAA_BSQScanTester.pex": [
+      66,
+      72,
+      75
+    ],
+    "Scripts/EAA_BSQUtility.pex": [
+      91,
+      96,
+      97,
+      104
+    ],
+    "Scripts/ESOWNSHIPScript.pex": [
+      24
+    ],
+    "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans0_010021D5.pex": [
+      20,
+      30,
+      44
+    ],
+    "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans0_010021D6.pex": [
+      20,
+      30,
+      44
+    ],
+    "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000011.pex": [
+      20,
+      35,
+      39
+    ],
+    "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000012.pex": [
+      20,
+      35,
+      46
+    ],
+    "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000013.pex": [
+      20,
+      35,
+      40
+    ],
+    "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000014.pex": [
+      20,
+      35,
+      43
+    ],
+    "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000015.pex": [
+      20,
+      35,
+      46
+    ],
+    "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__0100218D.pex": [
+      20,
+      35,
+      39
+    ],
+    "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__0100218E.pex": [
+      20,
+      35,
+      40
+    ],
+    "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01_00341FCD.pex": [
+      20,
+      30,
+      44
+    ],
+    "Scripts/Fragments/Quests/QF__0100217E.pex": [
+      28,
+      41,
+      51
+    ],
+    "Scripts/Fragments/Quests/QF__0100217F.pex": [
+      20,
+      30,
+      44
+    ],
+    "Scripts/Huttslayer.pex": [
+      22,
+      25
+    ],
+    "Scripts/JBC_LossLedger.pex": [
+      109,
+      110,
+      111
+    ],
+    "Scripts/JBC_SmuggleJob.pex": [
+      107,
+      108,
+      117,
+      126,
+      133,
+      134,
+      185
+    ],
+    "Scripts/Oola.pex": [
+      22,
+      25
+    ]
+  }
+}

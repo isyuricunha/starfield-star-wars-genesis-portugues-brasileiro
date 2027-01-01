@@ -1,0 +1,90 @@
+﻿=====================================================================
+ GENESIS FR — Traduction française intégrale de Star Wars Genesis
+ Version 1.4.0 (21/12/2026) — pour Star Wars Genesis 8.8.5
+=====================================================================
+
+PRÉREQUIS
+  - Star Wars Genesis 8.8.5 installé via Wabbajack
+  - Starfield configuré en ANGLAIS dans Steam (obligatoire : la
+    traduction vit dans les fichiers _en que la modlist charge)
+
+INSTALLATION (Mod Organizer 2)
+  1. Installer l'archive comme un mod MO2 normal
+  2. Placer « Genesis FR » en PRIORITÉ MAXIMALE (tout en bas de la
+     liste des mods, pour gagner tous les conflits de fichiers)
+  3. Aucun changement d'ordre de chargement des plugins n'est requis
+     (les esm traduits remplacent les originaux fichier par fichier)
+
+  Si vous venez de la 1.3.1 (Genesis 8.8.41) ou d'une version
+  antérieure : mettez d'abord Genesis à jour en 8.8.5 via Wabbajack
+  (la mise à jour supprime l'ancien mod de traduction, c'est normal),
+  puis installez cette version et replacez-la en priorité maximale.
+  Cette version traduit la nouvelle version de la modlist et reprend
+  toutes les corrections des versions précédentes — aucune nouvelle
+  partie n'est nécessaire.
+
+APRÈS UNE MISE À JOUR DE GENESIS
+  ATTENTION : la mise à jour Wabbajack SUPPRIME ce mod de l'instance.
+  C'est normal.
+
+  Réinstallez l'archive après chaque mise à jour de Genesis
+  (File → Install Mod...), puis replacez « Genesis FR » en priorité
+  maximale.
+
+  Utilisez toujours la version de Genesis FR qui correspond à VOTRE
+  version de Genesis (le numéro figure dans le nom de l'archive) :
+  une version qui ne correspond pas écrase des mods à jour et
+  provoque plantages et comportements erratiques.
+
+CRÉDITS
+  - L'équipe Star Wars Genesis pour la modlist (genesismodlist.com)
+  - Les auteurs des mods constitutifs de la liste
+  - Bethesda Game Studios (Starfield)
+  - SlavykFR pour cette traduction. Ceci est un travail indépendant et
+    original. Aucune traduction tierce n'a été réutilisée.
+
+LICENCE
+  PÉRIMÈTRE — La licence MIT reproduite ci-dessous porte UNIQUEMENT
+  sur la traduction elle-même, c'est-à-dire le texte français écrit
+  par SlavykFR : les chaînes des fichiers STRINGS / DLSTRINGS /
+  ILSTRINGS, le fichier interface/translate_en.txt et les chaînes de
+  texte insérées dans les plugins.
+
+  Elle NE S'APPLIQUE PAS aux mods tiers inclus dans cette archive :
+  les fichiers .esm redistribués ici sont la propriété de leurs
+  auteurs respectifs et restent soumis à leurs propres permissions et
+  conditions d'utilisation. La présente licence n'accorde aucun droit
+  supplémentaire sur ces mods, ni sur les contenus de la modlist Star
+  Wars Genesis ou de Bethesda Game Studios. Pour toute réutilisation
+  de ces fichiers, adressez-vous à leurs auteurs.
+
+  Autrement dit : la VF (le texte) est libre d'être reprise, modifiée
+  et redistribuée, y compris dans d'autres projets, à la seule
+  condition de conserver la mention de licence ci-dessous ; les mods
+  qu'elle traduit, eux, ne le sont pas.
+
+  MIT License — traduction française « GENESIS FR » uniquement
+
+  Copyright (c) 2026 SlavykFR
+
+  Permission is hereby granted, free of charge, to any person
+  obtaining a copy of this software and associated documentation
+  files (the "Software"), to deal in the Software without
+  restriction, including without limitation the rights to use, copy,
+  modify, merge, publish, distribute, sublicense, and/or sell copies
+  of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be
+  included in all copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+  EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+  MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+  NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS
+  BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+  ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+  CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.
+
+=====================================================================

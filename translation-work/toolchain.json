@@ -1,0 +1,40 @@
+{
+  "files": {
+    "translation-work/context.py": {
+      "mode": "git-lf",
+      "sha256": "46c1b49735871eb77888d49da771dd3028f9f260dbb9524b533bfba3957375c2"
+    },
+    "translation-work/docs/Genesis-FR.txt": {
+      "mode": "binary",
+      "sha256": "625fd44ccc5ceecf129b418e100eac221a9ebef78e7195ad13b9dd3c25c51b2c"
+    },
+    "translation-work/engine-shapes.json": {
+      "mode": "git-lf",
+      "sha256": "4bb7ed6706ddbd5347a34055427072171035df0fd68bfbb88324eae37b24d6c0"
+    },
+    "translation-work/native.py": {
+      "mode": "git-lf",
+      "sha256": "878e2da4483ee1b20af7817000d6b3e7afc33e77ba84c9d850958e32ba059ad1"
+    },
+    "translation-work/release.py": {
+      "mode": "git-lf",
+      "sha256": "daee0179d9374ec0fc5d61d2cb48289f3562c93ec9a09aa022153e95c3d29b16"
+    },
+    "translation-work/source-lock.json": {
+      "mode": "git-lf",
+      "sha256": "97ebd0ad5f6a5b5f84c69befdc2d9ad069f47f4756ada18870bee2ae6815faf4"
+    },
+    "translation-work/storage.py": {
+      "mode": "git-lf",
+      "sha256": "0e8bd08bbd7d9dab96092862b66dd1021ed63f1ffb0b4ba889aa44d238046e63"
+    },
+    "translation-work/tests/minimal.bin": {
+      "mode": "binary",
+      "sha256": "9f362a52f4e41e17c90fe86866dfea7e835508046bc3685bb821877de807cca8"
+    },
+    "translation-work/toolkit.py": {
+      "mode": "git-lf",
+      "sha256": "1f68ead72239547e98a3ba790749e208876d519e73a63dd182c11c1612a8b9a8"
+    }
+  }
+}
