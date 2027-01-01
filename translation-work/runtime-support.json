@@ -2,5 +2,5 @@
   "dependencies": "stdlib",
   "python": ">=3.10",
   "target": "Ubuntu 24.04 ARM64",
-  "toolchain_sha256": "d61c8e747a33cb9d4279b20d102d319097043187f0d7a0bda1c4cbf7c055b409"
+  "toolchain_sha256": "ef0daa3d388bc7b11120ac6684dc6021b0ccd03e1b4a9a3ba9d24c027602b613"
 }

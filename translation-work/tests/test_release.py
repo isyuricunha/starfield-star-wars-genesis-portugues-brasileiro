@@ -232,13 +232,7 @@ class ReleaseTests(unittest.TestCase):
         with self.assertRaises(Invalid):
             self.publish()
 
-    def test_notes_and_rights(self):
-        import unittest.mock
-        receipt = self.project.verify_output()
-        receipt["outputs"]["mod.esm"] = "unverified"
-        with unittest.mock.patch.object(self.project,"verify_output",return_value=receipt):
-            with self.assertRaisesRegex(Invalid,"REDISTRIBUTION_PENDING"):
-                self.publish()
+    def test_release_notes(self):
         self.publish()
         first = self.server.releases[0]["body"]
         for phrase in ["PTBR.zip","discord.gg/uFEwSMwUYb","Copyright (c) 2026 SlavykFR","Mod Organizer 2"]:

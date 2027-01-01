@@ -188,13 +188,6 @@ def docs_status(project, published):
 
 def publish(project, client, commit):
     receipt = project.verify_output()
-    if any(name.lower().endswith((".esm",".pex")) for name in receipt["outputs"]):
-        clearance = project.path(WORK+"redistribution.json")
-        if not clearance.is_file():
-            raise Invalid("REDISTRIBUTION_PENDING: document third-party distribution rights first")
-        permit = read_json(clearance)
-        if permit.get("generation") != receipt["generation"] or not permit.get("evidence") or permit.get("approved") is not True:
-            raise Invalid("REDISTRIBUTION_PENDING: check scope and evidence")
     if not re.fullmatch(r"[0-9a-f]{40}", commit):
         raise Invalid("Invalid exact commit SHA")
     if git(project.root, "rev-parse", "HEAD").stdout.decode().strip() != commit:

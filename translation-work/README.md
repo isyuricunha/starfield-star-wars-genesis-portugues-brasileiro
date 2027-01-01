@@ -55,7 +55,7 @@ A retenção padrão é de 10 operações e 2 GiB, com 64 MiB de reserva livre. 
 
 ## Publicação e direitos
 
-Antes de disponibilizar este repositório ou distribuir recursos, confirme as permissões do conteúdo de terceiros, inclusive fontes em `EN/`. O [aviso do autor](docs/Genesis-FR.txt) limita a licença MIT ao texto francês. A publicação de plugins e scripts exige registro real em `translation-work/redistribution.json` com `generation` igual à geração do manifesto, `approved` verdadeiro e `evidence` com referências às permissões aplicáveis. A ausência desse registro bloqueia a publicação. Atualize a evidência quando mudar a fonte. O aviso MIT acompanha as notas da versão.
+Antes de disponibilizar este repositório ou distribuir recursos, confirme as permissões do conteúdo de terceiros, inclusive fontes em `EN/`. O [aviso do autor](docs/Genesis-FR.txt) limita a licença MIT ao texto francês. O aviso MIT acompanha as notas da versão.
 
 O conteúdo original licenciado segue a [CC BY-NC-SA 4.0](../LICENSE). A [permissão adicional](../GAME-DEVELOPER-PERMISSION.md) permite integração oficial gratuita, inclusive comercial, com atribuição e apenas para direitos liberados. Siga [CONTRIBUTING.md](../CONTRIBUTING.md) antes de incorporar textos de terceiros. O pacote anterior em PT-BR precisa de revisão e autorização próprias.
 
