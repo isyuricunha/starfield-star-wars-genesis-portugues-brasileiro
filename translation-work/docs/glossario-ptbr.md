@@ -103,6 +103,8 @@
 
 ## Termos técnicos do motor (preservar)
 
+> **Regra de 2027-01-01:** manter o texto original exige exceção registrada em `translation-work/exceptions.json` (ID + fingerprint + justificativa). A toolkit rejeita PTBR idêntico ao FR sem exceção — cópia não conta como concluída.
+
 | FR | PT-BR | Nota |
 |---|---|---|
 | FormID | FormID | Não traduzir |

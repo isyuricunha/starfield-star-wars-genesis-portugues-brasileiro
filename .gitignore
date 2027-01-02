@@ -5,3 +5,8 @@ __pycache__/
 *.pyc
 PTBR.zip
 translation-work/config.json
+
+# round15: transient agent payloads/progress; keep only pipeline code
+translation-work/round15/*
+!translation-work/round15/wave_kit.py
+!translation-work/round15/AGENT_PROMPT.md

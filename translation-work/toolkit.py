@@ -21,6 +21,7 @@ WORK = "translation-work/"
 MANIFEST = WORK+"translations/manifest.json"
 BUILD = WORK+"build-manifest.json"
 REPORT = WORK+"reports/sync-latest.json"
+EXCEPTIONS = WORK+"exceptions.json"
 SCHEMA = 1
 def lines_bytes(rows):
     return b"".join((json.dumps(r, ensure_ascii=False, sort_keys=True)+"\n").encode("utf-8") for r in rows)
@@ -141,7 +142,15 @@ class Project:
         if storage["protected"]:
             return {"recovery_required": True, "next": "recover", "storage": storage}
         manifest, rows, members, _ = self.load()
-        complete = sum(bool(r["PTBR"].strip()) for r in rows)
+        exceptions = self.load_exceptions()
+        kept, pending_ids = self.classify_rows(rows, exceptions)
+        complete = len(rows)-len(pending_ids)
+        if exceptions:
+            by_id = {r["id"]: r["source_fingerprint"] for r in rows}
+            stale = sum(1 for rid, exc in exceptions.items()
+                        if rid not in by_id or exc.get("source_fingerprint") != by_id[rid])
+        else:
+            stale = 0
         output = "absent"
         if self.path(BUILD).exists() or (self.path("PTBR").exists() and any(self.path("PTBR").iterdir())):
             try:
@@ -150,10 +159,13 @@ class Project:
             except (Invalid, OSError, KeyError, ValueError):
                 output = "stale-or-invalid"
         result = {"game": "Starfield — Star Wars Genesis", "generation": manifest["generation"],
-                "entries": len(rows), "completed": complete, "pending": len(rows)-complete,
+                "entries": len(rows), "completed": complete, "pending": len(pending_ids),
+                "kept_original": len(kept), "review_candidates": complete-len(kept),
+                "stale_exceptions": stale,
                 "batches": len(manifest["batches"]), "PTBR": output,
                 "source_changed": self.inventory("EN") != manifest["source_sha256"],
-                "next": next((r["id"] for r in rows if not r["PTBR"]), None),
+                "next": pending_ids[0] if pending_ids else None,
+                "pending_sample": pending_ids[:20],
                 "storage": self.store.stats()}
         if self.path(REPORT).exists():
             result["last_sync"] = read_json(self.path(REPORT))["counts"]
@@ -184,6 +196,48 @@ class Project:
         if actual != pins:
             mismatch = sorted(k for k in actual.keys() | pins.keys() if actual.get(k)!=pins.get(k))
             raise Invalid("UNVERIFIED_SOURCE: expected reviewed Genesis FR package. Check source-lock.json: "+str(mismatch[:6]))
+
+    def load_exceptions(self):
+        """Reviewed exceptions that legitimately keep the source text: each
+        entry is bound to one entry ID and the source_fingerprint it was
+        reviewed against; a changed source invalidates the exception."""
+        path = self.path(EXCEPTIONS)
+        if not path.exists():
+            return {}
+        data = read_json(path)
+        items = data.get("exceptions") if isinstance(data, dict) else None
+        if data.get("schema") != 1 or not isinstance(items, list):
+            raise Invalid("Invalid exceptions file: expected schema 1 with an exceptions list")
+        result = {}
+        for item in items:
+            rid = item.get("id")
+            if not isinstance(rid, str) or rid in result:
+                raise Invalid("Invalid or duplicate exception ID: "+repr(rid))
+            if not isinstance(item.get("source_fingerprint"), str) or not isinstance(item.get("reason"), str) or not item["reason"].strip():
+                raise Invalid("Exception requires source_fingerprint and a nonempty reviewed reason: "+rid)
+            result[rid] = item
+        return result
+
+    def classify_rows(self, rows, exceptions):
+        """kept: source-text copies retained by a valid reviewed exception.
+        pending: empty PTBR, or a copy of the source without a valid
+        exception — a translated value that merely differs from FR is
+        neither; it counts as complete here and is listed for review by
+        sanitize."""
+        kept, pending = {}, []
+        for row in rows:
+            ptbr = row["PTBR"]
+            if not ptbr.strip():
+                pending.append(row["id"])
+                continue
+            if not native.is_copy(row["FR"], ptbr):
+                continue
+            exc = exceptions.get(row["id"])
+            if exc and exc.get("source_fingerprint") == row["source_fingerprint"]:
+                kept[row["id"]] = exc
+            else:
+                pending.append(row["id"])
+        return kept, pending
 
     def sync(self, data, *, initial=False, dry=False, batch_size=500, provenance=None):
         self.integrity()
@@ -326,6 +380,7 @@ class Project:
         lookup = {r["id"]: r for r in rows}
         if len(ids) != len(set(ids)) or any(i not in lookup for i in ids):
             raise Invalid("Duplicate or unknown payload ID")
+        exceptions = self.load_exceptions()
         accepted, rejected, changed = [], [], set()
         for update in updates:
             rid = update["id"]
@@ -334,6 +389,11 @@ class Project:
                 if set(update) != {"id", "source_fingerprint", "PTBR"} or update["source_fingerprint"] != row["source_fingerprint"]:
                     raise Invalid("Immutable field or source fingerprint mismatch")
                 native.validate_text(native.reference(row), update["PTBR"])
+                if native.is_copy(row["FR"], update["PTBR"]):
+                    exc = exceptions.get(rid)
+                    if not (exc and exc.get("source_fingerprint") == row["source_fingerprint"]):
+                        raise Invalid("UNTRANSLATED_COPY: PTBR repeats the source text (normalization-insensitive); "
+                                      "leave it empty or register a reviewed exception in "+EXCEPTIONS)
                 if row["PTBR"] and row["PTBR"] != update["PTBR"] and not replace:
                     raise Invalid("Already translated; use --replace after review")
                 if row["PTBR"] != update["PTBR"]:
@@ -348,11 +408,71 @@ class Project:
         txid = self.store.commit(changes, expected, "apply")
         return {"accepted": accepted, "rejected": rejected, "changed_batches": sorted(changed), "transaction": txid}
 
+    def sanitize(self, dry=False):
+        """Clear PTBR on untranslated copies (empty or FR-identical without a
+        valid reviewed exception) so they become pending again. Values that
+        differ from FR are never touched; they are reported as review
+        candidates. Dry run only reports counts by batch and format."""
+        self.integrity()
+        manifest, rows, members, expected = self.load()
+        exceptions = self.load_exceptions()
+        by_batch, by_table = collections.Counter(), collections.Counter()
+        cleared_by_batch = collections.defaultdict(list)
+        kept, review = 0, 0
+        for row in rows:
+            ptbr = row["PTBR"]
+            if not ptbr.strip():
+                continue
+            rid = row["id"]
+            if native.is_copy(row["FR"], ptbr):
+                exc = exceptions.get(rid)
+                if exc and exc.get("source_fingerprint") == row["source_fingerprint"]:
+                    kept += 1
+                    continue
+                by_batch[members[rid]] += 1
+                by_table[row["table"]] += 1
+                cleared_by_batch[members[rid]].append(rid)
+            else:
+                review += 1
+        cleared_count = sum(len(ids) for ids in cleared_by_batch.values())
+        already_pending = len(rows)-sum(bool(r["PTBR"].strip()) for r in rows)
+        report = {"generation": manifest["generation"], "entries": len(rows),
+                  "copies_detected": cleared_count,
+                  "kept_by_exception": kept, "review_candidates": review,
+                  "already_pending": already_pending,
+                  "pending_after": already_pending+cleared_count,
+                  "by_table": dict(by_table), "by_batch": dict(by_batch), "dry_run": dry}
+        if dry:
+            return report
+        changes = {WORK+"translations/"+b: lines_bytes(
+                       [{**r, "PTBR": ""} if r["id"] in ids else r
+                        for r in rows if members[r["id"]] == b])
+                   for b, ids in sorted(cleared_by_batch.items())}
+        report["transaction"] = self.store.new_id()
+        changes[WORK+"reports/sanitize-latest.json"] = json_bytes(report)
+        changes[WORK+"reports/sanitize-latest.md"] = (
+            "# Saneamento de cópias não traduzidas\n\n"
+            f"- Cópias detectadas (PTBR limpo): {report['copies_detected']}\n"
+            f"- Mantidas por exceção revisada: {report['kept_by_exception']}\n"
+            f"- Candidatos a revisar (PTBR difere do FR): {report['review_candidates']}\n"
+            f"- Já pendentes antes: {report['already_pending']}\n"
+            f"- Pendentes após: {report['pending_after']}\n\n"
+            "Formatos: "+", ".join(f"{k}={v}" for k, v in sorted(report["by_table"].items()))+"\n\n"
+            f"Geração: `{report['generation']}`\n"
+            "\nDetalhe por lote e formato em sanitize-latest.json.\n").encode("utf-8")
+        for key in changes:
+            if key not in expected:
+                expected[key] = digest(self.path(key))
+        self.store.commit(changes, expected, "sanitize", transaction_id=report["transaction"])
+        return report
+
     def build(self):
         self.integrity()
         manifest, rows, _, expected = self.load(deep=True)
-        if any(not r["PTBR"].strip() for r in rows):
-            raise Invalid("INCOMPLETE: all entries must have reviewed PTBR before build; previous PTBR preserved")
+        _, pending_ids = self.classify_rows(rows, self.load_exceptions())
+        if pending_ids:
+            raise Invalid("INCOMPLETE: "+str(len(pending_ids))+" entries still pending (empty PTBR or untranslated copy); "
+                          "first: "+pending_ids[0]+"; previous PTBR preserved")
         outputs = native.build(self.read_source(), rows)
         receipt = {"schema": SCHEMA, "complete": True, "entries": len(rows), "completed": len(rows),
                    "generation": manifest["generation"], "source_sha256": manifest["source_sha256"],
@@ -398,8 +518,10 @@ class Project:
         receipt = read_json(self.path(BUILD))
         expected_outputs = set(self.source["files"])
         _, rows, _, _ = self.load()
-        if any(not r["PTBR"].strip() for r in rows):
-            raise Invalid("INVALID_OUTPUT: pending translations")
+        _, pending_ids = self.classify_rows(rows, self.load_exceptions())
+        if pending_ids:
+            raise Invalid("INVALID_OUTPUT: "+str(len(pending_ids))+" pending translations "
+                          "(empty PTBR or untranslated copy); first: "+pending_ids[0])
         if (receipt.get("schema") != SCHEMA or receipt.get("complete") is not True
                 or not manifest["entries"] or manifest["entries"] != len(rows)
                 or receipt.get("entries") != manifest["entries"] or receipt.get("completed") != manifest["entries"]
@@ -505,7 +627,7 @@ def discover_game(project):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=["extract", "sync", "update-sources", "check", "diff", "status", "resume", "apply", "build", "verify-output", "package", "doctor", "gc", "recover", "rollback", "docs-status"])
+    parser.add_argument("command", choices=["extract", "sync", "update-sources", "check", "diff", "status", "resume", "apply", "sanitize", "build", "verify-output", "package", "doctor", "gc", "recover", "rollback", "docs-status"])
     parser.add_argument("--game-root")
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--source-file")
@@ -525,8 +647,8 @@ def main(argv=None):
         source_commands = {"extract", "sync", "update-sources", "diff"}
         if command != "extract" and args.batch_size != 500:
             raise Invalid("--batch-size requires extract")
-        if args.dry_run and command not in source_commands | {"gc"}:
-            raise Invalid("--dry-run is supported only by extract/sync/update-sources/diff/gc")
+        if args.dry_run and command not in source_commands | {"gc", "sanitize"}:
+            raise Invalid("--dry-run is supported only by extract/sync/update-sources/diff/gc/sanitize")
         if args.game_root and (args.source_file or args.source_root):
             raise Invalid("Choose either --game-root or a source snapshot")
         if args.game_root and command not in source_commands:
@@ -537,7 +659,7 @@ def main(argv=None):
             raise Invalid("--payload/--replace/--partial require apply")
         if args.local and command != "doctor":
             raise Invalid("--local requires doctor")
-        write = command in {"extract", "sync", "update-sources", "apply", "build", "rollback", "recover", "package", "gc"} and not args.dry_run
+        write = command in {"extract", "sync", "update-sources", "apply", "sanitize", "build", "rollback", "recover", "package", "gc"} and not args.dry_run
         if not write and project.path(WORK+".state/operation.lock").exists() and command!="status":
             raise Invalid("LOCKED: wait for the active writer")
         if args.break_lock:
@@ -597,6 +719,8 @@ def main(argv=None):
                 if not args.payload:
                     raise Invalid("apply requires --payload <JSON>")
                 result = project.apply(read_json(Path(args.payload)), args.replace, args.partial)
+            elif command == "sanitize":
+                result = project.sanitize(dry=args.dry_run)
             elif command == "build":
                 result = project.build()
             elif command == "verify-output":

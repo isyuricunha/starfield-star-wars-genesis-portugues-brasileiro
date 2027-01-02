@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import re
 import struct
+import unicodedata
 import zlib
 
 DEPLOY = "MO2/Data"
@@ -33,6 +34,19 @@ def validate_text(source, value):
     require(isinstance(value, str) and value.strip(), "Expected nonempty PTBR")
     require(TOKENS.findall(source) == TOKENS.findall(value), "Protected syntax or control codes changed")
     require(len(value.encode("utf8")) < 65535, "Native text too long")
+
+
+def is_copy(source, value):
+    """True when value repeats the source text: byte-identical, or equal
+    after Unicode normalization and whitespace/line-break folding. Keeps an
+    untranslated copy from ever counting as reviewed PT-BR output."""
+    if value == source:
+        return True
+    def fold(text):
+        text = unicodedata.normalize("NFKC", text).replace("\r\n", "\n").replace("\r", "\n")
+        text = "".join(ch for ch in text if unicodedata.category(ch) != "Cf")
+        return " ".join(text.split())
+    return fold(source) == fold(value)
 
 
 def evidence(table, key, source, labels=None):

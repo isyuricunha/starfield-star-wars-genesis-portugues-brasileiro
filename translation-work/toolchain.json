@@ -14,7 +14,7 @@
     },
     "translation-work/native.py": {
       "mode": "git-lf",
-      "sha256": "878e2da4483ee1b20af7817000d6b3e7afc33e77ba84c9d850958e32ba059ad1"
+      "sha256": "f983c675965a96e041cdc61d0661e59504c0ff794ec7c4c54d1e766e30217d99"
     },
     "translation-work/release.py": {
       "mode": "git-lf",
@@ -34,7 +34,7 @@
     },
     "translation-work/toolkit.py": {
       "mode": "git-lf",
-      "sha256": "1f68ead72239547e98a3ba790749e208876d519e73a63dd182c11c1612a8b9a8"
+      "sha256": "f34604f518e785602ffce14cc99b0529705b715357d6447309cb0725da591cf5"
     }
   }
 }

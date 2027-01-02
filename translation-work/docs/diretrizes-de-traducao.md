@@ -147,7 +147,7 @@
 1. Traduzir entrada por entrada, preenchendo `PTBR`.
 2. Manter `id`, `source_fingerprint`, `FR`, `key`, `row`, `table`, `source_file`, `context` **intactos**.
 3. `PTBR` vazio = pendente (não traduzido).
-4. Para manter texto original (ex: nome próprio): copiar o `FR` para `PTBR`.
+4. **Manter o original exige exceção revisada.** Desde a correção de 2027-01-01, a toolkit rejeita PTBR idêntico ao FR (inclusive com espaços/NBSP/normalização diferentes) sem exceção registrada em `translation-work/exceptions.json` (por ID + fingerprint da fonte + justificativa). Nomes próprios e termos canônicos que devem permanecer idênticos: **deixe `PTBR` vazio e reporte o ID** para que a responsável registre a exceção; não copie o FR por conta própria.
 5. Marcar dúvidas fora da string: `[REVISAR: motivo]` em nota separada.
 
 ### 5.3 Validação e aplicação
