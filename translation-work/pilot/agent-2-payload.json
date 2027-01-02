@@ -1,0 +1,2481 @@
+{
+  "generation": "a44a35b9ef8b174e15049e457b55a9696fb9429d61ac322316c2188642c2a811",
+  "expected_count": 495,
+  "updates": [
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106828",
+      "source_fingerprint": "02e9004f6d64c83347f6b0d8cbd39d8066bf3c50a1bd10dea12c13b6c339b698",
+      "PTBR": "Serei irrepreensível."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106829",
+      "source_fingerprint": "f76c9a5b8b7488615b0600d6de258cfc61532a6f466591049184af32fad6978d",
+      "PTBR": "Qual era a mensagem dele? Que verdade ele revelou?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106830",
+      "source_fingerprint": "dd9f7d9525237c6a5203e8225f11c108990bbb83223985df64dce1477fcb9806",
+      "PTBR": "Toma... pegue isso. Por favor. É tudo que eu tenho... deve valer um kit médico, não?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106831",
+      "source_fingerprint": "589d1a42dc671f5b8591d67e960105506bc036761575109d55f36a7540b73f9c",
+      "PTBR": "Está bem! Pego as botas de volta! Mas não conte a ninguém que você comprou aqui."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106832",
+      "source_fingerprint": "6a68d2d4ee68d7beb768f934ae2a2da9b481461543203b9fb011a8614cf0068e",
+      "PTBR": "Bem-vindo à Chunks! A senhora tem interesse em algum Crok em particular, madame?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106833",
+      "source_fingerprint": "8e80359663f8e0e235e54efdec4ff2626b5d9f7976b2032495cdfa6f94d14ba7",
+      "PTBR": "Bem, meu trabalho aqui terminou."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106834",
+      "source_fingerprint": "f9ea7783d21bfef12477a6fe71e6be354ef6399a013418ed021379f99294b4ee",
+      "PTBR": "Vou caçar a besta e trazer seus grãos de volta."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106835",
+      "source_fingerprint": "34be93c4be505bbbe3b63ff2ff432ef8fda1f73113303a2c0cff36b9e2d56b80",
+      "PTBR": "Acreditavam que o estômago dessas bestas antigas fermentava o grão e trazia todo o seu aroma."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106836",
+      "source_fingerprint": "4c327ad6e4b0f36fc1d48b01b6d4c9ae6fcdda0b3dc36cf2835f182e98c164b5",
+      "PTBR": "A ideia não é minha. No Mundo Antigo, os cultivadores usavam elefantes."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106837",
+      "source_fingerprint": "898be170b6847be8aa396744c435191bf2ec75238231b3866f8fef2b4452e9f6",
+      "PTBR": "E então saiu assim. O segredo me consumia!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106838",
+      "source_fingerprint": "42524019d585b7acacbffa9aa79a7b997e46cc18f4b26a94a9ccf991165e33e5",
+      "PTBR": "Porque sinto uma espécie de aura ao seu redor. Um ar de nobreza."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106840",
+      "source_fingerprint": "e5f0bdce7744a9d6fe76df204f1d02ac24aa71cd48fa2bad0123aaa7bb5506ec",
+      "PTBR": "Os moradores podem ver isso como um sinal de Deus, e, a bem da verdade, conto um pouco com isso."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106842",
+      "source_fingerprint": "48b86825722ee83da099c3ae68d3a223588fd1f26f463df709bd7d41fff1138f",
+      "PTBR": "É bom te ver de volta no escritório, Imogene."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106843",
+      "source_fingerprint": "03b9a826ff51d26c2bad52cbc87de38a07549c9668e326ff2d4ef66b293d0e4b",
+      "PTBR": "De preferência, antes de você voltar ao Estabelecimento."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106844",
+      "source_fingerprint": "bb9ae2fd243ceed63b53b631aea8381e728bd7588d9f73d7a603dd300a2792bf",
+      "PTBR": "E outra coisa, informação não é bebida, não se prova."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106845",
+      "source_fingerprint": "191087678302cf08c6db130663f2670716a7a0092029515d2a8210d70a999f12",
+      "PTBR": "Porque quando se é barman, os clientes tendem a ser mais honestos do que gostariam."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106846",
+      "source_fingerprint": "43ddc6f91602b612c0271e9c9f8ca1aa863f48ad6082e1d76398c2b23c3b5d9d",
+      "PTBR": "Sabemos que foi a Jackie quem matou o Alban. Ela vai pagar!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106847",
+      "source_fingerprint": "86183e1b8fcc0ad6075169a148718de4a19a55ceeb88e899735dad297ffd880e",
+      "PTBR": "A Alvorada Escarlate pode ter vencido, mas vamos recuperar o Refluxo."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106848",
+      "source_fingerprint": "dd7774bd2d37413034262476145e4fbe0f026c42c8c002bfc98b673e57bd9063",
+      "PTBR": "Temos um problema?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106849",
+      "source_fingerprint": "1d156f340896b40c9950787f01ba52542efdf39e846aba693abb3890492c3686",
+      "PTBR": "Sim, senhor. Todo o pessoal foi recenseado."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106850",
+      "source_fingerprint": "66cd1adcadff512d46f4decb7569489d8f88ca1eb20da6285b35783d26b9a9be",
+      "PTBR": "Obrigado, Kay."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106856",
+      "source_fingerprint": "1939cf906b71da93ac788cbbe35305aa412e5855a5ec8ca412d928804234d66a",
+      "PTBR": "[Aceitar <Global=FFNewAtlantis05_Credits_Small> créditos] Feito."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106857",
+      "source_fingerprint": "99d37c7ca0e8e363ef03613e8a7f8254f3996a3b75af4ce9ea33c9118826fff6",
+      "PTBR": "Mas aí está o problema: o depoimento dele difere do do funcionário."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106858",
+      "source_fingerprint": "9a0861f4fa4bc258ce9d9de27b2a1842e0c526d4d2259cddbcdac03ef5c17a16",
+      "PTBR": "Íamos para a Cidade Baixa prender um suspeito quando esta nova testemunha trouxe mais informações."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106859",
+      "source_fingerprint": "6024e62824dfdb324d2b03ed03a6e07735af3bf89904b2407ab4bf3ad8538ee8",
+      "PTBR": "Deveria ser um caso simples. Temos uma tentativa de vandalismo, uma lixeira virada e uma testemunha que ligou para identificar o suspeito."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106860",
+      "source_fingerprint": "fa7b63c4e07d35fe0b70f6308f5534fd0888128cf61e0a47ed01d21215d13a48",
+      "PTBR": "Você tem uma pulseira médica. Aparentemente, você tem epilepsia. Toma, sua caneta."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106861",
+      "source_fingerprint": "b7d31046f78fd4c6a4ae0835929256b208acc03c1227fbf0164bc5cd39185f56",
+      "PTBR": "Agora sou eu que estou arrumando confusão? Você tem muita cara de pau..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106862",
+      "source_fingerprint": "416869959bdc4dcd765d7d7e6ced4886830457ba6f6111c09c2681f3e10f258e",
+      "PTBR": "Parece que você quer morrer."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106863",
+      "source_fingerprint": "ac6359d45bbcc23638978625e5246815b5d575d4622c22ef661909b8f430c9ba",
+      "PTBR": "O assassino... você o encontrou? O que aconteceu com ele?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106864",
+      "source_fingerprint": "fc7b28529510c21866b95ae8e80fc6664a7cdd2025f3465b9330a251ea1f40e9",
+      "PTBR": "Me arrependo, tá bom? Só queria descontar um pouco."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106865",
+      "source_fingerprint": "88fed62805bbbc40ad3a1b3906e674559c4dbb11402b978ae6b99f32bc67b3bc",
+      "PTBR": "Não tem importância. A vida, a morte... etapas insignificantes para quem segue o caminho dele."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106866",
+      "source_fingerprint": "3b8ff39996c371228c94d14acd5ecc5794ebba06307910f3cf4088fd2168019b",
+      "PTBR": "Não posso deixar os stormtroopers levarem todo o crédito."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106868",
+      "source_fingerprint": "f2e03a17fb0dbc50495a09d9428719c6db6fac376b0f973d1afbb6c14eaf60c7",
+      "PTBR": "Imagino que não faria mal examiná-lo."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106869",
+      "source_fingerprint": "40af466fc3fc68b72e0a6ca24c832885c77468847fbb6bdf2390955573acc444",
+      "PTBR": "Cade, já considerou um treinamento médico propriamente dito?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106870",
+      "source_fingerprint": "87caa3897e7686b491527a280031f0d36f8b4e34a08c446acd8489d1913d46c4",
+      "PTBR": "Não pode ser coincidência."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106871",
+      "source_fingerprint": "0b52fe0fb04c86c6beabbe46df852b04316ffdeb172375ceabb165ea9e21acbb",
+      "PTBR": "Merda, ela tá nos massacrando!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106872",
+      "source_fingerprint": "3814614cbec25cfba152baea39c7074f36cb986f2076dd79d89dd6852342807e",
+      "PTBR": "Sua música realmente me confortou o coração."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106876",
+      "source_fingerprint": "9c359927e897400ae307a45f62ad80df13e173915b19726bb9f50eae18ceaf21",
+      "PTBR": "Esses recrutas ainda são novos, mas vamos torná-los soldados."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106877",
+      "source_fingerprint": "b69454daf53947072535952adb693cd47fa3ce8fa79b79462efd05568063ada4",
+      "PTBR": "Capitão."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106878",
+      "source_fingerprint": "a63f82c2d66cfaea8b6a333dae90fd878c243c44f0f7b0cb04280953ab75619f",
+      "PTBR": "Armas prontas para atirar!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106880",
+      "source_fingerprint": "d29e793ff40cd89fb015323f0fbbc648230f0fd4d7b16c39f54c3799e4acfabd",
+      "PTBR": "Vocês escolheram o alvo errado, pessoal."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106881",
+      "source_fingerprint": "fabe7d13b6bb487260df4e471f658f2216ca0a204edef1881212cba30fda55b3",
+      "PTBR": "Muito bem. Aceito voluntários bem informados."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106882",
+      "source_fingerprint": "470497f686903e84ffa564ab4a386e122745dc7d5424a2ce9774009b0e3e7fdb",
+      "PTBR": "Nada se compara àquele cargueiro rebelde que pegamos no ano passado. Recuperamos o quê... vinte chapas e todas as armas que dava pra carregar?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106883",
+      "source_fingerprint": "3f0ccf7ea393da43e60280ca9a97095752c595ac53b79384f9bcd0a3dede720e",
+      "PTBR": "Só sobrou eu, então esta mina é minha."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106884",
+      "source_fingerprint": "3649da7f263adb6f38c0b6886574d88ac92f42dab3f34efbf8a6730c1a9ce390",
+      "PTBR": "Faz um bom tempo. Pertencia a uma corporação, antes, mas toda essa gente morreu ou foi embora daqui."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106885",
+      "source_fingerprint": "e4a1509efe770279c709157d4b58c240ba62c669973d8cb67f24c5016ce06e0e",
+      "PTBR": "Considerei o curso de ação proposto em nosso último encontro. Contexto: Explorei a galáxia e registrei novos dados."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106886",
+      "source_fingerprint": "04f2120a7ec974cd5eca208b772f57ff7b2b743fc1b4693846761b09dd2bc41f",
+      "PTBR": "Contexto: A probabilidade de nos reencontrarmos era mínima. Suposição: A surpresa seria a resposta humana apropriada."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106887",
+      "source_fingerprint": "c3b095e8f5272c5080a81d93c94bc1174fdc96a1b4da58aa34590985a2e4a749",
+      "PTBR": "Contexto: Pessoas más tentaram me transformar."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106888",
+      "source_fingerprint": "681c30ccd91a251056bfb45d6d23d1a16b401fd4596b38cb9ee86f34af0bdebf",
+      "PTBR": "Mas eu sei que humanos às vezes são maus. Contexto: Não quero ser má."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106889",
+      "source_fingerprint": "a46fce5c2d12cc44b02542bfbda95e5198e6d267a79a455e335b3695708196ea",
+      "PTBR": "Esclarecimento: Não estou triste. Não sinto emoções."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106890",
+      "source_fingerprint": "b9309c45ae8f546afa0a78f4f0563456747a041b8e45cab0b9d031dd8a442339",
+      "PTBR": "Por que não tentar algo além da pirataria?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106891",
+      "source_fingerprint": "c6ff77177958da7c5cc28a51929c355b0ad60acba066bd4fb4cf09f9c48d34bc",
+      "PTBR": "Esta área é usada pelo Império Galáctico. Não interfiram."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106892",
+      "source_fingerprint": "4bf61363c93e77f705ef5c9fe1c27311cb1b185112411cdc48a768953ca4cfcf",
+      "PTBR": "Não me force a te matar, Jodo."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106893",
+      "source_fingerprint": "482d7c270a1be8d0cad1fb45eb3095bc2bd5ef5dd30739423c6e16b576a9a64d",
+      "PTBR": "Isso tá ficando ridículo. Nosso turno acabou. Não deveríamos estar aqui."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106894",
+      "source_fingerprint": "cdbf323331ffb91624004ae80789ae6196dba8675a1b876f0351ee3fe5fbdf76",
+      "PTBR": "Algo pode ter acontecido com a outra equipe."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107128",
+      "source_fingerprint": "8c848f124713370d1cedf06285f62794293874222288fb5ed8b944f7103c5619",
+      "PTBR": "Você receberá uma notificação se eu precisar de você de novo."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107129",
+      "source_fingerprint": "aa9379bd0096d58cc5c459d40825bb1e29787a860fc5e22369b59d7e838d032a",
+      "PTBR": "Da próxima vez, lembre-se para quem você trabalha."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107130",
+      "source_fingerprint": "c115a93f376c288bc251fa3f994d50fe1ce2bab87e255970d383039afde52027",
+      "PTBR": "Não sou fã desse tipo de resposta, mas vou deixar passar desta vez."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107131",
+      "source_fingerprint": "d513b4bda6dd812556427b9e12c3ba4ec76cf2b9df5c1de7294303ffd3faaf31",
+      "PTBR": "Tenho pena dos loucos que se interpõem entre um ranger e sua presa."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107132",
+      "source_fingerprint": "8909c259d6ac9ed7b02e98fd1b5560a3f436733016202e4d7bdddea99e256ea1",
+      "PTBR": "Concentre-se e termine o trabalho."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107133",
+      "source_fingerprint": "c322d57576ed9a5dd66ab500b2a28c168196c1abd7a1980ea30e2c7914b7d048",
+      "PTBR": "Perfeito, vejo que nos entendemos."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107136",
+      "source_fingerprint": "7e714ecd84eb7c72c915ee58b72b76013e9a2496463498048a9d2c6745c42df6",
+      "PTBR": "Nesse caso, boa sorte, Capitão."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107137",
+      "source_fingerprint": "71a09fcc0053eacff85ab502bbcbc9c4b0062c901b4f792e3e1cfc233157116f",
+      "PTBR": "Isso não justifica seus atos."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107138",
+      "source_fingerprint": "823259a2f70a97250554a3a66e7469d5c519d39524697d6dba91e16dfcfa5f77",
+      "PTBR": "*voz sibilante cortada por interferência*"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107139",
+      "source_fingerprint": "44a278db9c3874bc45f63778dce9ed4d6b7294f97acbaced07f4ff22289c3b78",
+      "PTBR": "Cuidado com os guardas no subsolo. A sobrecarga os enlouqueceu. Você precisa achar um jeito de desarmá-los... ou eliminá-los."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107140",
+      "source_fingerprint": "2af958eb5d74985b0e499cf8e495a844721f5b4fc2a6f103b8d11a06ee7a31d2",
+      "PTBR": "Peçam, e receberão."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107142",
+      "source_fingerprint": "e472c55d96757a7e605e87b967cdab3169bf100b0f84d5ebd03f19418011a7ab",
+      "PTBR": "Às vezes é um pouco desafiador aqui, mas a gente faz o melhor que pode."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107143",
+      "source_fingerprint": "447d59e17b740bca7406131bd96a8c35145f80c4bd62ded438cc40c5e8203034",
+      "PTBR": "Não vejo o que tem de tão complicado."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107144",
+      "source_fingerprint": "b421433c59e19af46124745f8df51e99b3c3ed73488d8b3e395418a3e9adb807",
+      "PTBR": "Cuidado com os tiros aí dentro. Não posso pagar vocês se toda a segurança cair em cima."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107145",
+      "source_fingerprint": "86dd12d4b50a4f8c03fbd1a50afc032cd9238d055fbc67a06ffd26ab992dc9b3",
+      "PTBR": "Entendi perfeitamente."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107146",
+      "source_fingerprint": "629364b4a3a1e68b1af7785c55cdbece03d42162e5944ab53a93a5674323ec09",
+      "PTBR": "E pensar que chamam isso de bar..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107147",
+      "source_fingerprint": "d69fe28c02bb93503d009213c2fcc6fbdd492ca1ef552113a3eabe1b52a20451",
+      "PTBR": "Estamos juntas, Maeve."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107148",
+      "source_fingerprint": "281af0dd101e358d20431fb3518a6a43312f495cbb2f60e794fb45e3504c7c3a",
+      "PTBR": "Meu Deus, você me faz rir tanto nessa empresa. Parece que tô num filme de espionagem barato."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107149",
+      "source_fingerprint": "94841bae34577f7a58e47aaa62ce77a2d10b4031b53fc2ae7b24041253ae8b77",
+      "PTBR": "Talvez esta pessoa aqui possa ajudar você a rever seu preço."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107151",
+      "source_fingerprint": "476a5ddaedaf186de5bc636c52657161feff3c7abe604fa04cd1ad5770594a78",
+      "PTBR": "Tô aqui pra discutir uma alternativa à sua morte."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107153",
+      "source_fingerprint": "003ab74679308bc79cefbd0abdde11507f04bb5dead065a1f53935c768880895",
+      "PTBR": "Naturalmente, se não tem o dinheiro, pode me fazer um favorzinho no lugar."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107154",
+      "source_fingerprint": "7f889494cafbf03212308b0340b978c3cd39cec9d1f522b96c12c687918ddb2a",
+      "PTBR": "Já que acho que essa info vale seu peso em créditos, e você me encheu o saco, vou subir meu preço."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107155",
+      "source_fingerprint": "f2bc41a61c03ddebd09aeb2dac3df714649341865997b8ab0298d0eec7248b32",
+      "PTBR": "Resumo: tem um contrato se desenhando entre a SyntheTech Industries e o Estaleiro Espacial Sienar Technologies."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107156",
+      "source_fingerprint": "d83732a3a834e3effa71401a8f9d48d33d07219737ba8337d6d77db615585e28",
+      "PTBR": "Vamos fazer isso num lugar mais reservado."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107158",
+      "source_fingerprint": "5e25e019db1e0cea7f47535d0ab8a8be2fb3238c92d033b36427988b61497b76",
+      "PTBR": "Só preciso de um lugar."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107159",
+      "source_fingerprint": "4b98b1a0e51919f1e837e82c234574e1a02c70e71472b6ce85bbea56b79f90c4",
+      "PTBR": "Mesmo se você passar por todos, nada garante que a Hemlock ainda esteja viva."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107161",
+      "source_fingerprint": "acc83d2ab4414fcc6aef4f886771a2492a9c31034f3a3a049ba57a022ca52bdb",
+      "PTBR": "Ele nunca se recuperou totalmente desde a guerra, mas a gente se vira. Obrigado."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107163",
+      "source_fingerprint": "6c964e6608c7fe97f05f57413ac45ac3de617aba68760f38de0e0ee59618e6ab",
+      "PTBR": "Vou me lembrar disso."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107164",
+      "source_fingerprint": "d4fb5e37c3dfd10a72ea90f49a3b919a14a2467c17d59f3fbccadaa9700a2ae4",
+      "PTBR": "Os convenci que era o que tinha que ser feito."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107165",
+      "source_fingerprint": "4ac494e8e8478948984e696ad744e6dc70261bdfc612e4780678e0e53f4d8aef",
+      "PTBR": "Por sorte sua, tô de bom humor."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107168",
+      "source_fingerprint": "d3674d0a3f84556b86519a842d75a3658f686a9118850f746d80e46033f94026",
+      "PTBR": "Já vi coisa mais esquisita."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107169",
+      "source_fingerprint": "e07a2375894b5ab663b4f360e81208bffc8e5f8374b1a6e4d581cc3d0795cfe0",
+      "PTBR": "Talvez você tenha razão. Amanirenas."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107172",
+      "source_fingerprint": "b1928475e25843afc4efd0e376bca42144d12e238515e2e9600c200c0222dccb",
+      "PTBR": "Preciso da sua ajuda pra consertar o Estabelecimento. Pra que a gente possa provar nosso valor e conseguir o que é nosso por direito."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107173",
+      "source_fingerprint": "41902201975b5f0c9af035bafeb6c09ab97046a266790ef3c015e14ae83fd372",
+      "PTBR": "Mas os droides tão se deteriorando mais a cada ano, e ninguém nunca conseguiu."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107174",
+      "source_fingerprint": "85bc16051a8a6af1649a36bccd66965f1625ae91b39126f6474277ea95fe8d8b",
+      "PTBR": "Quando alguém atinge seu potencial, o Estabelecimento deveria soltá-lo nas estrelas."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107175",
+      "source_fingerprint": "0b5da59fc981c8b49d60c22ff3e509ef0e87c2626a2ecbf26c54c3ef8d7986f5",
+      "PTBR": "Tanto faz se você acha meu plano maluco, o que eu quero, o que a gente quer, é uma chance de provar pro Estabelecimento que tamos prontos."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107177",
+      "source_fingerprint": "5193ddee2922d794b9a0d083123a336d7b02f8060006696e7cbc73a6c71410c5",
+      "PTBR": "Sim. Vamos nos preparar pra fazer um compromisso."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107179",
+      "source_fingerprint": "63250cfee4525b5c681d2707963c3e850985c2df08cc4086f7ad8cdc97f83dcb",
+      "PTBR": "Muito bem. Entendo o que você quer dizer. Podemos talvez diminuir um pouco os aspectos luxuosos. Talvez tirar alguns dourados... Alguns..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107180",
+      "source_fingerprint": "e019eed12dd847ced123b184a2c5090dcddc4b881b8c65230714046b0048d1ff",
+      "PTBR": "Sem ofensa, você não conhece o conselho como eu. Se eu for lá pedir uma quantia ridícula, eles são capazes de limitar nossos próximos orçamentos por precaução."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107183",
+      "source_fingerprint": "5306086e8835e3dcbf78604975c3e9f11e28143db1288681cb56f115946fae71",
+      "PTBR": "Aprecio os esforços que você faz pra eu me sentir em casa, mas ainda prefiro minha nave."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107186",
+      "source_fingerprint": "fd00aec0b1907f1ae3e58dd8b68dae99ab49a75397e760ea1f965c04d1e258cd",
+      "PTBR": "Cuidado."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107187",
+      "source_fingerprint": "bf2d3d0609e875fbb5e0405f17aca16c17d29fadc5ce3a371aef633d3afd78fe",
+      "PTBR": "É um bom homem. Mas dá pra ver que isso o corrói."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107188",
+      "source_fingerprint": "09f5a7393cd0a03647a7809ed8d60ebf251a7ccc103ffda7ac08850a67d71730",
+      "PTBR": "De qualquer forma, ele não é o Holmes. Trabalhei anos pro Wyatt."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107191",
+      "source_fingerprint": "73e5055da19a8c61440d6708470645f99ed42ad16e135b43b2a34e1db0e2460b",
+      "PTBR": "Mesmo se garantir a paz custar nosso último suspiro, faremos ela reinar."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107192",
+      "source_fingerprint": "2683096dd2687c26568448d24cef32c7d4dafdaeee8c51adf06210ff38a52044",
+      "PTBR": "Vamos vencer. É inevitável."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107193",
+      "source_fingerprint": "357f519ced0a691c51cdf20cec7879bb538b86f412927dfc434f0fa276c1fb07",
+      "PTBR": "Bah, outro alguém cuida da limpeza."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107194",
+      "source_fingerprint": "428b8f202d71a2f0406ad7a0d010eb5c3b2510c47fe8dc4d96983c759a8f40a0",
+      "PTBR": "O que foi isso?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107197",
+      "source_fingerprint": "35fb46d64ebe0256dc8ba1437314cbc2021d832c15465ae46f1d23daf6ec48a3",
+      "PTBR": "Argh, você trabalhou com o Kelton, com certeza. Ele tá começando a passar pra você."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107198",
+      "source_fingerprint": "9539ac4a6fa1f803eda3befacad3b7357a183df58627b063fd4e9dc5021c1b33",
+      "PTBR": "Você precisava de grana, agora tem. Não se preocupe."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107200",
+      "source_fingerprint": "2df757087f259d9b9f7e22a87f4c2a72a0b5c5f5fbabbbece25931e1b16b2b38",
+      "PTBR": "Diversificar meus ativos não é a pior ideia do mundo... E pode potencialmente abrir outras portas."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107201",
+      "source_fingerprint": "001f954b39a4997f6da5b2809c92f14063e6872624be4401b9544b2fa5092bb1",
+      "PTBR": "Desculpa, era só uma piada."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107202",
+      "source_fingerprint": "69af36bcd6bf4426425455ebf949f3f06bacf7a492846669d1ee1a29fdb18ecd",
+      "PTBR": "Preciso fazer verificar esses dados, pra ter certeza que o Emilio não tá tentando nos passar a perna."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107203",
+      "source_fingerprint": "2b10bbe775279cc80078152e84cccc803b8b4dd0adde3ce5fef052decd710184",
+      "PTBR": "Sempre tô afim de ajudar, Kelton."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107205",
+      "source_fingerprint": "cf908b1522d8b02d009303e0e6b5fe4ca4ba9b95d16dbfb92aac759d3b6edccb",
+      "PTBR": "Não sei nada dela, mas espero que ela saiba ouvir a razão e ajude nossa causa."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107206",
+      "source_fingerprint": "621412b3182253df3cf8f6f4cde848608890281a8e72e448e6e0bf5d6ef16a52",
+      "PTBR": "Gostaria de falar com você sobre uma ramificação."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107207",
+      "source_fingerprint": "762464ed94a1ebfcc01ed77957384f0e3d11788e3478f622c5aa3723a3498dbd",
+      "PTBR": "Honestamente, não faço ideia."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107208",
+      "source_fingerprint": "f7e3548e4dc0b27e9840141c3b5fdeb1606cf1afe2cef1cf8bba5e0d7ee8b5e8",
+      "PTBR": "Espero que a Tranquilichá tenha vagas em breve."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107210",
+      "source_fingerprint": "196fc41a947692bf0afcc986ddb1dc45b6302a6f64ef69e1cb3afa7325b9e7c2",
+      "PTBR": "Se quer tomar uma xícara de chá, vá ver a loja no corredor."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107211",
+      "source_fingerprint": "c9b64cb57c3f277edf2b86eedf04737b606787b61d2df252c8883efde0ce09ea",
+      "PTBR": "Bem-vindo. Por favor, fique à vontade."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107212",
+      "source_fingerprint": "c0477a114816ccbcf7c75d26c0da46f2e85e7c34f8973003e866acdc6472694c",
+      "PTBR": "Cuide-se."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107213",
+      "source_fingerprint": "c0ea30d9c14a71db13be1116bc6366fdae6134e3fd218d208fca7346e1685242",
+      "PTBR": "Adquirir a Infinity teria nos feito muito bem. Que pena que o conselho votou contra."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107215",
+      "source_fingerprint": "cb049c3e1cabd8dd2b49e726ca3d2fe3d4032a98b3790af2a4610d3afbfe72de",
+      "PTBR": "Hora de você voltar ao trabalho."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107217",
+      "source_fingerprint": "824b394d2fd9b79f791d79f42cf3692b60c40e21e5e768b0c67c09494b16aa88",
+      "PTBR": "Tenho uns mixes interessantes hoje."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107220",
+      "source_fingerprint": "47a36256dd16ab1922043b689f40f72238d243234e4472b897e6f5e665b63177",
+      "PTBR": "A gente até dormia nos nossos droides pra implantar mais rápido... e também porque eram bem mais confortáveis que as camas de campanha do Império."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107221",
+      "source_fingerprint": "7ec3807fe094ee5b3893bdca44eef3a24cf60c98d66ecf7ee827095e2096bdd4",
+      "PTBR": "Por sorte, acho que achei uma solução."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107222",
+      "source_fingerprint": "134f7f5fbdb5f1b98e64e51a7d0497117e2e2750f2f4012c5c0d0813362a2b5b",
+      "PTBR": "Não são ideais que me alimentam."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107224",
+      "source_fingerprint": "a77662d83710e62e9e8a98867e7de1f24f6f6c5e6bae359c49a0df931a641e02",
+      "PTBR": "Vocês têm que recomeçar do zero. Esqueçam as velhas brigas."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107225",
+      "source_fingerprint": "4b67054f131348ced27d4e71f63826a537fa96178bf011d2f393134524988bfd",
+      "PTBR": "Ah, isso é bem justo como virada de mesa."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107229",
+      "source_fingerprint": "0573fba5cffd558f1d612d5a063ce9c1f428a2982465f7a3dcba740c3c33d38a",
+      "PTBR": "É verdade. E se ele fez isso mesmo por mim, significa que ele me ouve."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107230",
+      "source_fingerprint": "7c96389229d5ed962f4c2acbba4644db162d551530752102d09bcb5cfad25428",
+      "PTBR": "Se a Faye precisar de algo, manda ela me mandar uma mensagem e eu retorno."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107231",
+      "source_fingerprint": "6dcce8d37f2d50842019a4196ba3e757f3406623cfb1114802cf0cd38fd129cc",
+      "PTBR": "Feliz que você ache seu caminho."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107235",
+      "source_fingerprint": "5e5c099ff75384c223aeada2065be35be2cb81fa5a8ad7c06c1a6fed1c71d6ef",
+      "PTBR": "Sim, eu me dou bem conta da situação."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107236",
+      "source_fingerprint": "b998a6a22c0079674b8b2996c7a38fca53232137ce21526df12d407bf37bf034",
+      "PTBR": "Eu sabia que você ia conseguir. Nossa equipe de segurança espera essa notícia desde de manhã."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107237",
+      "source_fingerprint": "1ceb5487b36d540f680ef5a5fb4c2a64869128ca5c9db7a2f68d71d2b728fb25",
+      "PTBR": "Digamos só que eles sabem que não é do interesse deles nos trair."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107238",
+      "source_fingerprint": "bf526209baad6a53a4f738bd979be09a43e845e29946478274dd0aa2a08c4322",
+      "PTBR": "Tem um monte de ex-agentes que agora tão curtindo a vida civil."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107239",
+      "source_fingerprint": "58b71befc5f0e428265763ead33fcd0b66db63c88c5bedab7808b955b96fbf89",
+      "PTBR": "Entendo... mas você e eu somos os únicos neste time capazes de realmente perceber o que os outros não podem. Temos que confiar um no outro."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107240",
+      "source_fingerprint": "be3b216d3ca9f4bb40cc92aca6a5c36da4937536d79373eed497e6b70ce944c7",
+      "PTBR": "Cabe a nós mostrar que tem algo mais neste mundo. Tô pronto a arriscar tudo por nem que seja um gole do desconhecido, todos os dias de todas as realidades."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107241",
+      "source_fingerprint": "e86e232b1db51a28027e33aa735d517a39d3052674ac01df84f331a1f214122d",
+      "PTBR": "É seu cérebro reptiliano falando. O medo faz as pessoas se fecharem e protegerem o que têm."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107243",
+      "source_fingerprint": "d987243f2c5e1d9f2da6fa255ba72494c1fcc3de08417672fd69e77c81ba6b01",
+      "PTBR": "O Império é reconhecido como o líder diplomático incontestável."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107244",
+      "source_fingerprint": "1a7009eecd9131c84b3072edb49422954b4c91f16bf24360a929c4661f658e94",
+      "PTBR": "Ao mesmo tempo, a necessidade de espalhar os aceles por todo o espaço aumenta a cooperação entre todas as facções."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107245",
+      "source_fingerprint": "aff1101f06411d7fa1f32dc1708377f9b0d0be930a27b46bd35ff1261be68284",
+      "PTBR": "A ressurreição dos aceles leva a uma queda massiva nos ataques de rakghouls na galáxia."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107247",
+      "source_fingerprint": "c0a0270c75c98f37d62a9c716263f7aa07f9e9c52650cd7c85105111847f84de",
+      "PTBR": "Vamos entregar o comando do Coletivo pra Naeva de bandeja. Ela vai nos agradecer por ter livrado ela do Saxon."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107248",
+      "source_fingerprint": "ecb293b53efeaba44f1eb20e9d2d3549012301c1ba8851630f56ee2ba0f61f3c",
+      "PTBR": "Não, não, não... Não isso. Escuta."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107249",
+      "source_fingerprint": "193a07eaf63a5c797e06f1f1d86d815cf5b96fcf7aecc943978026d1466ea46e",
+      "PTBR": "Ah é? Minha memória não é mais o que era."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107251",
+      "source_fingerprint": "69cd7228f997796c7dbb4d57e9ac1f96e997fc077ba3c3f651ce8cc111715fe7",
+      "PTBR": "Tenho dificuldade em acreditar que os rebeldes se rebaixariam a roubar material médico."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107252",
+      "source_fingerprint": "35b757294880bfb008d0ca444b2657855ec5f865aaa38baea512daffb5a5c25d",
+      "PTBR": "É, o café da manhã junta todas as melhores coisas."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107253",
+      "source_fingerprint": "97fbdcd25788c64e248e9c81810c213fd9d13838d8d9c7cfef34a833b9974a22",
+      "PTBR": "Então, siga seu caminho."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107255",
+      "source_fingerprint": "20b6d3e56af957f1e763281bfb58df49ec51dcdfef7149e3c34c617bdf39d131",
+      "PTBR": "Posso te ajudar a mudar o visual... A não ser que seja pra parecer com seu traje duvidoso."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107256",
+      "source_fingerprint": "0d54078d1b3444b46a46e227a33256d2bce51f399572f4f61296a9505fc1af8f",
+      "PTBR": "Tanta coisa pra fazer..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107257",
+      "source_fingerprint": "e371549dbce931235af2e5adabd521266e6b2d798416e26a75b16c28c6499e7f",
+      "PTBR": "Não bem."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107258",
+      "source_fingerprint": "ca9a809406a2842ee28ac0f61e8fd0f4b5e412021fd54eaaf3aa7bcb18ec3dae",
+      "PTBR": "Sabe, eu venho de um planeta desértico. Esses gente não sabem do que tão falando. O Sítio de Escavação de Geonosis é um paraíso comparado a onde cresci."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107259",
+      "source_fingerprint": "a024f1b4e4261f8d9269279a0133ed98aef8b0bcaf2385324fdd9e2f0c3052ff",
+      "PTBR": "A empresa quer identificar potenciais comportamentos erráticos que poderiam pôr em risco seus investimentos, e trabalhar com os funcionários pra corrigi-los."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107260",
+      "source_fingerprint": "07e458cff54e33e71dbf646d90547320da894c9a54cdbd8b4b5e96c2d12a1cc4",
+      "PTBR": "Pra proteger esses investimentos, fui recrutada pra realizar avaliações psicológicas periódicas."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107263",
+      "source_fingerprint": "b6608a567d813bc8c7a305756ea3e6c30b305747d3dfdc1f1d61659657b08e58",
+      "PTBR": "Nunca vi sapo de verdade, mas vi imagens."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107266",
+      "source_fingerprint": "f9b0dccc735b9132615b1a30b1119dc18eae58edc5860cadc07045bef60008f8",
+      "PTBR": "Meu pai morreu quando eu era bem novo, em algum lugar longe de Geonosis. Mãe nunca me diz o que aconteceu."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107268",
+      "source_fingerprint": "43ed4cc420f6ec3208f8d8cd3d0b7b333b85401d59f4311cb9df947d81de0673",
+      "PTBR": "Ela arrasa."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107269",
+      "source_fingerprint": "3d81e94bd684535831bc8eea1e4a77cad80d406d32864e07e4ad03e0ce515fd7",
+      "PTBR": "Poderia te contar a história da folha."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107271",
+      "source_fingerprint": "da7056fa40f73669a50094c339536315888990c096089edfde1784d3d84200c9",
+      "PTBR": "Lá você pode encontrar sua Orlase."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107272",
+      "source_fingerprint": "e2ab8a4f27e74f6876db2ce892cd4e69ad40b1ead3bdfc8436df59633e92c90b",
+      "PTBR": "Interessante..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107273",
+      "source_fingerprint": "9b09e6b7c15b151254665ccff5abf75ceba03fd39ee6113c98ee62b62add5d85",
+      "PTBR": "E então... Eh..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107274",
+      "source_fingerprint": "4a304fce90ac5f48ff37f7d1b0f3c31eab6aa1e0d054f2e92ea88df7ea166d1a",
+      "PTBR": "OK, a gente pode relaxar um pouco."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107275",
+      "source_fingerprint": "c9d101b57fb2230b0e622b82950f032e9d83c0cf3e6f35f13e40fc44e87bab93",
+      "PTBR": "*risadinha* Com certeza não o Draven."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107276",
+      "source_fingerprint": "fc8e5c1bebb6dcdb97979daecdb9385cf64f6baded9ea85c2bd27d79b075623e",
+      "PTBR": "O verdadeiro sofrimento dele começa enfim."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107280",
+      "source_fingerprint": "0e952ad17ea854bdee09d3cb327128c4ce2ec185411c9af3aedb6da20d284924",
+      "PTBR": "Escutem, sei que o que peço parece ridículo, mas acho que pode valer a pena."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107281",
+      "source_fingerprint": "69fe620f0fb43ee3301f0b8d801ecd0e42ba54318a038ea8bf6635f3bb374bef",
+      "PTBR": "Se você só precisa de alguém pra procurar, eu posso fazer isso."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107283",
+      "source_fingerprint": "c5f707e774c55d0480644ded2f6565ff0ae95c95d128244a9204a2818eadeef5",
+      "PTBR": "Reciclamos o máximo que dá, mas ainda precisamos de uma fonte constante de água doce. Por sorte, não é o que falta em Titã."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107284",
+      "source_fingerprint": "217c3925991eb8a0602c41af3addb60b8e8b3da187e05b47e01d769afd025e9a",
+      "PTBR": "Pra ter água potável. E pra produzir o ar que você tá respirando agora mesmo."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107286",
+      "source_fingerprint": "c67d930a4805f2fb1169849753239790aa47dc8dd0fb45efb758f1c9fa4c6cb3",
+      "PTBR": "Puf..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107288",
+      "source_fingerprint": "62be23bb0f2ae87e7a695dbe103a9a7a09c7213c748f92f8f5774624866073a6",
+      "PTBR": "Tô só tentando ser legal."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107290",
+      "source_fingerprint": "ea9af092b689274b35b7bf62679fafbcdff441ca83a7ff1d68237f4ce4b116a2",
+      "PTBR": "Não podem estar longe, mas não os vejo."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107294",
+      "source_fingerprint": "92c5f8ba9df37181f049e7d848e614dbb31263bb78e8032eee0fb0af89e5f2ef",
+      "PTBR": "Nunca ouvi falar dele."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107295",
+      "source_fingerprint": "be75f770e17e8a6b70b84a398fb78272a8cdd940da91be806087ea45afd1af1b",
+      "PTBR": "O que me preocupa não é a ameaça que eles podem representar. É o pouco que sabemos deles."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107296",
+      "source_fingerprint": "701483f410cacf99b3550b7e17c209eac42f37eefad69242acc8fea76e74cbb6",
+      "PTBR": "Mas agradeço sua confiança."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107297",
+      "source_fingerprint": "c0d0c5ff36603f04385c490c7e051aeca234ef18c39713f586ae3fc405a684eb",
+      "PTBR": "Sabe, já estive em situações parecidas onde escolhi salvar só a mim."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107298",
+      "source_fingerprint": "a352c8bbba5468d88b174130cfeb20a1e030d7120013509e40d3f68b9d578258",
+      "PTBR": "Quero mesmo chegar ao fundo disso. E preciso do seu apoio."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107299",
+      "source_fingerprint": "dd367abf0c961bef26fbaca23fd69f7d73e135eb2016371e97510b71fb630233",
+      "PTBR": "Os Sith? O que é isso?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107300",
+      "source_fingerprint": "186c0bec0bf95f00b1e00c84e4f469cf3113071b5121160c0c626aceb5e1b38f",
+      "PTBR": "Talvez. Não me incomodaria de vê-lo morrer, mas a prisão serve."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107304",
+      "source_fingerprint": "c5b7b5e1e0836c1f13627d16a46947f4170d28534e158daaf5a787fdc4a04e79",
+      "PTBR": "Você devia respirar fundo e se acalmar."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107306",
+      "source_fingerprint": "27c5df19a8c0d2962f23ea8f4d8597326f7a7ab98a513b2f72d0315f8dd759fd",
+      "PTBR": "Enfim um assunto em que concordamos."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107307",
+      "source_fingerprint": "290a9d74b7c6da245b0c02d7859c003a5d721caec0f2d3cf083d3ff5604c0ad1",
+      "PTBR": "Sim, mas as consequências vão muito além da vida dele."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107308",
+      "source_fingerprint": "93cd0f6527126085ae9e24f3d348947dd4589272da76ffe6ab5ef1dbe9b779e5",
+      "PTBR": "Espero que você não tenha dúvidas."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107309",
+      "source_fingerprint": "8f3dcdc6be5d8bcf8247bcbbcd83416e5847361002b80c111b361175d1891b74",
+      "PTBR": "Nada dura pra sempre, mas nada disso deixa de valer a pena."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107310",
+      "source_fingerprint": "d4cefc6effa75315df3f9140f19a4e4f861fc32bf22e361c62c191afb651908e",
+      "PTBR": "É verdade. Tem que fazer o que tem que fazer pra seguir em frente."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107311",
+      "source_fingerprint": "c4f1026d3b9df3cbf96d15bd105fe82d7713b3aca70f9bdfdb3e5c6169432613",
+      "PTBR": "Obrigado. Sempre acreditei... enfim, esperei, que fosse verdade."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107312",
+      "source_fingerprint": "626014b5f0b072adaa6fbf47326183c45043722f64a407a48ee819a277194cb4",
+      "PTBR": "Não se preocupe. Nada vai mudar entre a gente."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107313",
+      "source_fingerprint": "088dd5828167e8789c7f8e029a38205d04bad8b88b0d8cf574bd75095c8b1c99",
+      "PTBR": "Não sei você, mas começo a desconfiar que o Bayu, o Hutt, tem um ego levemente superdimensionado."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107314",
+      "source_fingerprint": "afd6573757417917f2bdff079bef52df28d81b02f4e5576d13ca1033473e8db1",
+      "PTBR": "A tripulação pode ter deixado esta nave por vários motivos. Esperamos que neste caso fosse algo benigno."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107315",
+      "source_fingerprint": "1de7db6a041fcedd61200fc873aa23544435e58ca5e716d9cb244112b1137982",
+      "PTBR": "Por mais complexos que sejam, droides obedecem a um programa e são previsíveis. Tem algo de reconfortante nisso."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107316",
+      "source_fingerprint": "a10626f3d3b85022c45aa0addb02065abbfe73be45356df434c9ef14c4e01534",
+      "PTBR": "Se nos encontrarem, os zelotes não vão negociar. Merecem tudo que infligirmos a eles."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107317",
+      "source_fingerprint": "3d4dfcda52f20b40396a2e9c983167b065b6395d30b00b2044b41d5ccd9185ee",
+      "PTBR": "Os danos são bem piores do que eu imaginava."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107318",
+      "source_fingerprint": "a68cfa6eafd821aaa7885cb70a03e5ddc45598946083cc4357024ea3c78e9148",
+      "PTBR": "Se a gente tiver que enfrentar caçadores de recompensa, preferia que fôssemos nós a pegá-los de surpresa."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107319",
+      "source_fingerprint": "7035248220921c3a3e4a88b01a0a9864b9c65abb7c436df035249f7352d6ca41",
+      "PTBR": "Podemos continuar, mas não sei onde esta estrada leva."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107320",
+      "source_fingerprint": "3266076eda25a084522831eea6049caff83f0278ecf1c5bed416a7b079dbb43f",
+      "PTBR": "Hmm. Vamos tentar não respirar esse ar por muito tempo se quisermos ficar saudáveis."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107321",
+      "source_fingerprint": "8f3f84210003cb0d530b29d0ad2f9e20f9df611e11a4feea5fa0d4ffa4432137",
+      "PTBR": "Ah, isso sim, é bonito."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107323",
+      "source_fingerprint": "773639c7c1cee0d5804e0e3867fa29f4981e544a426e69666ecfd1fd6492ac76",
+      "PTBR": "Desaconselho beber isso enquanto nada nele..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107324",
+      "source_fingerprint": "0494e2d4b92313e47cf23251951c0b09a150aca084df549e85e4f005349e090c",
+      "PTBR": "Meu povo não é exatamente conhecido por saber relaxar."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107326",
+      "source_fingerprint": "1587c0916d9dad0057db9445ccba0997da218ec8618c334e5859fed3e0cc56d9",
+      "PTBR": "Ah, a propósito, evite os petit fours. Não são caseiros, são congelados."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107327",
+      "source_fingerprint": "848003435095c82350f02a1fb0694caa15e1647b1c09da1d253930ae71c5517d",
+      "PTBR": "Se tem algo suspeito com o Rokov, eu adoraria saber."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107328",
+      "source_fingerprint": "21a7ee47bc909aeafd1bae1be9545270f0650643d4194454c2e467d5afd47882",
+      "PTBR": "Uau. Nossa... Incrível."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107329",
+      "source_fingerprint": "d1124e5610b30aa9ac7fa92bfa2b2bf6f652d68c7360b9cc1dbc4bbfa3c2ef34",
+      "PTBR": "Sheila Holbrooke preside o comitê de entrega do troféu este ano. Do jeito que ela o cobiça, diria que é filho próprio."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107330",
+      "source_fingerprint": "1e46b8299182c45f23863a75e9c4d2752609ecdf2cbcd9fa8f5de051222ceea9",
+      "PTBR": "Quanto aos tiros, ainda pode mudar."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107331",
+      "source_fingerprint": "bbaf91328d51cd7d20ba5bc0a99910989230feec24ed4e0d62bb60fc97b90e8c",
+      "PTBR": "[Atacar] Chega, tô farto."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107333",
+      "source_fingerprint": "ecd26a032840d4a2d7621f069c05023d405de1f83683d6996737104a375af456",
+      "PTBR": "Se se puserem no meu caminho, pior pra eles."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107334",
+      "source_fingerprint": "9e766b706190ca37962adbe37f7da56a9fa1c9c948df1ae0e1f4865916bd2106",
+      "PTBR": "Isso deve incentivá-la a dar uma olhada, ver a sua, e se tudo der certo, ela te contrata na hora."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107335",
+      "source_fingerprint": "7aba2d6000ff73f69172737df083e453b4eb42573ed5e2e22be401f9691a4bac",
+      "PTBR": "Mas você faz um ponto. Assim que seu pedido for enviado, eu a contatarei e pedirei pra ver se candidaturas foram recebidas pra mim."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107336",
+      "source_fingerprint": "2fc2d5789352c1fb9888f98fc6c0396322d8b3e8d76a78c257e9ef3b12ea2191",
+      "PTBR": "Vou ser honesto com você. Ela tá tão atolada e atrasada no trabalho que nem deve saber que tem candidaturas."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107337",
+      "source_fingerprint": "c39f9c66d53894b81bfc9404e78e5cd940ccd92189ba0f7a3e21fa72e4ed2385",
+      "PTBR": "Acredite, se você conhecesse a Tia, não se preocuparia."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107338",
+      "source_fingerprint": "6a4529f9f028fd4f4c8449deaa0d64b67e2af8056e575f7ba41fe2dbd66fc64d",
+      "PTBR": "Bem, você tá aí... Reilly."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107339",
+      "source_fingerprint": "fb88e1201182475933b7432f937c6b5ba5329fa59c4c8d8cf971771bd0a1ef21",
+      "PTBR": "Início do programa de treinamento. Produzam um lote. Sem limite de tempo."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107340",
+      "source_fingerprint": "0908bb5f6a9d1a4ade6c5bdb7045de45ee8034e4f023022caa09c95a07c88854",
+      "PTBR": "As cotas de produção tão em queda, Valentina. O Lounge espera uma delegação em breve. Você tem que resolver isso..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107342",
+      "source_fingerprint": "519a2e1182c56025377a3a8056891dd366fc62c232eb23fcf7a031f232d6c1a0",
+      "PTBR": "Não são bem as aventuras heroicas que eu esperava quando entrei pra Constelação."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107343",
+      "source_fingerprint": "51cb20734588183bb43c316d6cfd1d2755c3e8e0d9df678d1670984f3f0054e1",
+      "PTBR": "A cada dia seu serviço..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107346",
+      "source_fingerprint": "ecc95f1b383b8e87ca8d02dffd8216865dba7933b69feceebfd12f8b0a63804c",
+      "PTBR": "Sai daí."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107347",
+      "source_fingerprint": "13fbacbb9f5560a76adfd52011a3e737e4c5f3b6f3628fb4a2e2e7242762f796",
+      "PTBR": "Não hesite em me dizer se quer tempero."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107348",
+      "source_fingerprint": "16e4085a7b1d9d2e305fab08547b16812619f1863c0a4eaf0590567a1d0ad293",
+      "PTBR": "A porta é por ali."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107350",
+      "source_fingerprint": "8744153bef8a3d2ee2f2539d784c193756446d47ed9244971b9e65d9bc000286",
+      "PTBR": "Oi, chefe."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107351",
+      "source_fingerprint": "1bc504372153a2b178f88c2a8c2a19b8b3d3dcd6ef9586f986035746193c6f2a",
+      "PTBR": "O salão reservado aos membros não tá muito cheio hoje."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107352",
+      "source_fingerprint": "c9958b95256181218113a52617e2450763fc554f507a2a59777e66dde5cdfdae",
+      "PTBR": "Bem-vindo à CeltCorp."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107353",
+      "source_fingerprint": "f76ecfe78e41ac8cec8ce5852fd06e68fb74fa54f5cf167025a1fb52a47934e5",
+      "PTBR": "Enquanto isso, vamos direcionar os clientes pra outras lojas, talvez fazendo nossa promoção juntos. Seria benéfico pra todos nós."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107354",
+      "source_fingerprint": "7ffa2e812fb491eee5b06b330da840c6faf80477dba11be5c24273638f4f9eaa",
+      "PTBR": "Precisamos nos unir, nos reunir e nos ajudar uns aos outros. Assim, se um de nós cai, os outros podem ajudar a levantar."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107356",
+      "source_fingerprint": "4a11a865e11e82a94a99ae3faba5938f709f1917ee8be98a973565a315e03c97",
+      "PTBR": "Muita gente em Nar Shaddaa só se importa consigo mesma, e acho que é por isso que ninguém se dá bem."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107358",
+      "source_fingerprint": "369d284f045b146d01f9d382ff664bbcb8c2f77c0a410844d62881a9aed41ae2",
+      "PTBR": "Se você quiser usar um de nossos terminais de atendimento, tenho certeza que a gente resolve."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106839",
+      "source_fingerprint": "636f491dfc9a9883fcb159a88e21a732722356e6af2da6a3dd8b0802fc9af20d",
+      "PTBR": "Poderia chamar de manipulação, mas prefiro pensar que ajudamos as pessoas a escolher o que é melhor para elas."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106841",
+      "source_fingerprint": "041ca93fae3a4fb3a030c3aa8aa8f7e07d9524ee29a75e21eb0e56e0e97c2687",
+      "PTBR": "Uma oliveira solitária crescendo neste jardim alienígena enviaria uma mensagem."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106854",
+      "source_fingerprint": "0b8c1738f255d14957334515037a093d0073b56b55c179ec251963bdaae5d7b9",
+      "PTBR": "Comece a guardar alguns créditos agora, e talvez tenhamos o suficiente até o fim da guerra."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106867",
+      "source_fingerprint": "ec9872729e6f1b83934e98dd031fb9772641ac38ef63527539a5fa78ee200aa9",
+      "PTBR": "Quatro. Você sempre esquece aquele cargueiro cheio de explosivos."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106895",
+      "source_fingerprint": "c08b12d30ee6ea34e52477ac54c29695c120ffa9dcbf00fc69686d7c6faf9645",
+      "PTBR": "Mas espero que Deus proteja vocês das estrelas."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106896",
+      "source_fingerprint": "08e4e8c3e83f9c8bf10b0dda1442e3c78dc9ab7f8864ea4629d2239d7ba41880",
+      "PTBR": "Foi um prazer conversar com vocês. Temos que ir."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106897",
+      "source_fingerprint": "851851b3d2079e52c056d1851091348e31c71475dc24f0a7c15b4c1f77a6a781",
+      "PTBR": "Já, seu coração está aberto para isso. É bom."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106898",
+      "source_fingerprint": "f8617fd0e1a5f844040afb3bd9e229120f9a959aab9ed820f316f995578390a4",
+      "PTBR": "Pelo menos agora sabemos por que não havia sobreviventes a bordo. Aconteceria o mesmo aqui sem sua intervenção."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106899",
+      "source_fingerprint": "f41681a5d810982eae8bb176a30e4875bc19122c0efbc7a16ce319a1d6a49fdb",
+      "PTBR": "Vão dizer que é azar, mas não acredito nessas coisas."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106900",
+      "source_fingerprint": "770e2d0a01821281d26c4981ac96bbcfca2193c1c0bbedc7eb69203f52686a51",
+      "PTBR": "Caímos em uma nave em ruínas, e recuperamos tudo que podíamos."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106901",
+      "source_fingerprint": "29ba0e3fb188df7b6394fd5a04a77209a0da6cb95756a876a5e23319a87b4a76",
+      "PTBR": "Vamos acabar com isso rápido."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106902",
+      "source_fingerprint": "d6ad4c2fbb45a00ab18e10c8febae7fb5a1404dafad368935b93de548371b066",
+      "PTBR": "Foi publicamente considerado culpado pelas dificuldades econômicas e seus bens foram apreendidos como compensação."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106903",
+      "source_fingerprint": "17b6bfba8833bf4df6f3fcf125af2c78a39bc7990d364afac572b19e47cbcda7",
+      "PTBR": "Ellie! Vamos, Ellie! Eu prometi que voltava, lembra?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106904",
+      "source_fingerprint": "6c59dcd84356fc4c1189dcb34060953cf809d8d79e390d111e715b493b48f17f",
+      "PTBR": "Já tenho as coordenadas do último local onde Ervin trabalhou."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106906",
+      "source_fingerprint": "6973761caa70f4e35f6e30dbe9cd4b7cbf6b6dd486f0da072c85380c3aff0b39",
+      "PTBR": "Tem um no distrito da Fundição, aqui em Vandor-3."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106908",
+      "source_fingerprint": "94b27085e4feb62fda72f18dde45873d56d0ec5601bb37086e3aa6593b6bd21a",
+      "PTBR": "Há muito poucos segredos aqui em Vandor-3."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106909",
+      "source_fingerprint": "82a3e7681cc37644010e0c22bd670204e7ad1e1d07d64ffbfd868497421ea095",
+      "PTBR": "Com um pouco de sorte, tudo vai dar certo."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106910",
+      "source_fingerprint": "5d165e617f304425ba6976325567eeae801a3b881931cccbe9e14138dd503798",
+      "PTBR": "Reabrir um caso antigo exige certa quantidade de provas, concordo."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106911",
+      "source_fingerprint": "7a16b2cb9c7003562495ebe78a3eb985319c48c73b4c260ccf43abe133211bb9",
+      "PTBR": "Qual a história dessa planta?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106912",
+      "source_fingerprint": "2b0c63c214c7c6c64b98bdc909383a70c5c7a66ac6681ec4282609c0876efea8",
+      "PTBR": "Sem preocupação, Ellie. A gente resolve. E se ela disser não?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106914",
+      "source_fingerprint": "e1d4acdc510dec14bee581e29b9b702338814d2d96f21dae8b3d0f2afff1d27b",
+      "PTBR": "Ela tentava arrecadar dinheiro para seu fundo."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106915",
+      "source_fingerprint": "9854bc444ca77092976841882db09453c0c0830acc3db80ae49f8a8f4d9f7c84",
+      "PTBR": "Obrigado. Já tomei. Faz efeito por um tempo, mas a tosse volta."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106916",
+      "source_fingerprint": "0f6f105f567f7f09afd3c863478676484f384cab54e3e305765c454cfade16bd",
+      "PTBR": "Vamos continuar jogando aqui. Você devia ficar!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106917",
+      "source_fingerprint": "bceb9863d2d562ecf156a7832bdd4da6446f4951fc31f30eee15cebafa0732c4",
+      "PTBR": "Tô completamente zonzo..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106918",
+      "source_fingerprint": "a49f09a1de6eb6a75d41246e98afcb4eeb01413aa908a9d334ee59532b195503",
+      "PTBR": "Aproveite bem a festa."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106919",
+      "source_fingerprint": "9b960c0ae1543e9c8e9089d7fef3f8b5ec229820894a39581c07ff47bab37d3d",
+      "PTBR": "Vazamentos de dados classificados diminuíram drasticamente desde a eliminação dos humanos."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106920",
+      "source_fingerprint": "eca859b3abf8f7fe020faa5d18a2c6c8881684cbc712306b9fd31c33659dc559",
+      "PTBR": "Sarah? É você? Me ouve?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106921",
+      "source_fingerprint": "4cf1f0b97409d7f7bc6aace60f4734e5e5bf6591eb4667da9f512ed06cfd46f0",
+      "PTBR": "Começa a parecer perigosamente com a Grande Caçada. Não acabou bem para a maioria dos que entraram."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106922",
+      "source_fingerprint": "ce8820f97dc6624255d495b8e2462129d3ffaef920713e602a09b76fc6b3b87d",
+      "PTBR": "Essa recusa em responder já é, por si só, muito instrutiva."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106923",
+      "source_fingerprint": "9cded424a6b72edb287e0deb402f64b0ad7bc26a7febf4e9e29c87aa01ca92f5",
+      "PTBR": "Sabia que este planeta produzia em massa droides de combate durante a Guerra dos Clones? Ainda se veem os vestígios."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106924",
+      "source_fingerprint": "88474286e0dae6f0614c93fc6afeb1a2e1eb225880b9603b3ae06f656fe417bf",
+      "PTBR": "Cuidado por aqui."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106925",
+      "source_fingerprint": "8c2bf06a6352fd7fc17b7a27e2141b02d12d3e189a4f6ccf0ddeb006b2f2d088",
+      "PTBR": "É incrível!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106926",
+      "source_fingerprint": "8aa06cd5d5ff4506be3a318cf815067e617e0b9566b058c6a81991de3b957460",
+      "PTBR": "Talvez... talvez o BSI esteja só... fazendo um exercício. Deve ser isso."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106927",
+      "source_fingerprint": "cb40d8d8500140ac881a4e65fd36ef4a184be5f616674c737f605349fa52d0f8",
+      "PTBR": "Não sei bem."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106931",
+      "source_fingerprint": "b4fbd0807e17c912badf278bd69e2ecfe0075b275fe368105be8b5015f6a403c",
+      "PTBR": "Então, me diga, por que Saxon precisa do meu passe da Ubrikkian?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106932",
+      "source_fingerprint": "4022e9e088f18738940a33f4c0097752b768b7b11da548f6f12afd538d4b3992",
+      "PTBR": "O Coletivo da Sombra, hein? Interessante."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106933",
+      "source_fingerprint": "9b5d6fdad4e9c20b52e7f0c370906ce3700d05ab658afdb4fcd07d93bb8b5efa",
+      "PTBR": "Por que eu faria isso por você?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106934",
+      "source_fingerprint": "602d8545cb821ba08a0139cb42beb63220cee20a25c2da63074524cce435cead",
+      "PTBR": "Suponho que as pessoas não estejam muito satisfeitas com as últimas notícias sobre a Ubrikkian?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106935",
+      "source_fingerprint": "56dc22eb0809cf4a4bec1d010d6425e7db3f7c381b49b9b3fde5096343097462",
+      "PTBR": "Bem... deduzo que isso sela nosso pequeno arranjo e que você sai da cidade."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106936",
+      "source_fingerprint": "d78fcbf5df6aefd8787b8141a0d1ffd028dbf50624f473009678475ce33c171d",
+      "PTBR": "Sim. Aparentemente, perdemos a cabeça. Melhor para você."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106938",
+      "source_fingerprint": "a99ba3e137c3198a479ab4514134bbd42e5d00a0ea8bf051d5c0fa93cc724fe7",
+      "PTBR": "Vou passar a info pros caras da manutenção que usam arame pra impedir as chapas de se soltarem."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106939",
+      "source_fingerprint": "e78855ba4c81bf59ec3b03896f3c25dfbbb772c6944b413cccb0e79a343a1d2e",
+      "PTBR": "Uau, obrigado, mestre. Foi... foi terrivelmente fascinante."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106940",
+      "source_fingerprint": "16fdc65e351cf8896bc25a23adbd256f7f5695885a4b88e0099d7ff397e339e6",
+      "PTBR": "Foi fácil."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106941",
+      "source_fingerprint": "fad92f6c0b627dd5ceb427a42c8e16b06c95792a57b28bde7362585020199c55",
+      "PTBR": "Sim, se tem medo de pensar grande. Se quer roubar velhinhas, são os gangs de Nar Shaddaa que você procura."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106942",
+      "source_fingerprint": "e97bc5ea09449fdc26096bd11ac28fc73be49a99a1fb165a84fe1d1e317ebd17",
+      "PTBR": "Por que uma organização pirata tem tantas regras?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106943",
+      "source_fingerprint": "6096f1678ae2e9983cbdd52453bd048f4e62afda4378378e23e9e3914fb31fbc",
+      "PTBR": "Abra uma conta pra mim, quero ganhar dinheiro."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106944",
+      "source_fingerprint": "502f4e11e54825ddd45db298ae8cc85fed4e94e4d66bbf55323cc6e7206d276a",
+      "PTBR": "E se eles tivessem razão? E se... se a busca pelos artefatos levasse a galáxia direto à perdição?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106945",
+      "source_fingerprint": "307338b96b98e16c1156998533efd51fc16986227839aabea476dc7eac346eb0",
+      "PTBR": "Só conheço o gíria de açougueiro."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106946",
+      "source_fingerprint": "ff18dbdac82ed63331bde20068128c9b336a95f05e2c16d8bf1c93d8e5354180",
+      "PTBR": "Vamos ver."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106947",
+      "source_fingerprint": "1032bc6e25ccca76e64670b5049c66110e628524f561b583e9d952b0991f4c00",
+      "PTBR": "Eu também acho isso bem intrigante."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106948",
+      "source_fingerprint": "3accf7849e84fb8638f2ca17378cdb48d9105491135668f562da9b5924703bb3",
+      "PTBR": "Temos problemas mais importantes. Nossos benfeitores sequer sabem?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106953",
+      "source_fingerprint": "ae454caa4049b0077b8109255261c340c978365450f9321e61c146a25daf40e6",
+      "PTBR": "Toma, aqui seu pacote."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106954",
+      "source_fingerprint": "2b5c6ffd946f58d6340501a9ce46a47994daec4a4faca32ee0a0c934ca462472",
+      "PTBR": "Armas, munições, modificações, tudo que você quiser."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106955",
+      "source_fingerprint": "8e8f09a80b42b6a98166405aba64bf7837c36ff3e29dbb81feaf7bc102857c5a",
+      "PTBR": "Você completou sua primeira missão. Todo começo é difícil."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106956",
+      "source_fingerprint": "2ae27bfc0e6e8ba89f2bdbb1e27afbb450e186b4ad9847a33208903ea30c9eaa",
+      "PTBR": "Bom, isso tá ficando constrangedor..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106957",
+      "source_fingerprint": "86b2caadb5a0e006a7f843dbae62a7bd85931086abe2f3d765a921f3635459cc",
+      "PTBR": "Divirta-se. Bom, não demais, né."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106958",
+      "source_fingerprint": "aa4a1dfc2adaa3908f10c2ef60e592e795690f87f543c7809d2a56ed6c2a6928",
+      "PTBR": "Já pensou em se juntar ao Coletivo?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106959",
+      "source_fingerprint": "032eeb595ee141f61df0abed2837053b5f51e18c645cc894337fa12d60cc3043",
+      "PTBR": "Hoje, a Chave é tão segura quanto qualquer outra estação imperial, só com um pouco mais de personalidade."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106960",
+      "source_fingerprint": "f8f2b2361da42455d87fc0b9101d99ecac4240218a92be92d49c895f14dcab0e",
+      "PTBR": "Era assim quando cheguei. A maioria desses caras não liga pra manutenção."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106961",
+      "source_fingerprint": "60150b796200c1dabc76491082d0199846910332e3f4a214bbb15e7ec6293dd3",
+      "PTBR": "Quando quitarmos tudo, eu e a Kalinda vamos juntar grana pra um lugar melhor."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106962",
+      "source_fingerprint": "213dd9cad221209db26d92c7209281008df57334bb94d36706b2024099e1c649",
+      "PTBR": "São adoráveis. Quero dar a elas algo melhor que uma infância na Cidade Baixa."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106963",
+      "source_fingerprint": "57694d02513106828c72bfea74cd266b5dd28d6f55d113291413d40e57f94435",
+      "PTBR": "Bela tem nove, Lindsey sete e a pequena Halle só três. São a cara da mãe."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106964",
+      "source_fingerprint": "9ff1e4b7166878dcb706a35eb03e8a644b3bd86ab591d74516529d545d18dea2",
+      "PTBR": "Só tô fazendo meu trabalho, chefe."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106965",
+      "source_fingerprint": "5e52da2278124edefc49debacf949bd248fe408bdcd6566bbc69282642965d44",
+      "PTBR": "Fique atento."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106966",
+      "source_fingerprint": "8c0d5ae11337a6a259d848c513bc56bcb8d661694d8fe4b143c025a5cf18319e",
+      "PTBR": "Não, mas gostaria de te conhecer."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106967",
+      "source_fingerprint": "eaf407f7e0e89114a25ab204f4964411f5353a44b4fe69d3cb0c589b3bdbc454",
+      "PTBR": "Tenho uma anedota sobre isso. Há milhares de anos, era uma instalação médica ultramoderna nas alturas de Coruscant."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106968",
+      "source_fingerprint": "69683ca8ed961ce7c49c99c48fec2916e2cecc472323a4a3a09c363d74fcba20",
+      "PTBR": "Não reabasteço material faz um tempão, mas não vou te impedir de dar uma olhada."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106969",
+      "source_fingerprint": "9a1ae7f2b1cd93dc1d217f72be7ec0ef87ee0101edef5c126c2bc818f4deda28",
+      "PTBR": "Entendo. Também não quero arrumar confusão."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106974",
+      "source_fingerprint": "85e5f101540917a69989505fab096a69cbb642e22165ea2d9186d507247d08df",
+      "PTBR": "[Jawa incompreensível]"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106975",
+      "source_fingerprint": "7b3ef49110c6967b58de6e43cb1fdc6aabb562386c40ce34d885619f17298c02",
+      "PTBR": "Vamos."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106976",
+      "source_fingerprint": "963080116329f09ecdd8c07aed96d7cd60a6a7d0dca496f21c35c7c57e242d32",
+      "PTBR": "Então, qual vai ser?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106977",
+      "source_fingerprint": "68cc8f20a3e8e24ef174d86569c5fb96dea87d0e7ff8db1706729a62b85675d5",
+      "PTBR": "Tudo se arranjou no final."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106978",
+      "source_fingerprint": "ddd6e66df9239be3ec4b4f74017b528ae35af9fa3612444313e56c8117fc284b",
+      "PTBR": "Quem é esse Jacob? Por que ele pegaria as cartas?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106979",
+      "source_fingerprint": "9e197bf5658f5704baaba07a9100f31a4cb304729432bc1915abd975f577b90c",
+      "PTBR": "Tem algo errado com essa caverna, te digo. E se os cães kath souberem algo que a gente ignora?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106980",
+      "source_fingerprint": "0c1511559516142d34a27222a10fe0b9b313a9cf2b216e02b76feeb6b0256241",
+      "PTBR": "E é este! Vou reservar um lugar de honra pra ele no museu."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106981",
+      "source_fingerprint": "d4d8838490a1df3d38242c0d7104769963d03ab494e18783c98de8a6f26db5f6",
+      "PTBR": "Ah, sei o que é! A história conta que Solomon Coe levou um hololivro, da primeira vez que saiu de Taris pra Dantooine."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106982",
+      "source_fingerprint": "d1c2e223ccfd9d9655138a05aaf76db3ffc7508f51e1710913c5eee627596c3b",
+      "PTBR": "Você devia ter fugido dessa luta!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106983",
+      "source_fingerprint": "d237b5acacf23874cdbf53d22a6b192a0b89aff68a9cbf015edb89433d5d80f7",
+      "PTBR": "Vamos lá!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106984",
+      "source_fingerprint": "5d0dc4a143ad385eec416e79991fe997ad3385002832bcf073e3ead93e51e0dc",
+      "PTBR": "Pena, eu tava só começando a esquentar."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106985",
+      "source_fingerprint": "72f8fab950788e88606a090bad8ac42173e2d386fa49d3ad5ea280534681c92f",
+      "PTBR": "Consertaram seu astromotor!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106986",
+      "source_fingerprint": "e811bdcf28f844360fdb763fa9a2e204c9007c0cd3abc0160d55aba1f7d5ff4e",
+      "PTBR": "Não vou ajudar muito ficando aqui, mas você sabe."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106987",
+      "source_fingerprint": "7f71f5db75aeef48213b0d40aa60422c744c6434fd82c1c9be401290715ce398",
+      "PTBR": "Não agora. Você tá no meio de algo importante."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106988",
+      "source_fingerprint": "2feaada845d168a1a2d7e1bcf262e825ba95addfd55ad8079c52752aa15b3c74",
+      "PTBR": "Bem, certamente abusei bastante do seu tempo. Obrigado por me deixar discutir isso com você."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106989",
+      "source_fingerprint": "38f047b31cee2a43fae08161a4cf400a3372e79bc9f103af74f90ce473d5c137",
+      "PTBR": "Tanto faz o que você pensa. Tomei a decisão certa."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106990",
+      "source_fingerprint": "7e6be1dae70a26d9935ce2c39cc43743491d5fd6658c8a21cb62bb50c8d8058b",
+      "PTBR": "Vamos fazer rápido."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106991",
+      "source_fingerprint": "aebf873535470a7bed42b1f6d55c98e55796d2a70e838773d90511d0dc9ae08a",
+      "PTBR": "Um pouco de paciência."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106992",
+      "source_fingerprint": "27697a14b02f054ac694bdf44a57f559e0944ab75b3c03552fa39cc976e09ee1",
+      "PTBR": "Os outros não fazem ideia do que realmente precisa pra manter a coesão desta tripulação."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106993",
+      "source_fingerprint": "47e7824c5fba16c949d3e0ad892b7767605b93f77bb7f0cccb12ffc859343255",
+      "PTBR": "Você é realmente fora do comum. Me ajudou a me livrar das dúvidas, a recuperar a confiança em mim..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106994",
+      "source_fingerprint": "712d11571ab8a84247c45a4a2a6c6467ac2d0f99ae16d94df60736241e7663af",
+      "PTBR": "Fui pega de surpresa, uma capitã inexperiente que tomou decisões precipitadas que custaram a vida de muita gente."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106995",
+      "source_fingerprint": "7c5edddf8a82cc43181f723ae073a8c5aa1a74b6900a9742d6fe5d8cb4af218e",
+      "PTBR": "Dormiu bem?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106996",
+      "source_fingerprint": "8a8de7cfca1c149769536d7571acfbc4a7663f43d5d2e54d77c7a14ae28a00ee",
+      "PTBR": "Com tantas causas nobres pra defender na galáxia, como se pode gastar dinheiro com tais... futilidades?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106997",
+      "source_fingerprint": "0f26808c4a7721b7c3b37cf12fffc28ca3dffca506a84f19e53cabbb89074f72",
+      "PTBR": "Aparentemente, a caça a recompensas serviu de ocupação por alguns anos. Tipo de trabalho que pode levar longe na nossa área."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#106998",
+      "source_fingerprint": "6ecc8be42263842a53ca0abd8173672c599692c8a1b0622a3c40382f61b192a7",
+      "PTBR": "Entendo suas preocupações. Peço algo muito difícil e, neste estágio, precisa pensar duas vezes."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107000",
+      "source_fingerprint": "6b57a9fedc4aa3f4c0172b13b4763a24f80b0cecf38718ec6c3a8f05a37f6dc5",
+      "PTBR": "Em quanto tempo isso vai estar liberado?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107001",
+      "source_fingerprint": "6c728907ce33a7f21548d791b70777fb3c1a20d31d145a1734301fce36beff89",
+      "PTBR": "Pelo menos é um trabalho."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107002",
+      "source_fingerprint": "5d07a12a95be933f762abd0dd6a7ec43bdd1427be03468c587053269c046c735",
+      "PTBR": "Tão sentados na grama! Não tão brincando."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107003",
+      "source_fingerprint": "ac7a168e03030b88217b231c4f12e4aa35fa91c43f2d00e3923c1b32583091ef",
+      "PTBR": "O retorno do Interceptador vai levar todos os prêmios este ano. Acredite."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107004",
+      "source_fingerprint": "244ac0508cf7eca6e73cdeeaef7b78066019b7f51238893971e969b47fd88eb3",
+      "PTBR": "Você ia gostar de saber, né."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107005",
+      "source_fingerprint": "7767ee8f76cfbaa35277c0260af8c9e997dcd7e8fb41e2cf03205f9389dd701e",
+      "PTBR": "Você é cheio de atenções, Levat."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107006",
+      "source_fingerprint": "086ed22f08ad6476bc529f00324f627bf002434200057bc5bc8d48244e6e3bea",
+      "PTBR": "Preciso de um quarto."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107007",
+      "source_fingerprint": "c7536411496c7464edf5cbebc38a6bc6f6dad0f2ab6d911d165e6508e3d4e7d5",
+      "PTBR": "Você faria bem em entrar na Loja. Não vai querer irritar a Sarah."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107008",
+      "source_fingerprint": "723153c0636d94509f6391f31b52dedef3e03b841dfe4d3a62363913601bfe15",
+      "PTBR": "Agora, por favor, deem licença. Tenho muito trabalho. O futuro das viagens espaciais não vai se criar sozinho."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107009",
+      "source_fingerprint": "9f2940549f775a024a6ab803e041527e305f186f6a754f65d486de3fdfe45146",
+      "PTBR": "Tenho certeza que, pra você, o privilégio de realizar essa pequena tarefa já era recompensa suficiente, mas sou uma mulher de palavra."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107010",
+      "source_fingerprint": "1452d61739d11eac90cd13a9a73083d015061f5bd87d48c53de477f29a3d68c0",
+      "PTBR": "Pois é, parece que você fez o que pedi. Prometi uma compensação, aqui está."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107011",
+      "source_fingerprint": "837daaec7dcd6484213e435f4043bde47a8fc9a80ed5a17ed6c158e69ba2cb02",
+      "PTBR": "Quem quer ver como nosso jovem concorrente vai se virar contra o Posto dos Contrabandistas? Abram a porta e desejem boa sorte! Vai precisar!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107012",
+      "source_fingerprint": "4cd5bd2829c10fa225c3aff9c4b1d3bd9eecc74128f663201364a684f494568a",
+      "PTBR": "Quem quer ver como nosso jovem concorrente vai se virar contra o Posto dos Contrabandistas? Abram a porta e desejem boa sorte! Não vai ser demais!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107013",
+      "source_fingerprint": "ffe7c8a58b3f3e27aed3bd9f318833ba525bf959d93b729682dc070470d59c12",
+      "PTBR": "Sua doação é muito apreciada."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107014",
+      "source_fingerprint": "7af72cb66b9e08dd0a845e54054bfa86819f24f8788d22405ff3a10ab87e840f",
+      "PTBR": "Enfrentei uma matilha de cães kath pra consertar os preciosos droides deles. Vocês me devem uma."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107017",
+      "source_fingerprint": "2c5c85d4069c502f68513ee946045baee0d605fe9000c005d8de0ce1a418be3e",
+      "PTBR": "As coisas teriam acabado mal se você não tivesse vindo ajudar. Obrigado por tudo."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107018",
+      "source_fingerprint": "5902dad92f6d0ab3d2aac96a15abd7e9113d7353cac20f9dcee33f9116ddaec3",
+      "PTBR": "Você deve ser uma das pessoas que Imogene Salzo está entrevistando hoje."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107019",
+      "source_fingerprint": "5590ec0f0b076a4adf02185ef0ca87da35351b268195da6ea0c368eef42d7ed1",
+      "PTBR": "Mas suponho que você fez o dever de casa pouco antes da entrevista, não é? Enfim, vamos continuar."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107020",
+      "source_fingerprint": "8d714bf643dda6998a1447d82f74d56c357307808ea52ddbc7a4e580a1d89c18",
+      "PTBR": "Excelente pergunta, especialmente sabendo que quando perguntaram se você conhecia bem a BioTech, você respondeu “nenhum pouco”."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107021",
+      "source_fingerprint": "beee9ca7eeab5d42f8ac9feb6e4ac4f1c051b9c8394c923f610a3c0feae1eb53",
+      "PTBR": "Como assim, “é você ou eu”?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107023",
+      "source_fingerprint": "b720d093e79ec54f76ce71d4bd29e6e8c5148ddf7125e30957c0a2f236311e5d",
+      "PTBR": "Isso não quer dizer que eu tenha que sair da única casa que já conheci, não?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107024",
+      "source_fingerprint": "4aeeced96db753a3dfe6ecfa27cef06d0d2670fb0abdbdf3e66bc717518b4b2a",
+      "PTBR": "Eu... Eu não tinha visto por esse lado."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107025",
+      "source_fingerprint": "efbc9a76bf9fe5a89abc6f8326b3b4addf986f238a2275bb7b5ebe9e9d09159f",
+      "PTBR": "Vim apoiar a Sarah como amiga."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107026",
+      "source_fingerprint": "cac8e4c177e35f14e1e8bb140b9b38d4aec5873705079e92c7c678ecb7a40d11",
+      "PTBR": "Deveríamos nos reunir na Loja, pra ter certeza do estado de cada um."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107027",
+      "source_fingerprint": "a4377b7a02bd4fe7f0f560c40193ffc9d5a013d57661a40cde583bf1f4c9f221",
+      "PTBR": "A gente tem que ir ver os outros."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107028",
+      "source_fingerprint": "8b2c6a965311550c56f0af814b880ac38a1b9f3022486579bcc9efb492b88ff9",
+      "PTBR": "Espero que não seja tarde demais..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107029",
+      "source_fingerprint": "a1b1f830071fef424f034865a3fe3bdbc610589c8e973ac249efffe4825156c9",
+      "PTBR": "Vamos abrir caminho até a Íris. Temos gente pra salvar!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107030",
+      "source_fingerprint": "f70fe62d64470bfc01016a1701326546968d66c41abfdf6b0595a01c533e779a",
+      "PTBR": "Todos os outros estão na estação."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107031",
+      "source_fingerprint": "24b9fbd384d6e076273080cc4a07baa6f307b61d25175efaf781966134070bfb",
+      "PTBR": "Ainda tenho os artefatos, mas... pra onde vamos levá-los?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107032",
+      "source_fingerprint": "e430a74c02316106f655031f8e3ed37615a78dccfb1289430de46e23ebb6e210",
+      "PTBR": "Não... Ainda não... Me recuso a enterrar outro amigo, Sam. Não consigo... Não nos deixe!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107033",
+      "source_fingerprint": "766b574f7c0fb1fb6339f4ce482b1c5d520d52d6fc38a880a90e8be0128de35c",
+      "PTBR": "Vou me safar... depois de descansar mais um pouco..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107034",
+      "source_fingerprint": "084a533b673e1ded760530dd93f810f7c9db24835be8eb9e2a59ac538d15de98",
+      "PTBR": "Papai... Por favor... Você tem que manter os olhos abertos..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107036",
+      "source_fingerprint": "29f07ccfba80f7869d6d7f40f58d230b726e9d0a62098db1c6b203e18191b6c3",
+      "PTBR": "Ouvi um técnico dizer que é possível hackear o simulador. Pode ser minha única chance de conseguir."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107037",
+      "source_fingerprint": "b2ea12bc88267661bf87cbf9314bc0829aac9adafd744e5cbe9fb2d9e8ab1c2e",
+      "PTBR": "Capitão. Feliz em revê-lo. Espero que Jinata tenha se revelado tão entediante quanto o previsto. Tenho certeza que o comandante espera seu relatório."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107038",
+      "source_fingerprint": "3ab454f5323951dbc43677e00c63f9a5b0e16094b3be915da7eb581aed5350ec",
+      "PTBR": "Prazer em ser útil."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107039",
+      "source_fingerprint": "b03dd15b7395dc961d46930ed6fd29cb4eb40468b23492f5ed6e001e02987ed1",
+      "PTBR": "O súbito surgimento de outra grande facção chocou tanto o Império Galáctico quanto a Aliança Rebelde."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107040",
+      "source_fingerprint": "d4c4262e042d5c961582deaeb68760b430339152296ce944814aa1e890a6ce2a",
+      "PTBR": "Em mundos como Kashyyyk e Mandalore, a atividade insurgente tinha raízes na cultura das populações nativas."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107041",
+      "source_fingerprint": "61d1c127d8f189721dd29413ad27ae3a0f5465ef2df0e8faff6d18b3b676e44e",
+      "PTBR": "Hadrian é seu clone, não? Mesmo que não sejam do mesmo sexo? Como isso é possível?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107042",
+      "source_fingerprint": "5b0495cbe9275a68f5d3f241a33668430cb078f5cd55b9866b6377ea3baeceda",
+      "PTBR": "Agentes imperiais gozam de ampla liberdade operacional."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107043",
+      "source_fingerprint": "35a945a95c9eed593be239430945b85c06af7a5c85ec12f8b5fee65e6b0ce47c",
+      "PTBR": "Quando quiser."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107044",
+      "source_fingerprint": "7ebb86531724b34d35ac3883de5fd1dc27ff2e5adcb947f1ba2107554a6742b0",
+      "PTBR": "Você tá abusando da minha paciência..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107045",
+      "source_fingerprint": "06f2384c4c5bc2e193b4f1b0c5ace9ece9569fd47ee75121b0e6340d515613b8",
+      "PTBR": "Você trabalha pros Estaleiros Navais de Kuat? Talvez eu possa arranjar algo..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107046",
+      "source_fingerprint": "cf6893e1af70498d6fb6f788a475453ed4044f95e3c42cb276e0b13127d05b83",
+      "PTBR": "Isso deve se provar... interessante."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107047",
+      "source_fingerprint": "bf0d4a52ebfa4a0cf0c092ba6129279628f5441b4fc6e82ad832e5fbe26eac39",
+      "PTBR": "Espero não me arrepender de ter deixado esse Drekk vivo."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107048",
+      "source_fingerprint": "0ebcc8a54b5fd4c32e222772019be71ee01ceac12775d25eb3ff543957e8940c",
+      "PTBR": "Vocês tão nos sangrando até o último centavo, hein?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107049",
+      "source_fingerprint": "76861dd86576921708cfbbc72ed2357b723f7ba67d0854daa37e450b89661f28",
+      "PTBR": "Tô ouvindo."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107050",
+      "source_fingerprint": "e62f2778dedcc401c77d436d54bb52392f5edb96a5671545fd18d2355034ea9a",
+      "PTBR": "Não é muita coisa. Tá calmo desde o começo da guerra."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107051",
+      "source_fingerprint": "d6cb84e469be73b5318bedb27dcc452bae798f8bc4db80ba47f52aab43dbe26e",
+      "PTBR": "Preciso marcar uma reunião com o Sr. Nicolaus Slayton."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107052",
+      "source_fingerprint": "918f75f3c4fc89b0eb0c7217b8a47802e8e98406cd2036b9835e1e115eacc739",
+      "PTBR": "Acho que você tá nos confundindo com outra pessoa, camarada. Somos só dois arqueólogos."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107053",
+      "source_fingerprint": "69a7bcab0bf17bce85b7c15ef8c23cdf9f7fc95c669cefedbd725495ae211822",
+      "PTBR": "Merda... Cortaram o elevador."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107054",
+      "source_fingerprint": "9ffde8e6715b062e97d55728dc0acc2a9c828a8abc4607ded6d1ed263f2eaf4e",
+      "PTBR": "Tem um sistema de ventilação à direita do elevador, dá pra passar por lá sem ser detectado."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107055",
+      "source_fingerprint": "6c65b9523ede28e2f19daa28220ab74509218b6bee697f9d984bdee1bbfe14e5",
+      "PTBR": "Que merda. Os invasores devem ter fugido faz um tempo."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107056",
+      "source_fingerprint": "5dae8d0e8ba0f11bb98360cdd0526c2f2c83d88995625e9dcebab4e59baff497",
+      "PTBR": "Minha vida não importa. Quero sua palavra de que minha tripulação será poupada."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107057",
+      "source_fingerprint": "72921ce01151a30a3de1e09da41d46d2154e9595921eb553cc5962c320128ae0",
+      "PTBR": "Ei, vou cair de bandeja um bom pedaço do Legado de Mandalore. Diria que a gente fica quites, assim."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107058",
+      "source_fingerprint": "157e4c89d844f22c1155a3db7dc6f4961dc4640abc20ee538dfb54c2a910909b",
+      "PTBR": "Não consigo acreditar. Você serviu com essa gente. Como poderia infligir uma coisa dessas?!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107059",
+      "source_fingerprint": "6daa48a0411ae2ef9e10cabd0c8c2ab24056e42c53cb07c592627a22adda10c3",
+      "PTBR": "Integridade do casco a 65%."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107060",
+      "source_fingerprint": "04492b963a5558745f2d358106ffa2db7258b81c496e76d273235dd0b475b7a1",
+      "PTBR": "Vamos todo mundo! Última chamada! Repelam eles!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107062",
+      "source_fingerprint": "ae30ce742f1d6e0577239ce919ef1c22533d48c8e81df2e81303f1d6b79f1401",
+      "PTBR": "Fogo à vontade! Ha!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107063",
+      "source_fingerprint": "ebba7b6d51aba6b490ada7131abe2083ef597a18d5dd29e83b9c8bf21851894c",
+      "PTBR": "Escudos eletromagnéticos operacionais."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107064",
+      "source_fingerprint": "c76e25c38caa341d1dbdbd772ed28624729ff66b0bf49527c8a1a196b0c5cbd8",
+      "PTBR": "Rota mantida."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107065",
+      "source_fingerprint": "32384b9d8130a978857dc39b7a8bdd7ca709b21e5036b7903a773ed27d2a06fa",
+      "PTBR": "Merda, nosso armamento foi atingido! Não dá mais pra atirar!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107069",
+      "source_fingerprint": "26202c009b2eafdbfb28b459569dc9549a5287a9a8567e5a9187bfa3a949467c",
+      "PTBR": "Erros desconhecidos em todos os circuitos..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107070",
+      "source_fingerprint": "b236700d7bab62c5ba0d80e4c08f16956a5b2387198501278493df859aea0ce1",
+      "PTBR": "Poderia guardar sua arma? Isso me estressa."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107071",
+      "source_fingerprint": "dc8fb508921058d462d9ae94018d3081e3755ef069a43828ed6f6466ffd082e1",
+      "PTBR": "Não vejo nada."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107072",
+      "source_fingerprint": "e62fce21f2c44ae75b986e5f13957aa5bceb196c41bd2bba4e0250183b037aa9",
+      "PTBR": "Tenho o suspeito em vista!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107073",
+      "source_fingerprint": "24669be0442efe24f2e03e292385b2df921de5e533e57a94dfdfca3ae141936a",
+      "PTBR": "Mexam-se!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107074",
+      "source_fingerprint": "42aa8c071236ab4b096cb5fbd59af619bae79feba192444c925d9192df777781",
+      "PTBR": "Um cadáver. Rápido, revistem a área!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107075",
+      "source_fingerprint": "661f22ff645cd7fe5bcfed8231ad0962505dff41c5dfcd0f249b4db1dbdb7ab4",
+      "PTBR": "Hã?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107076",
+      "source_fingerprint": "d7f33081f98e777d3f92e5abc5507e8b91f960c36144bb19ef6b33ddf5ecc576",
+      "PTBR": "Não gostava deles, de qualquer forma."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107077",
+      "source_fingerprint": "65090de8f2d8f53c402df647f7b07106a25e75359bfee71eed86a02dd8b76c72",
+      "PTBR": "Eu também tenho coisas pra fazer."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107078",
+      "source_fingerprint": "3797457722928f28248fa3dcbaab1b9c2d949300657ea0751c5453e8d73156c5",
+      "PTBR": "Vão embora. Agora."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107079",
+      "source_fingerprint": "7087ac7d0d027f25d3748594fdd46abf363423ac61580fe81eed4e73fcf3180c",
+      "PTBR": "Devo tá imaginando coisas."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107080",
+      "source_fingerprint": "5155c39fb655cee850d204e553848ca5f8fc677580a678c69b527b0df5788ada",
+      "PTBR": "Ela tá lá! Eu a peguei!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107081",
+      "source_fingerprint": "9a0b72aa334cae8d4355f870d15258b86d80f645692e9948fb7f557023100060",
+      "PTBR": "Passar por lutos... A vida é alguma vez mais dolorosa que nesses momentos?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107082",
+      "source_fingerprint": "30a6fa2ba1a8adc97cdbaace37984a2566604be6bb84767ad260f929cd5a3340",
+      "PTBR": "Você também tá de luto, Andreja. Do seu jeito."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107083",
+      "source_fingerprint": "55082238f517fe1fafa76d3ad56a3d55a48dbd9ff3c2c8ba9018e827a3639ebe",
+      "PTBR": "O Imperador te leva. É assim."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107084",
+      "source_fingerprint": "aecd168c05fc327f7049faa28874ae6b2a456ed07c402c2d2806c734e8f13ba5",
+      "PTBR": "Você fez tudo isso? Quando?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107085",
+      "source_fingerprint": "f146d7fe95e60f59dab02dccf3f7bf7ff26428a385790e5612751f6614c39367",
+      "PTBR": "Você foi no funeral do Ervin?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107086",
+      "source_fingerprint": "32e86ec4c00230b8361d754f20f41b13107124704966aa0f32794524185438ec",
+      "PTBR": "Precisa de ajuda?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107087",
+      "source_fingerprint": "0624d0f7e338f89819f41560c589095161862203d9537b99e7a75b7b71187606",
+      "PTBR": "Preparem-se para um novo engajamento."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107088",
+      "source_fingerprint": "04d1cdf3cde780d50723bd6e9a5554dacf56988ee59608ae4296fc799d565cb4",
+      "PTBR": "Aliado gerado."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107089",
+      "source_fingerprint": "21c2d7012a1c2a5ce93ebac2f099e08262b23d3db97dd630380d841e0bda8879",
+      "PTBR": "Olá. Antigos vencedores são sempre bem-vindos aqui."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107090",
+      "source_fingerprint": "6678bf799175a46241fab9f1fb2fd946191dbeb0bc072e278a0992444371942f",
+      "PTBR": "Temos alguns. Olhem só."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107091",
+      "source_fingerprint": "b700b73a04af66155630719676ff97602c49efa8f6c1915b936abd9517dc50cf",
+      "PTBR": "Aceitei bem esse copo mais cedo..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107092",
+      "source_fingerprint": "ce00261b54fa49d4281df36eaf015311446ac558b27e005a2679a025a75e8ca2",
+      "PTBR": "Tem compromisso?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107093",
+      "source_fingerprint": "7088f8a7edc60452783f9765e88c1e74c6903e6b07b4053e049d42f9ef12cecf",
+      "PTBR": "Estávamos na sua presença desde o começo, e os seus nunca souberam."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107094",
+      "source_fingerprint": "03c93059784a24d617dedc6695957feccfc08068ccde7ea78260655c4fe70d2b",
+      "PTBR": "Você persegue um plano de existência tão distante do seu que sua ignorância o cegou."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107095",
+      "source_fingerprint": "675f0c532e56aa422585add9fd2c1ce993d0dd84dd1682501007a053c9f9760e",
+      "PTBR": "Lembre-se do nosso acordo."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107096",
+      "source_fingerprint": "bcff6fb5847f2a3542b1c088ed2e63eb589657c830ad06593b880a66df4bfab5",
+      "PTBR": "Bem que esperamos."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107097",
+      "source_fingerprint": "48d2a7a7b3c90f1a489802895b54f14f0c23d2029a3b70fb3ce37909ce3d9ec5",
+      "PTBR": "Faz quanto tempo que você serve, a propósito?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107098",
+      "source_fingerprint": "bde32a75bc5cd933ce83804142da89e15bb54d1e616c39c8068bdd7548c34b81",
+      "PTBR": "A colonia foi aniquilada pelo que seria um rakghoul mutado. A gente resolveu e trouxe uma amostra pra análise."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107099",
+      "source_fingerprint": "d33d25af3f720d9dca76b0fe398d4653c28cff986de03533169aa9eb71c7154c",
+      "PTBR": "Então, nosso modo de vida mesmo tá em perigo."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107100",
+      "source_fingerprint": "ed9c666c479fcf61b1fe459bebaa75198dcbcc169ae8faa573b763cdd3dcda6e",
+      "PTBR": "Então, se existe a menor chance de que os horrimorfos... possam chegar instantaneamente à maturidade, como este ou os que aniquilaram Londinion..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107101",
+      "source_fingerprint": "a633228950ce56be18eab4ef92142447775de62097ec6c835e1ab1d2d96bf314",
+      "PTBR": "Geralmente, a maturação deles leva décadas, até séculos... Só que Jinata é uma colônia recente."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107102",
+      "source_fingerprint": "6c6cf0cb2a5537d34309fab33b36a2df05b1978852732b03890aeccca63ceb33",
+      "PTBR": "Sim, mas rakghouls são uma espécie invasiva. Eles seguem humanos onde quer que vão, pela galáxia toda."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107103",
+      "source_fingerprint": "04d424d286bb55454538176eb027539a5ddb3fad2d13e183e32f8bffb4fe4d77",
+      "PTBR": "Ninguém quer um agente morto que tentou fazer o herói."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107104",
+      "source_fingerprint": "aea9b2ef078afea14aa22a2af0dca83db14b8593a9ba63a4e3be71637e80da7f",
+      "PTBR": "Não quero morrer!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107105",
+      "source_fingerprint": "1bb87be1ec4bd58f4d0589c6d4cb491c96537d7557a1d6eb5fe3cd895b60c749",
+      "PTBR": "É..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107106",
+      "source_fingerprint": "3c783387313887dc3bb558408a391dabf8d188d038140f45129070b76a33affe",
+      "PTBR": "Disseram que acabou. Que a gente podia voltar a trabalhar. Como se eu fosse voltar pro escritório depois disso."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107107",
+      "source_fingerprint": "58d29f44af19f3c1bdc33ad6e763d31d496ebc52428640b785129abf1cad29ab",
+      "PTBR": "A gente pode descansar depois do debriefing."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107108",
+      "source_fingerprint": "62fcebdce74145a4df9d080c0473e006e45c7259bd62efc2cdece2002ed3b264",
+      "PTBR": "Isolem a Cidade Baixa e contenham a epidemia. Façam discretamente."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107109",
+      "source_fingerprint": "84c65c50bce2771635aef35b524a4243fd2658edcf050379acc9e911a2c39ce0",
+      "PTBR": "E se isso te afetar... bem, tente resistir. Foque, verifique bem que você tá mirando num alien e não num humano antes de atirar, e vai dar tudo certo."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107110",
+      "source_fingerprint": "f18e256b1d848b378f12720ca0b1d996762e13b46cb71f42d49bb4241ecd51d3",
+      "PTBR": "Mas o elo se rompe se matar o horrimorfo, então se a gente encontrar pessoas controladas, a primeira coisa a fazer é matar a criatura."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107111",
+      "source_fingerprint": "456382a72e32513fe422d6f5c1f972cd3fb0f10680d3b218fb8e0f6289aa0334",
+      "PTBR": "Isso não afeta todo mundo do mesmo jeito, mas pra alguns os rakghouls ficam de repente... inofensivos... e todo o resto lhes parece uma ameaça."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107112",
+      "source_fingerprint": "e3add3ddd4849db7eee20a137fc7fce2f431c901d1870ae6b8580034a601736e",
+      "PTBR": "Sim. Rakghouls velhos são capazes de projetar feromônios."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107113",
+      "source_fingerprint": "8460b294bd2d3f2c003d8cf98e71259cc4a6eb706b0bc3cd551fcbc6dccc9bba",
+      "PTBR": "Tem outros membros do seu programa? Outros clones?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107114",
+      "source_fingerprint": "21b2e9994b8eef615b2df540a2ae1c615350175f81cda6e872689aee63074e23",
+      "PTBR": "Precisamos de alguém que tenha provado que pode vencer a adversidade. Com você, é o caso."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107115",
+      "source_fingerprint": "939f6f91a8ea1d0d4e2866782678ea448a861b60fa210bff8fc8b3d63e923bcf",
+      "PTBR": "A inação pode levar à tragédia. Entendo sua hesitação, contanto que seja racional e não motivada pelo medo."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107116",
+      "source_fingerprint": "13bf1aa4b3736b8fbcc62ca39e0f1f0c976134f2cd1f6f3f1a9e8e378a1b690e",
+      "PTBR": "Isso promete ser ainda mais complicado que em Jinata."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107117",
+      "source_fingerprint": "89d7c665c216876de18301d2504118654cc91f8f3a2316c9f6938852e6f1d3bf",
+      "PTBR": "Escutem, vocês não têm que agir sozinhos. Tenho uma equipe pronta pro despliegue se precisar."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107118",
+      "source_fingerprint": "dcdebe388027534d51c9cb5bae021aa5400665952710d2fcadea6f884bc864b6",
+      "PTBR": "Vai ficar melhor quando eu puder relaxar um pouco."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107119",
+      "source_fingerprint": "f59faf422f1712dbb04ca32b2064941e15d9604b23fa90ffaff1824506cb2fbc",
+      "PTBR": "Vocês tão aqui pra uma reunião com a SyntheTech Industries, é isso?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107120",
+      "source_fingerprint": "95445d8fd9c966e1e1ee67efb34d09a0212713ab8405bcade92986db0f08b2bd",
+      "PTBR": "Espero não me arrepender, mas eu acredito em você. Por enquanto."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107121",
+      "source_fingerprint": "30719bd4eeec483569d6e34e2edd948e3525558af4ee144e9c6b35e9a2a0fc36",
+      "PTBR": "A White Thranta Shipping Company faria melhor em não se associar a eles."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107122",
+      "source_fingerprint": "041e30ed68627a530b2d92ba788a129dfc16eeb88c22be5f9b605280d8363c37",
+      "PTBR": "Talvez eu devesse olhar a análise de risco mais de perto."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107123",
+      "source_fingerprint": "39e312274eab7aaf6c809e52c37e3f30111ea632460ebadf461fab0aad03746f",
+      "PTBR": "Pelo que você diz, eles são uma bomba-relógio... o que faz deles bem maus parceiros."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107127",
+      "source_fingerprint": "1ded879524c8427bf13606c0caf11ab0744ee141633eb8519d8e4e37940fb8c7",
+      "PTBR": "Não é um pouquinho excessivo?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107135",
+      "source_fingerprint": "a605d5974bb24caa5a1159ac8b744a39ba9f7022790e22cfb57dca278935dfa1",
+      "PTBR": "Então você será enterrado aqui como os outros! Enfrentar uma Irmã da Noite de Dathomir é nos enfrentar a todas!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107141",
+      "source_fingerprint": "7cc21505d3d084a4709daed92db2a954fede4d3c88f33e60cf8f4e8b6e1b8216",
+      "PTBR": "Ei, olá. Primeira vez que te vejo por aqui. O que te traz à Toca?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107150",
+      "source_fingerprint": "7df5319429e2497856096a293b8708657faa9ce0a34a96aa47fd0ebbe0be9f87",
+      "PTBR": "Quem é Veena?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107152",
+      "source_fingerprint": "cc70beb2dd864433bea4d36e0304ea2599ec5ef02dffc2c4d3cd62239cc63c62",
+      "PTBR": "Então, você vai resolver meu probleminha?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107157",
+      "source_fingerprint": "5865940e548ca79d4ea285f18953cdfb148ddb08f37d0b62c106be3f5c67a789",
+      "PTBR": "Devo provavelmente falar com meu comandante primeiro, não?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107160",
+      "source_fingerprint": "4948c2d7f248129e050b8e46bb146041982dbd71cda58d42cb01a7bca0870cf8",
+      "PTBR": "Saqueadores? O que é isso?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107162",
+      "source_fingerprint": "73dea4f71862ff270f710825a66d9b9dc482b74b9e4957b6e3896afb3c39685f",
+      "PTBR": "Talvez você devesse começar ajudando as pessoas, e depois falar de recompensa?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107166",
+      "source_fingerprint": "a8de59a0ea2c16f422e8b70d27e0e724d77ada5acb35dbe2e06bdf178f8637ca",
+      "PTBR": "Draven, ele acha mesmo que pode ditar os próprios termos?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107167",
+      "source_fingerprint": "cf900a712e326764f66d2fc2c7da9956207b7ccf6ae43e5acba8d9946baca716",
+      "PTBR": "Bora, discutam mais rápido! Já deu de esperar."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107170",
+      "source_fingerprint": "ff54419cb24fe9cdb733aa1d09fb06bd81def1e5f35bbf1004a1f4d44f751120",
+      "PTBR": "Não esqueçam: entreguem os recursos necessários. Fim da conversa."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107171",
+      "source_fingerprint": "c00c59a0702fb118d49f33453b6abd100df78ab56a7c83579701404c8678549b",
+      "PTBR": "Por que as pessoas se escondem?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107176",
+      "source_fingerprint": "4e56b174465fdcbc648526ef534bc2b33f360966677ad73b5c1936c964f3801a",
+      "PTBR": "É isso. Entusiasmo! Vamos continuar."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107178",
+      "source_fingerprint": "2da7167f34a775373777124e38f2401fc449398c8019c6c199f4495f7b316e5e",
+      "PTBR": "Show! Isso me... isso me dá total confiança pro que vem!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107181",
+      "source_fingerprint": "a029addf488eb609fea3d87d834f612477eecd91ddda09a979aaca11c839a8ab",
+      "PTBR": "Tão nos alvejando!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107182",
+      "source_fingerprint": "a5286de55a5dd31e680c20cab1303f219b9e706c2f0ea9220a926d38bbd36168",
+      "PTBR": "Acabou!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107184",
+      "source_fingerprint": "14a891a8c0a317441658fc18c60bc968689c79884cd17ed1319cc3726d30aeb7",
+      "PTBR": "Sim...?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107185",
+      "source_fingerprint": "07e03cbb438d9fd6093cc74aeb645ca75edfe5aa3d965e1035d4f509883b2f77",
+      "PTBR": "Como você tá depois dessa emboscada dos Yuuzhan Vong?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107189",
+      "source_fingerprint": "e7748928c465a5cccf6fad657e902a25e278b22d5a1587fbefc187c43056ba32",
+      "PTBR": "Que? Mas por que esse lugar infernal escolheria trazer de volta uma abominação dessas?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107190",
+      "source_fingerprint": "42b9fbc9d15aac2f86f268123ac453569cb80b638df6d79f9b65bff83abbb1ca",
+      "PTBR": "São uniformes da Aliança Rebelde. Qual sua unidade?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107196",
+      "source_fingerprint": "01fab7fb13dbfd0461713581942734691fd4fb39cd981267cdccdf35b9aa7499",
+      "PTBR": "Tô ficando sem... Merda! Tarde demais!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107199",
+      "source_fingerprint": "b746935059156c66846cb2efeb10deb17ddc2dacb92e5f5e7c5bb45dbd111154",
+      "PTBR": "Você acha mesmo que é boa ideia? Porque, pra ser honesto, por enquanto parece uma ideia desastrosa."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107204",
+      "source_fingerprint": "78f04b453657d37d4daa7f4a9744b97fb93f6d7eda3ccce45a048764d18c4ca2",
+      "PTBR": "Seriam capazes de recuperar a amostra na Cidade de Dantoo?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107209",
+      "source_fingerprint": "86af0a1b82c5573ee4f0aceeadb1537fdb3818034c345098a87b5298bd17401e",
+      "PTBR": "Sabia que o Camden foi demitido? Aposta que o Bayu pressionou."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107214",
+      "source_fingerprint": "05f6491ecf2b7840ade1fb5dffa64b44fd2d267b9c40bff27e5533bd25cc6ea8",
+      "PTBR": "Foi meu espírito e meu charme que calaram você?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107216",
+      "source_fingerprint": "08ddfea7555856dd8d87a340ffdcb19434b097bdf9ec9628cd3ca66d587b98fd",
+      "PTBR": "Muito bem. Se eu puder ajudar, não hesite em me avisar. Bom dia!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107218",
+      "source_fingerprint": "fd7137bbf56f2cf76510aab47d7ee3c1950c6f9dee204399d17a94f1181f547e",
+      "PTBR": "O totó da Masako realmente farejou algo? Duvido que tenha feito sozinho."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107219",
+      "source_fingerprint": "70d33b17a877ed14027ef43e8f9e569fedac7dd1cf98123cd09c0fc60ce6dbce",
+      "PTBR": "Hmm. As interferências constantes do Dalton? É bem possível..."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107223",
+      "source_fingerprint": "1533dd1ce67f0b2e421e5f4c7e6efcdb07f6c93f8004c5ec4c1ff514e006f50c",
+      "PTBR": "Você está preso!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107226",
+      "source_fingerprint": "e17fe01cc4f89d5a994cfd257b577fd262eec15a0c634ecec2faad6e72da1f6a",
+      "PTBR": "Espero que tenham gostado do espetáculo. Encontraram algo?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107227",
+      "source_fingerprint": "c5e28943eb0712c5279ce2987164ae972b1a432586d72e306986ea01c72d34dd",
+      "PTBR": "Você! Eu sabia que não dava pra confiar em você!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107228",
+      "source_fingerprint": "409600155a5699a10dc64bfcae8481b56b726b8d6d02e4a477a6fad77ea388ac",
+      "PTBR": "Você trabalha pra Reliant Medical? Te pagam por internação? Pergunto porque se eu beber isso, é lá que vou parar."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107232",
+      "source_fingerprint": "6af08a2c14f9fe66dbb9c9351f62348c3c1c50e70ca204255ed97af7cecae5f6",
+      "PTBR": "Segurança!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107233",
+      "source_fingerprint": "f6a8c990f423b579d0f2ebf8f9284f2fd852fd41e96e81bc6660176d0ecf72a3",
+      "PTBR": "Pois é, você me diz algo. O Sítio de Escavação de Geonosis, é isso?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107234",
+      "source_fingerprint": "fec351717ba4ceb2d81e7db7c954585b37612181bd55905403379ade672b50bc",
+      "PTBR": "O que você fez pra irritar o Bayu, o Hutt?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107242",
+      "source_fingerprint": "2bd6a6360e4342a3afe6137bf3c3b09fa6d0736d6aa30a119c50f520caadcc40",
+      "PTBR": "Essa visão... você também teve? Era terrível... Você tá me dizendo que tem algo nas Regiões Desconhecidas que assustava até os Vong? Isso me faz reconsiderar a ideia de ficar aqui."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107246",
+      "source_fingerprint": "fbb3f596c3d54ef5b15581e1406d5e7835b63d893f157b1555ceaf8b06ddf7d3",
+      "PTBR": "Francamente, te aposto um mês de salário que ele nunca esteve tão vulnerável. É perfeito!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107250",
+      "source_fingerprint": "da0bf76f6acf6a2511e1318c140c6ce636b787b948e1eba9a2b4c252ad9ca874",
+      "PTBR": "Se a gente economizasse pelo menos dez por cento da entrada, o clã bancário podia nos emprestar o resto."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107254",
+      "source_fingerprint": "4c9690f46323e946c414468163dfabc122cc93716373bdd4e6efbf13358ac780",
+      "PTBR": "Tão te esperando em outro lugar? Entendo."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107261",
+      "source_fingerprint": "b6397b197b7b32ba345eda3439850003c35551a6d4cbdc1725ba37a332c8f6e1",
+      "PTBR": "É... hum... segredo da empresa. Vistos os laços da Sienar com o Império, todo comportamento julgado... perturbador deve ser... “corrigido”."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107262",
+      "source_fingerprint": "482e535be6766a6c1eae69aa5b31ee0364c81d58a1d08bd7c53a22920238a30f",
+      "PTBR": "Enfim, ela vive no espaço e vai de planeta em planeta ajudando gente triste ou que precisa de ajuda. Ela é demais!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107264",
+      "source_fingerprint": "b27bf1f44d45b8985a1769f0fb52b31963c72a9f72b06ccbac1f41660597f255",
+      "PTBR": "É a “rã espacial da Orla Exterior”, é um pessoinha que inventei!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107265",
+      "source_fingerprint": "d955dcd2c4187144d90e2e91fce8e6873d70cf367c0d43e94ab8a9103ed62f6b",
+      "PTBR": "Rumores, por aqui?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107267",
+      "source_fingerprint": "c2295e4afc29baad43b191dcec0a6eb18acea1a4a3ebf2e627030b2fedc22dc0",
+      "PTBR": "Algo te incomoda. Tá tudo bem?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107270",
+      "source_fingerprint": "e1a2ba07a650834ad3981e95de3cc1fa9e0448366ede2a342e0a98f3a1f6f670",
+      "PTBR": "Como? Desculpe, mas a Reliant exige pagamento por todo serviço médico."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107277",
+      "source_fingerprint": "37c724d7aa588c1808d7301aaac24c8990b4c87a08d7274252e77371e425cc4f",
+      "PTBR": "Você tem que fazer uma entrega no porto espacial da Gallofree? Você tá no lugar certo."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107278",
+      "source_fingerprint": "d36ac15a0b419aaf83aa943e59a61a39fd5a0922546a0a1b5f5f9bb5a1f12715",
+      "PTBR": "O inimigo ferrou nossos escudos. Precisa restaurá-los!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107279",
+      "source_fingerprint": "88d6c396ad4beb9fad418ba8b6ae82c83a233401bec3cffa45749e182802bf90",
+      "PTBR": "Neutralizem esta nave imediatamente!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107282",
+      "source_fingerprint": "bd3283f0b6bf6b06440ec0b622441e6ce7d5f5d1c08681ab3a262150910b3ede",
+      "PTBR": "Contatei alguns dos outros ramos. Aceitaram me dar um pouco, mas não têm como enviar, e eu não tenho nave. O que eu faço?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107285",
+      "source_fingerprint": "8311df1932bb65490859ece9fabf0a258b88dd4e5aaf6a4faad0bade4c3dae3c",
+      "PTBR": "Você falava de um bairro de latas? O que é isso?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107287",
+      "source_fingerprint": "db0fe6e01bbbcc21dbddb7df71f28cbb6ac3f989b77329f31a4cb1dfd53c1a7c",
+      "PTBR": "Tem perigos específicos dos quais cuidar em Titã?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107289",
+      "source_fingerprint": "7adf72a35de87cef6cd00e0ee8e3998d059001c54fc5023db1086e447652d96d",
+      "PTBR": "Ninguém me escapa!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107291",
+      "source_fingerprint": "3aa9db47bbe6f37af262bd9e6ff21d58218f1bfaf607cc7e61b97bf930f1c3ab",
+      "PTBR": "Reparos terminados, motores funcionando!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107292",
+      "source_fingerprint": "58d8a256564f2c8c95d300ede2bfaaf69436de3566e0cd09c589afc2daf819d1",
+      "PTBR": "Reparo dos motores terminado!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107293",
+      "source_fingerprint": "6d6b4c11714df1e933f67c80218624a9e51d4acf39f5e139603b76a8c68498f4",
+      "PTBR": "Reparo bem-sucedido e propulsores OK!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107301",
+      "source_fingerprint": "1db3f399adef6931f876105ec6ef59083e47c9c52c95f3240bed8c43654e9c72",
+      "PTBR": "Tem que se adaptar, como você diz. Não é justamente isso que levou ao desenvolvimento original do neuroforçador?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107303",
+      "source_fingerprint": "433f3ddb459da702cd72b40c58069e630bcfb2aa0372bce73f51f857cd269b77",
+      "PTBR": "O que te faz dizer isso?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107305",
+      "source_fingerprint": "00138f8393cc526334f2a9b423c600c7b0410052329ba3cee4fd45694aca5026",
+      "PTBR": "E eu pedi pra não contar nada, por razões que eu expliquei claramente!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107322",
+      "source_fingerprint": "f0285d265d462624f5b0c9e22332f782ab8f0d1333348c13e006c3f941a4bded",
+      "PTBR": "O vencedor leva tudo, é bem assim que se diz?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107325",
+      "source_fingerprint": "f0c16f29de19426f0d1ed5e8fed6b6116a08c1fcc74de82d4be574b4ef137a42",
+      "PTBR": "Parece que um terminal foi conectado aqui. Talvez planejassem reprogramar os droides?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107332",
+      "source_fingerprint": "cbb1db7bad6cdf111e56f8b3e666f6e04f2228e8c49ce7c2b3d973d56c3de2b6",
+      "PTBR": "Senhora, os droides tão esvaziando nossas reservas de acetileno bem mais rápido que o previsto. Poderia fazer outro pedido, por acaso?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107341",
+      "source_fingerprint": "5b82bb10a1b5a692ade585d10e5586bbd810d4c2c0f445408a29db7a228b3a87",
+      "PTBR": "Me siga, vamos ver como alguém que trabalha “duro” e “com zelo” faz seu trabalho."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107344",
+      "source_fingerprint": "e97520848df7398b9b1e77d97999537d468fb95eb8c34567dae6218436b152c1",
+      "PTBR": "Nunca se sabe no que a gente pode cair, né? Até mais."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107345",
+      "source_fingerprint": "c94a06f618bbfb8b147762fcade2cd5f01ada05c6df314e762afd27fc9ee779c",
+      "PTBR": "Precisa de algo? A... a gente vai fazer o melhor que puder."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107349",
+      "source_fingerprint": "9f6872eb5757fc6734b9a08f68d2fe380040d726e863c25fc3983f719033ad9c",
+      "PTBR": "Esta cidade é horrível, deveria ser proibida!"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107355",
+      "source_fingerprint": "d267ee7823bc5f7fc8c1026052131662b99e4a8e9136a426528533fe9449c521",
+      "PTBR": "James Newill e seus amigos da “Aliança dos Mercadores” tão no caminho certo, mas passam o tempo reclamando, nunca resolvendo seus problemas."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107357",
+      "source_fingerprint": "4a25457926503bac884a3ff434d3d5f3b8dd33368cd946175fa837c71f299418",
+      "PTBR": "Tinha mais alguma coisa?"
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107035",
+      "source_fingerprint": "ba7d9f86f8aa3e13713bb85d747b15b6b0b863eaab1bf4f247009fbf4b22e730",
+      "PTBR": "E eu direi que é nossa especialidade. Mas num nível ligeiramente superior."
+    },
+    {
+      "id": "Strings/Starfield_en.ILSTRINGS#107302",
+      "source_fingerprint": "5820faaf8fa8e7ad90016999518b25f746675edbac10d9d844ec06561249f220",
+      "PTBR": "Suponho que sim, mas não é justamente essa atitude que causou esta situação?"
+    }
+  ]
+}

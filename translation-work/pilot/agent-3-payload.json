@@ -1,0 +1,1766 @@
+{
+  "generation": "a44a35b9ef8b174e15049e457b55a9696fb9429d61ac322316c2188642c2a811",
+  "expected_count": 352,
+  "updates": [
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C2D5:DESC:1",
+      "source_fingerprint": "1ef8f0403e086b1c01d7fe89ebec53f767b2bf37b23b3455d46b87a46af72d1b",
+      "PTBR": "Os módulos de habitação dos Estaleiros Mon Calamari existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C2D6:DESC:1",
+      "source_fingerprint": "892268286c89d90306206a92c6c22bcc4171fe0a9e9c013a0b53281e7fd727c9",
+      "PTBR": "Os módulos de habitação dos Estaleiros Mon Calamari existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C2D7:DESC:1",
+      "source_fingerprint": "509c79c620f90efbfdd02320399c208ca02cf8f3d588ff6335121cdaf918383f",
+      "PTBR": "Os módulos de habitação dos Estaleiros Mon Calamari existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C2D8:DESC:1",
+      "source_fingerprint": "73c6d25b4b79220639099a0d6acf967510edb94e0d0b4d2cc8d917fe052da4e0",
+      "PTBR": "Os módulos de habitação dos Estaleiros Mon Calamari existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C2D9:DESC:1",
+      "source_fingerprint": "8b4922f611a2699eef0912e3891a4a8dadff6608d6b92f12942a1af61efe8b12",
+      "PTBR": "Os módulos de habitação dos Estaleiros Mon Calamari existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C2DA:DESC:1",
+      "source_fingerprint": "ec8ffab599b2af042380079a2e7c7ba0d0e24918f4e8927ade8a550adfa30590",
+      "PTBR": "Os módulos de habitação dos Estaleiros Mon Calamari existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C2DB:DESC:1",
+      "source_fingerprint": "13f69d52b897b0d86b4f543b1041325b4ef543f654a9099349faa14202ea956e",
+      "PTBR": "Os módulos de habitação dos Estaleiros Mon Calamari existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C2DC:DESC:1",
+      "source_fingerprint": "6a3aeee58b5b5bc77a8747ac6a529e1a6e73c2aa4e223a0c178c355f0282191d",
+      "PTBR": "Os módulos de habitação dos Estaleiros Mon Calamari existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C2DD:DESC:1",
+      "source_fingerprint": "e70ef4ffcaceb08f416f18b511800f2f5709ed064b4c2b52432f3dc0908a4467",
+      "PTBR": "Os módulos de habitação dos Estaleiros Mon Calamari existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C2DE:DESC:1",
+      "source_fingerprint": "5c80a6e6cb05935caa74f6aec23690285ed2cdd95a1f568065d3160406bed198",
+      "PTBR": "Os módulos de habitação dos Estaleiros Mon Calamari existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C2DF:DESC:1",
+      "source_fingerprint": "603f5cf9e020a6433754b1b9115744dc5eaf5850f7ff51eadd4ba08099109cfe",
+      "PTBR": "Os módulos de habitação dos Estaleiros Mon Calamari existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C2E0:DESC:1",
+      "source_fingerprint": "868953b81db3772ff81fef39e1f22d34d346f78da3d1d9f758e9b16902662145",
+      "PTBR": "Os módulos de habitação dos Estaleiros Mon Calamari existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C2E1:DESC:1",
+      "source_fingerprint": "8bd163dc320c05d723ab75c0d9a77f0fba9da0bf7a73bbf85487b4d2e632d97d",
+      "PTBR": "Os módulos de habitação dos Estaleiros Mon Calamari existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C2E2:DESC:1",
+      "source_fingerprint": "814d86446aa89300e4bcfc6ce779252f7608f70ec8672235ac7be6f840864e47",
+      "PTBR": "Os módulos de habitação dos Estaleiros Mon Calamari existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C2E3:DESC:1",
+      "source_fingerprint": "3f5593257196966a15d5a424d032806592a7957345925daf38a3ecfae87a0958",
+      "PTBR": "Os módulos de habitação dos Estaleiros Mon Calamari existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C2E4:DESC:1",
+      "source_fingerprint": "b47b29464f8c161187fffda6aafda35ddc8c62fb1be9bbe248521eeab092a7a9",
+      "PTBR": "Os módulos de habitação dos Estaleiros Mon Calamari existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C2E5:DESC:1",
+      "source_fingerprint": "f5d9b096ef8249c31f3aec3b4a76c2c273b3ba5cf565321a5ef833a3ad557de7",
+      "PTBR": "Os módulos de habitação dos Estaleiros Mon Calamari existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C2E6:DESC:1",
+      "source_fingerprint": "2ce4b746ff12ca4fee234fdbc36722744b9c170de5a63664f170c778720eefab",
+      "PTBR": "Os módulos de habitação dos Estaleiros Mon Calamari existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C2E7:DESC:1",
+      "source_fingerprint": "d04491e282a05fff5e731ca9ab87a41d2f8a3e2c93658cfaafe052f7d82d2854",
+      "PTBR": "Os módulos de habitação dos Estaleiros Mon Calamari existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C308:DESC:1",
+      "source_fingerprint": "2884fbe554a8a34d5b359b4888c45040c483df16d78f730b9ac65a82dc484e6f",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C309:DESC:1",
+      "source_fingerprint": "c2478e4fe8ccb108a8f44c9cc0b660f73b06cf4817f703d70403c70b015e4067",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C313:DESC:1",
+      "source_fingerprint": "1f230c2771274a6bb328721ead416f14057917d3f65ae41d39e714b540396959",
+      "PTBR": "Os trens de pouso de implantação automática permitem que sua nave pouse mesmo nos terrenos mais acidentados."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C314:DESC:1",
+      "source_fingerprint": "e58ecfdb83be5879959402287c9874896ce708aaef15cc60f14ac9faefd8abd7",
+      "PTBR": "Os trens de pouso de implantação automática permitem que sua nave pouse mesmo nos terrenos mais acidentados."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021C315:DESC:1",
+      "source_fingerprint": "730bc05b5b3bece50ab942862bb22a5db41078bc33acfe57684b8c4f8d6b6ace",
+      "PTBR": "Os trens de pouso de implantação automática permitem que sua nave pouse mesmo nos terrenos mais acidentados."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021CE3D:DESC:1",
+      "source_fingerprint": "b4f90d913adf2de6c13a69355b64fa4f04b65952cb5e46ec1745f45bd4546a68",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021CE40:DESC:1",
+      "source_fingerprint": "be0843ae1b7428330025cad5491ab1c9d37e8918bceb3354ae11844db70b8e2f",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021CE4F:DESC:1",
+      "source_fingerprint": "df88f37033400e39e5cc45f2bf4c50058b332e931b64776937208eb1fad943a2",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021CE51:DESC:1",
+      "source_fingerprint": "5574ca03e7ef177e40c0bc7deae0dc7879afe5818e88383557d7576f0491b584",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0021F548:DESC:1",
+      "source_fingerprint": "73090f0fdb5f803b79f7bf1fe14a5ff48574d29c235a6e02d62c1f9cf0b13005",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00221156:DESC:1",
+      "source_fingerprint": "deca21fc4118b16a8d8fe10b7c03b73e5de21c0ce67b1e921089ebd7760cfb83",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00221157:DESC:1",
+      "source_fingerprint": "0d68e43f6ffce3f4a924bb4bbdd5037b0481434ed94405ead03b9b586870c59b",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00221158:DESC:1",
+      "source_fingerprint": "f137f78f2b3f70a00b292e8845d78bc56edd2353b493c46699f04a57f57e030a",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00221159:DESC:1",
+      "source_fingerprint": "3cece9fcdebbb1f5b347ae972d379c526056ac91737e20e7552b3e1dc6200840",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002233C9:DESC:1",
+      "source_fingerprint": "dd62f9f01d4721753e3cbb43f7d634963bd444966176c41633a419a1526bc752",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002233CA:DESC:1",
+      "source_fingerprint": "5bbb922f76dda00dffd00aaf55daeea14ab96333ad8fed2384c1788cba6a6f5a",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002233D1:DESC:1",
+      "source_fingerprint": "311c6d7a4a4d30343302547dafc2873d5839e1347f904effa850e2e0a1f1432e",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002233D2:DESC:1",
+      "source_fingerprint": "47f2daca048187b0345ce4451e4e0e83cf6eef42b0d16af551de6544be782bd1",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002233D3:DESC:1",
+      "source_fingerprint": "dddc69025eba48f07e62d79f8431366650d51f6c5779928341e7b473915c1b17",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002233D5:DESC:1",
+      "source_fingerprint": "4fa33641f9eddc60a27f7a73b035c8b5aefc6df9f2a4b0c7506df289277c5100",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002233D6:DESC:1",
+      "source_fingerprint": "eb95c76bb4cc84a5ce23a21d3fb6ca758ff0a18e821d0cc0d345460f0e5b7d65",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002233D8:DESC:1",
+      "source_fingerprint": "61314bfc7e443bb41be8768edb9e0c82639ee4a1f353f7ab9ce516795f44eb91",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002233D9:DESC:1",
+      "source_fingerprint": "967a737c71cdaac8641a44071a45c04b3598e73379c3e8446a87d72fb83cef36",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002233DA:DESC:1",
+      "source_fingerprint": "17a91302c96ba785abaff3115670ba42ce76df6a385fe115d1c747d65037f139",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002233DC:DESC:1",
+      "source_fingerprint": "c8c455ffd7d38862e0bb1de809edfe2beef94cf7ace9c22c91754f0d9834552a",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002233DD:DESC:1",
+      "source_fingerprint": "6c368665e60a21da75f939a61dcfb8ee20b32fd8c1f9bcf1358a893c560f904c",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002233DE:DESC:1",
+      "source_fingerprint": "81120c18155fe23e271cdde256226264cedfb1dc41ba01dcba739be89e9ed59f",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F09:DESC:1",
+      "source_fingerprint": "8f390709ccbb6ba2f5f5e710130457a006b031ce839d4639473791fba6a65ed7",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F0A:DESC:1",
+      "source_fingerprint": "423689342d7cde7db86c67d59168127b0f7a4d432c4465703850e18f3735aac2",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F0B:DESC:1",
+      "source_fingerprint": "53430b40be16f4a0137868805b67f79410cbb353511e3369b9073adb77c455cc",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F0C:DESC:1",
+      "source_fingerprint": "3c3b0419be44c0266c28b071a6141cedcec7de7fd017074c04027f935541b511",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F0D:DESC:1",
+      "source_fingerprint": "f28732de1a19ec233b0943b62dcf14226c7ceb25acc30ce99c487125a9b7c955",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F0E:DESC:1",
+      "source_fingerprint": "912b365f8c178713e085e62d3158737e05da6f4ce5a15fa866a0b570bd893f61",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F0F:DESC:1",
+      "source_fingerprint": "7ddb9b634ef633b8c301e4cd1b7373579b331fe8248e5c928092a6a02a3c6555",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F10:DESC:1",
+      "source_fingerprint": "aae85cf8f6ac103a44a4344db181e49c7cb9a87957944f658df3329709b21fa3",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F16:DESC:1",
+      "source_fingerprint": "5cba5d8baaf2518de16c7bdd664de5717f856c9a54b9eed5db0d87432658ace3",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F19:DESC:1",
+      "source_fingerprint": "d31d79bf401d8ac99b237c49f866e543e02418762f2276286c82911a7f23a2c4",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F1A:DESC:1",
+      "source_fingerprint": "e1d24804aaaa435a56046de1e127be4e92b1fb256ac2d2ee77774eadcb2fa142",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F1B:DESC:1",
+      "source_fingerprint": "5c1ecfe4af00c765c62def6b2e337ae1de6ab912604c4a038a138784d76a3856",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F1C:DESC:1",
+      "source_fingerprint": "2dba541ffbd04ab15e1156adaa96443603564cb7d4c76ecd30ae14a8ac43b500",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F1D:DESC:1",
+      "source_fingerprint": "6f57bba8ebfd220900b67585c767158bef5962b31a4e67d52e67a2f77eeaca64",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F1E:DESC:1",
+      "source_fingerprint": "f506ac608b2f319d6d9ab5436e15a787d865667c1fcecc8631b63527ceca92c9",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F1F:DESC:1",
+      "source_fingerprint": "12be818e34bba009a9b7f1154d3f5e7edafc0a2f863d9d6af3254c6b051983b2",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F20:DESC:1",
+      "source_fingerprint": "fea7b104b3f68547457ff6f8774896091a756c9bd81a531177b1447ea440db29",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F21:DESC:1",
+      "source_fingerprint": "d5cf0f14f29c21fe8eb553bb4de75b4f8640c971167239aaea404fbee1792172",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F22:DESC:1",
+      "source_fingerprint": "79bf0297e8d38243023224b0329d395c5fe225968079823b2f45ccea6206b469",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F23:DESC:1",
+      "source_fingerprint": "5ddcdaa4b13e07942ec7d9adb3157dc141d33a6de6f448d6c3881e87463ee81f",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F24:DESC:1",
+      "source_fingerprint": "d770dc064a64ed853bbcb3fcc33563d8cdee9d8033d76df12b8c2c9f0e5b3581",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F25:DESC:1",
+      "source_fingerprint": "7d7af54dbcea8287d4007b951660e4bdadf1206e78745132f4a098147290c6f6",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F26:DESC:1",
+      "source_fingerprint": "25992fd45a67c03b7a8adcd691b21b117bbcdccb153acde97eef4309d3c7464c",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F27:DESC:1",
+      "source_fingerprint": "d882b273b5383c6d2dfe38897334616144eec19080c17954d4d8f5ad0150c616",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F28:DESC:1",
+      "source_fingerprint": "c3ddb18ac6dcc3ce4fa2ac78d9b662bb1522377288a212f85149d32f5e42908e",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F29:DESC:1",
+      "source_fingerprint": "9bf65131b3f1a37ead4bd368359a4613171d482f42d0985b1707e522f3881d63",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00224F2A:DESC:1",
+      "source_fingerprint": "350a8c6c242a18bfbfa9aec3f8b7fbb1555cb565218049cd352496febb168a69",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254AE:DESC:1",
+      "source_fingerprint": "8c7878a345d862e9ee251ddb90069c86d31b756b92331e9ddb2960510978602b",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254AF:DESC:1",
+      "source_fingerprint": "b2f42715cdc640a38132ee68c2a2e9e68df63d67f7c21a79ef4f2fd8cd8d2712",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254B0:DESC:1",
+      "source_fingerprint": "eecff7e61b3accc328760f64c5a5bba6fc43023fc5e583fc16395f5b971668d7",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254B1:DESC:1",
+      "source_fingerprint": "8fa3207229a3c67199af6f13a3e0e2944f3faf879e60c1fb89d8b3dab3a1c4c9",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254B2:DESC:1",
+      "source_fingerprint": "f842057c0857c439a3ace9f9233f0a7793a98596cd4aa47708e5cac2bf84cb07",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254B3:DESC:1",
+      "source_fingerprint": "e5f22ae842383a46588dd26616ba05674f4d68bdbe0441b944535af9e10bc108",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254B4:DESC:1",
+      "source_fingerprint": "6b7ce2f6ad6276a80c2cbdc99e3a52c99cbe485845cb909a8381c2ebbd115e7a",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254B5:DESC:1",
+      "source_fingerprint": "c1b749c6b1af448ae64b4975e8a7fa6744c14d2ceb64f1eab06c20009f1beb2c",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254B6:DESC:1",
+      "source_fingerprint": "843daf3f1a5fb872221342c586c736166b6efd4bd2105f5abb3af477fef37ee2",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254B7:DESC:1",
+      "source_fingerprint": "0c89bda5c2f391dc523f3cac67c83032f72b4e5e6ae948ae2c0cb39bb18753d7",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254B8:DESC:1",
+      "source_fingerprint": "dd8379a36ae4ce5181ad3b1da382378af87ebf3403e0e595fa46198f3018f348",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254B9:DESC:1",
+      "source_fingerprint": "9aa2faf610d4eea84c340a91b86288a80c5c09b850d1ff13c77d6b675f56946c",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254BA:DESC:1",
+      "source_fingerprint": "5a8a4e9ccc2502a01543c35690c490cf40489d7ed74d272ad3f265af94eee78f",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254BB:DESC:1",
+      "source_fingerprint": "7e4f891f9c021e0b3cf7719456b7c97deaad19fd9509e1659fd6d8ff537c0b24",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254C3:DESC:1",
+      "source_fingerprint": "294be55ae71722e9e4b69c45b11d5f5d08f92709e7a21c04b7e8c82d1bad103a",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254C4:DESC:1",
+      "source_fingerprint": "c54ab9e20d27abd70fac053a0ed55f7505b2ea1c3324fbf4ef9756700deca211",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254C5:DESC:1",
+      "source_fingerprint": "27250f0909cf7fec85f08e6a5ec168dacbb2acc6903f5cfde367390c37eb42a1",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254C6:DESC:1",
+      "source_fingerprint": "504c37d3c334bf0cfc17b9c1056edbbfc45756dec8f690aa518bc0d9052cc659",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254CA:DESC:1",
+      "source_fingerprint": "fc985009c3c71d4af04f0133183527013be89d460ea7f81fc4987cd516642bde",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254CC:DESC:1",
+      "source_fingerprint": "8b4080368bea62b22958a441adf78cf067e34e9913b07477c9bd7446332ea789",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254CD:DESC:1",
+      "source_fingerprint": "f94d7685da8b1e219904dec12fee96ab0a4f94ca39b4331039a37267a86b02ab",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254CE:DESC:1",
+      "source_fingerprint": "056d87354fbaf9592502bc790a49f54a4d4e8584a1a5e429b8d51b52e440ed53",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254CF:DESC:1",
+      "source_fingerprint": "f6c564e0edbff1c4e5e5a3b88347d21e84437659dc735cf8e1e7c8823793ac8a",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254D0:DESC:1",
+      "source_fingerprint": "948de931e537fb59b7bcb025e18c5756616fb068ee1dfc0bb4aee59c4b1df3f4",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254D1:DESC:1",
+      "source_fingerprint": "fff03733198d8f1751512bdbaa0d6c01bea7caddf2b52106ce984453d5740d2a",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254D2:DESC:1",
+      "source_fingerprint": "e24edc3c5ef5452f9256c2b5c3972757e789905604907d452b98cbfe248419b8",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254D3:DESC:1",
+      "source_fingerprint": "4a8397161c61f72088b560d860ad75d8eec5e5a897437076226748f2ce7d6073",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254D4:DESC:1",
+      "source_fingerprint": "673f72c9cf8b9fd1fcf1ee10ca62da9265ac5d1375bb8480e7f2fbf7ca29d450",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254D5:DESC:1",
+      "source_fingerprint": "a5b8c2b6a695372a254dd71bcb24f37b68dc1d0685cc5d452c3cc4b143905875",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254D6:DESC:1",
+      "source_fingerprint": "95a93e75534c47485009bd453d9d2c113a8f999dc8098caa471689bbf4b82f5f",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254D7:DESC:1",
+      "source_fingerprint": "e1f74d81e745de1140bfe34a06e2146124a15a7feb5b4e7f7fabcdfdddfffecc",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254D8:DESC:1",
+      "source_fingerprint": "73586bcf789eb4e310ceb7b78d3493eebc0cff4f4009e9e2528d61b87d213cc9",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254D9:DESC:1",
+      "source_fingerprint": "64580817faac1a200d67e445dacb8b69d703f6d93c5ffbd5bbe8a6f982ad5e14",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254DA:DESC:1",
+      "source_fingerprint": "d197d676c46ca5a1fa770192557692cbd5df7688b69d0172a5f1855dbf3a7c2e",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254DB:DESC:1",
+      "source_fingerprint": "bb26b7abc2d6fee3df9b66b04ab6821f0766640da24747ce8c7337570a176c27",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254DC:DESC:1",
+      "source_fingerprint": "643eaac23351b2d44d26374ece4bd95eebc29661ca92d959a0afc7fababa8a5c",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254DD:DESC:1",
+      "source_fingerprint": "f4691998c3530e1f8b592532b732ce1c8396f0e714fbd14f572e65a470593eb4",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254DE:DESC:1",
+      "source_fingerprint": "3e31a3a0bb1726160a6b6009f76a22722cc23dec323ae0501dc8dd5b73b5cda0",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254DF:DESC:1",
+      "source_fingerprint": "a95643451fb7dd9f76eb5d518560be5f34c93f1d99f418749c5b7656237b22a2",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254E0:DESC:1",
+      "source_fingerprint": "db60c6fe5b3d2691849e4606723c87f9117f387b00fa3339dd21e09a30de59b3",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254E1:DESC:1",
+      "source_fingerprint": "fefd58b02202415c58440e6b3bfa5dca83c853317bdb22124db7495d730de946",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254E2:DESC:1",
+      "source_fingerprint": "a11b8b304d5eb2a6c2567c21d6f865132d2869072c73103f01346b0cbceea4c3",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254E3:DESC:1",
+      "source_fingerprint": "f927810f1b5dcca7f38faa893763f735d32f0eaa8ac2d53387feb9eb89d951cb",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002254E4:DESC:1",
+      "source_fingerprint": "e0e24f3e6779168d8a5a56f7d38ca40205e90656009539d533172571923ac648",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002258FB:DESC:1",
+      "source_fingerprint": "de23913fb4b9a45ce2e7fef95082d2e9aef09cfa6cc82ff1af7659813bfa7a9d",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002265A0:DESC:1",
+      "source_fingerprint": "ea430a8432778c5d368022e1ef90082aef3e6a935f21c0d28fa36c69ee04ca3c",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00226645:DESC:1",
+      "source_fingerprint": "9ad8eeac96754d1a9343e5d9949d384e74d3e157ac422b876be85eb24b6a43bf",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00226646:DESC:1",
+      "source_fingerprint": "aee722a5f6e7efe0a434e29d0fa906040a0ed566d4128978e3d5ca23b2aa92c4",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00226647:DESC:1",
+      "source_fingerprint": "25929da18f06243dd8a742fc1ea7aaba68275df23af7f7bcaa8094510b5a8e3b",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00226648:DESC:1",
+      "source_fingerprint": "808664badc350239cb07b0a02873d88b4303c53a0bab891dd3f263122fdbbb62",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00226649:DESC:1",
+      "source_fingerprint": "e90be282ec74520442b87785ecc42076f26ded24e87f70daf555f87c19104cf5",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022664A:DESC:1",
+      "source_fingerprint": "632ea9dab8a94347a523dc7d29e4e5fc43ea7ceb105ee4fa96e33445b8695ada",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022664B:DESC:1",
+      "source_fingerprint": "946263c5660b5509c7e053e49d350b1e23681aada36d417cbebcdc963c72d5a5",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022664C:DESC:1",
+      "source_fingerprint": "f98cf5c07d70e0dc685d627ebd889320486d74b85bec6f58592f47ba89775b14",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022664D:DESC:1",
+      "source_fingerprint": "9b9950635c4b3697ae1ff7b50d7a3c958e2687b60c9756b22e2218fcb660915a",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022664E:DESC:1",
+      "source_fingerprint": "79ee1d32a5c19e8f8b4497af9a231c4e6613e494974f8d318b8cb14c2b8d96bc",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022664F:DESC:1",
+      "source_fingerprint": "80810b3089a2a51abc24d9f7fcd8cda57b89f2bede5e67f5bf6d9102f8ea4417",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00226650:DESC:1",
+      "source_fingerprint": "d5bbc6dc42160d9a8cbe166cae2320a91b8006d1cd7f4507df619f4ea1cbee06",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00226651:DESC:1",
+      "source_fingerprint": "010cda0b7c0e850353c61f9e7f62f066c87c431d2d40e6a8f7c58c38adb29d8f",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00226652:DESC:1",
+      "source_fingerprint": "d4e130000390fa31ffd2b8516e0372c04fd4bbbbc0920216afcc84b45fde21f4",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00226659:DESC:1",
+      "source_fingerprint": "be1154fbfd82632b9187c812c2098138debcec2806923dcf845148c1e1e6011d",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022665A:DESC:1",
+      "source_fingerprint": "be7e05f302f48bdbe5fa6eee73e6b0d9b674c257cb3e82048dfe08d16e9b4569",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022665B:DESC:1",
+      "source_fingerprint": "4ae109d5278672c3ecb3e5877209b7bea2a71d3e5bb1eb11c1c4b6b071e62d3b",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022665C:DESC:1",
+      "source_fingerprint": "5f7a85942be096ca0762e63937110bcf7bdb41ba8a6f32f9723216295704c2b3",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00226663:DESC:1",
+      "source_fingerprint": "30d63015506b283bd2f203716abae1f099ec63442fe5dc731ded00f127bdd15f",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00226665:DESC:1",
+      "source_fingerprint": "1e25a40215490e45b4f27679adf41db628e553fda6fd31480ed974bb373f868e",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00226666:DESC:1",
+      "source_fingerprint": "0402c86a3d9ff43da63621c46f6817f0bd63cc3bc5b1f820d87d26b677d80f72",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00226667:DESC:1",
+      "source_fingerprint": "21b5946917b7a5866a9d7605d0c6cdcd9ace7339e6f9874af0568811d15c9114",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00226668:DESC:1",
+      "source_fingerprint": "5c18e579041b059b8fb08876419e52634fb4aa7e701c4b26da7ef8684dc3fee9",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00226669:DESC:1",
+      "source_fingerprint": "bc5a671fe18c27389b0ae1b2429a6c11cb2d24fab5247dde97edc2529e1cc8de",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022666A:DESC:1",
+      "source_fingerprint": "9836b91227ed615a5d531fb3a95573edb3820ac1c9f47671cff975ce7efc5fc3",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022666B:DESC:1",
+      "source_fingerprint": "6a1d057278f249eca1a7cc639341cf280d8c3a6b6e532c77d420da831a041478",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022666C:DESC:1",
+      "source_fingerprint": "65bb78bbcae267f22a586c837c5046cdf352644e5977e6ec33f6926b772aa0d1",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022666D:DESC:1",
+      "source_fingerprint": "b15d1a2bd624e07f4dcb0e36c66a91ca4571e3e20e619c9b3f5cb7a4581edf94",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022666E:DESC:1",
+      "source_fingerprint": "22fea6e4b131167dc4d52a6e36a84c692461ee0cf91a8f9bff3f105105e13e0e",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022666F:DESC:1",
+      "source_fingerprint": "baeea9bef132b564ebd6791e797d2f7de5fa0f3d9f164e038842a60e4d805ad6",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00226670:DESC:1",
+      "source_fingerprint": "6c9eedc077dff06d93c049afee133f259e60f7b582fac1f80103bf978eff2f63",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00226671:DESC:1",
+      "source_fingerprint": "b94b2518ac0b4ed628be8b033f0ee0a63817a7991610736741c5367d8b4f312a",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00226672:DESC:1",
+      "source_fingerprint": "10056d7ef44037e27d8c21e444ac8d59e46065aa0ba70baa23732863f3e99ccb",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00226679:DESC:1",
+      "source_fingerprint": "f11eb61db3496db44bd6c35b616c3e2bbcd35b4cda3309e33267fc8d292ce6c6",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022667A:DESC:1",
+      "source_fingerprint": "cc29e6a7ea0b6a71aadd5753529b79a24d4983c2435aa0f236c4392d794ad6f5",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002274EC:DESC:1",
+      "source_fingerprint": "567921792d7cfd11fe7de621106ed279cf406680f7b5fecd894484afed9dd61a",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00227DBB:DESC:1",
+      "source_fingerprint": "873ee3a801a00cbf09b1a80753ce8943c98fb8cd609ac0371fa3437198474778",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00227DBC:DESC:1",
+      "source_fingerprint": "e7a23b2f741d5d6dfd188ed2fb48a40590e9b698b0140948fe14698feeca5dc6",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00227DBD:DESC:1",
+      "source_fingerprint": "1ae651cc4f37fd627b17d8a40ffec085b0219edf9d9e677a5688e600ead25fc3",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00227DBE:DESC:1",
+      "source_fingerprint": "417baefb78633d4729ed77fb3daee69d9e9f394153295c8628d739563592d4a8",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00227DBF:DESC:1",
+      "source_fingerprint": "ea6705fed50a02dd9af020b4d46654ee87b881677b45d143a31c8e346e327a2a",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00227DC0:DESC:1",
+      "source_fingerprint": "f8c488d0131dd7fae40dd501df0be144e5e3854c00eed4eaebf050388c2c2046",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00227DC8:DESC:1",
+      "source_fingerprint": "5d2506a3da4a160d56ea9a0120e2f1fbde04eec37387029ff357267dfe404884",
+      "PTBR": "Os módulos de habitação da Gallofree existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00227DC9:DESC:1",
+      "source_fingerprint": "1d0f1a3f904ea4612dbb01c6f3bb9bc67cfd346ab63877499499008c403112a4",
+      "PTBR": "Os módulos de habitação da Gallofree existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00227DCA:DESC:1",
+      "source_fingerprint": "0286233265701c4b9cad66042d57ffa56033fa4b0c8fd56597edc5249938a6fe",
+      "PTBR": "Os módulos de habitação da Gallofree existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00227DCB:DESC:1",
+      "source_fingerprint": "aad7bbf15467b04338aa234eee2af47ada22f8708764071401f14c7c225df80a",
+      "PTBR": "Os módulos de habitação da Gallofree existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00227DCC:DESC:1",
+      "source_fingerprint": "553b8bf50cc67c2e90e974b6ab7adab5963988a42502815d9c49e4ad5d387b62",
+      "PTBR": "Os módulos de habitação da Gallofree existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00227DCD:DESC:1",
+      "source_fingerprint": "0d158356110eb1e04ba087f05e4f56ea66c30d893b890a2ff5bf52ec44e644fc",
+      "PTBR": "Os módulos de habitação da Gallofree existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00227DCE:DESC:1",
+      "source_fingerprint": "c7f1e5ad1fb52db34202d6e0ca7114047eb83c936c9d9c49257fabc6772c8082",
+      "PTBR": "Os módulos de habitação da Gallofree existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00227DCF:DESC:1",
+      "source_fingerprint": "83646e81317159a4118cb9fb375ac372c8950613662112eeb26c1d0c82e866e5",
+      "PTBR": "Os módulos de habitação da Gallofree existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00227DD0:DESC:1",
+      "source_fingerprint": "1f55dd20b97d5ce40d557b9e303f5c2a1f91920af267ebb86cfbf997e5e5d528",
+      "PTBR": "Os módulos de habitação da Gallofree existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00227DD1:DESC:1",
+      "source_fingerprint": "8f4de4a7027ca4aa54b35a241a9ef64abad17202ce9cc01b7469d5e33f690b07",
+      "PTBR": "Os módulos de habitação da Gallofree existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00228D49:DESC:1",
+      "source_fingerprint": "e2fa9a59c079a15562cfeb8d6306a2c191fd13776da3168b16337890aef380d2",
+      "PTBR": "Dependendo do tipo de dano, o armamento da sua nave afeta os inimigos de forma diferente. O de energia afeta: escudos; balístico, casco; e EM, sistemas."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00229C6B:DESC:1",
+      "source_fingerprint": "e4ae3d291e03f04c3fa67e35c8958b73ad16c4ffefb2443aa612afad30d01871",
+      "PTBR": "Os tanques de combustível da nave armazenam hélio-3, usado pela hiperpropulsão para realizar um salto. Tanques de combustível aprimorados permitem traçar rotas mais longas, para viajar mais longe sem parar."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022B0B9:DESC:1",
+      "source_fingerprint": "c7d057f3053f276ea0531effde1d1fbc975091bad287c168c78b9fa855be2ada",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D0F2:DESC:1",
+      "source_fingerprint": "b556145e9b0b567a1d015c36b2c0907bc166e361cf48401bd2255f72ff745ce8",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D0F3:DESC:1",
+      "source_fingerprint": "8cf4b2e7e2bc0c43c87462b5d137777c8117a59bf55e669891fcef1e6c261928",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D0F4:DESC:1",
+      "source_fingerprint": "3adb0e8ba88bb740a24d8be9ee75a46cb5f4806220cca6ca6c913aaa31006a65",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D0F5:DESC:1",
+      "source_fingerprint": "b4ef48ca192d697eaa2f5f7fc01c0f50cca1e352d3f79b42ff3c544854f00e75",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D0F6:DESC:1",
+      "source_fingerprint": "2ad4975ae613739e290e723b907ac39ca6d2aad4156b6139803b361f96e6c62e",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D0F7:DESC:1",
+      "source_fingerprint": "8c8995ade28eeadfa31b9f512a406877deaf7370f6a9bcd48de44cbece620434",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D0F8:DESC:1",
+      "source_fingerprint": "22ea1474216e338deb1b9042a74c919859167a969b7bb10222f6a7ba2afab2ba",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D0F9:DESC:1",
+      "source_fingerprint": "7514df1aa2b58aec63f5f51736f00bbad9fe1937c3e9cb91db3a31262f42da33",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D0FA:DESC:1",
+      "source_fingerprint": "e40e6ef942a43c7c2d4c881cf77a467372fafc85d90906f7753c46be66d1a9fb",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D0FB:DESC:1",
+      "source_fingerprint": "0f521b9e28e3de12d55227fdc98783d9ec2b9aa433316b8c427536db2c5734a4",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D0FC:DESC:1",
+      "source_fingerprint": "f724a469f8903f836420fbf56450f5053fadda2a9573d67b0ba91c392cc65767",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D0FD:DESC:1",
+      "source_fingerprint": "bd5c217b58b01d36de2ee994a926a0ae3675b5326496d057c4cd017f076b87eb",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D0FE:DESC:1",
+      "source_fingerprint": "8c12ab34dbe6d6c6f642b69f504bae34278d58b6ae9640bf68a6600f661eb072",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D0FF:DESC:1",
+      "source_fingerprint": "d373f44af01b0c71222bfeddebdcb561680a8eac14d5d9dfdc87579984e22e9b",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D100:DESC:1",
+      "source_fingerprint": "d32171d573815d72e2fbc6ff419b3665c7f4b1936d5712aac205e9fe5a5f6143",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D102:DESC:1",
+      "source_fingerprint": "41c62ba70be18163718f47320b5da7d289b9590762c8e1d5770ced97c29c172b",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D103:DESC:1",
+      "source_fingerprint": "1653c4bcec1a5331a8f566e4c028fb540a47dad573c5a8ebb9d1cbac83576c3e",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D104:DESC:1",
+      "source_fingerprint": "71ceb584dedca769461685ef850af8011c7b78abfbfaa0b7376b24664863454d",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D105:DESC:1",
+      "source_fingerprint": "f76147336b328d278f6c8ed35eda5249f52b95535bce4601ec9ac731421933b5",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D106:DESC:1",
+      "source_fingerprint": "55127c14f93d5378252ac78f32204715c3dd50e004cc296cfd68b5505c1d7739",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D107:DESC:1",
+      "source_fingerprint": "69b33ec95affaa2ae21d292656349bd34fa7e65e2cf35f8513d0a383ea08edad",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D10D:DESC:1",
+      "source_fingerprint": "f554dff8f4d3264229c813fbb4b5c7f4e4fc87fd4b21723445686c815e708396",
+      "PTBR": "As baias de pouso da nave são equipadas com uma rampa de implantação automática para acesso rápido à superfície de um planeta ou à nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D12D:DESC:1",
+      "source_fingerprint": "65cc50cbc4054f55d42ec747838734a02b59bc3eaa359e97f18865471c123867",
+      "PTBR": "Os módulos de habitação da Sienar Technologies existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D12E:DESC:1",
+      "source_fingerprint": "163b0ff24d3fd79b22a1e60d601c4efeb07c29a43b0972042514ef8019b0cd45",
+      "PTBR": "Os módulos de habitação da Sienar Technologies existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D12F:DESC:1",
+      "source_fingerprint": "1f5ea26d709404102a5eb3ef444b2e37eb5f8558a1fe8b45695dc5f972eaace3",
+      "PTBR": "Os módulos de habitação da Sienar Technologies existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D130:DESC:1",
+      "source_fingerprint": "ef176220a6fb85ca59331eb6c309728918dc3053d8afeac15ead3230e63ad56f",
+      "PTBR": "Os módulos de habitação da Sienar Technologies existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D131:DESC:1",
+      "source_fingerprint": "627194024f2b30cada8ab1a8f64cc44ad68d2efec7e7e3ad98266428bf9712d1",
+      "PTBR": "Os módulos de habitação da Sienar Technologies existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D132:DESC:1",
+      "source_fingerprint": "3bd1817c65480c0cb96803398c76b2bfcef5b1bf25cc60fbe73d16fd8f75c43e",
+      "PTBR": "Os módulos de habitação da Sienar Technologies existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0022D133:DESC:1",
+      "source_fingerprint": "5ffd65cae80a12f7bf135b3e00b9bcade8f362ad76e2c7003f0d00adccd3a933",
+      "PTBR": "Os módulos de habitação da Sienar Technologies existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00233114:DESC:1",
+      "source_fingerprint": "0c1a9d67de6c5612260e8953cfb80b2e443cef8bb48d878d0e8d3b43d08bb633",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00233115:DESC:1",
+      "source_fingerprint": "a7e19e364fdd1914b17d9d6b866a75d1cf7c90d97f38eabd36e7463a04ddecac",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00233116:DESC:1",
+      "source_fingerprint": "af1e2944ea10a0e802b34660cefeaf62b01cdc305880c3098038846e78cc8f9f",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00233117:DESC:1",
+      "source_fingerprint": "47f3558ca4c2ed13d4c25bcab533568cbcc7c9acf048b1f2c14a74eebff0a839",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00233118:DESC:1",
+      "source_fingerprint": "2127be981cff2cab97d517aa9a30d1692d30cf25f819df8ed32869c9247571f5",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00233119:DESC:1",
+      "source_fingerprint": "568645d608844cb497cc80efb9cead0badd020b44a87b73f97a7ab394fd12547",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0023311A:DESC:1",
+      "source_fingerprint": "1b07e5eded69d0acdf20401a05656e660a2948550496e84ed8b4746ef9722e51",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0023311B:DESC:1",
+      "source_fingerprint": "31fd8e33deef88bce68d64714e4d29362ac9b0d2f034aad19b4933cbf2fa700d",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0023311C:DESC:1",
+      "source_fingerprint": "a9ec29a2f65403e1a02868cc6e8847da108ec70ce8bb545c4a74d15dc446d5a4",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00233172:DESC:1",
+      "source_fingerprint": "3ecdcb350e2d3e5842b0c108ab1c193e53c604b8a342badc20d8d6d7576171a1",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00233173:DESC:1",
+      "source_fingerprint": "3f3a895e4c2d0c73cf9c18f5084456f269fb4d00314b99c00dc876271fb3d966",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00233174:DESC:1",
+      "source_fingerprint": "5f40a42aaaacfaf1250bce3ba0219fe96207a0a73fbd310327c8c9d3f97adf3f",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0023317E:DESC:1",
+      "source_fingerprint": "b275ac1af7b8d5d2471116511a7e547614df2c6bdda03011d5a4e76ea16cb6a8",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00233188:DESC:1",
+      "source_fingerprint": "4bd7da833025012d9916b78e81d653e904117dbfcf39e829123f82692b2774de",
+      "PTBR": "Os componentes estruturais são principalmente cosméticos e permitem modificar: forma, tamanho, personalidade e silhueta da sua nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002331E9:DESC:1",
+      "source_fingerprint": "495030d86b98cd8e772e6256c05baec689d34fae99e5ee64da8aae3b3e1fb2b6",
+      "PTBR": "Os módulos de habitação dos Estaleiros de Kuat existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002331EB:DESC:1",
+      "source_fingerprint": "813ec242db25ca8de8172ee67a0bc1e0fd24b8d96b1d04c9490a975651d60155",
+      "PTBR": "Os módulos de habitação dos Estaleiros de Kuat existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002331EC:DESC:1",
+      "source_fingerprint": "ba3eff2da804b4821d6a064f29c84cad5fc6bc357797adc05abd102455f9bf96",
+      "PTBR": "Os módulos de habitação dos Estaleiros de Kuat existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002331ED:DESC:1",
+      "source_fingerprint": "9d3503d7286744264781209f917ee2f5cd4ce7d70d3ce945859331f2ad56b0f4",
+      "PTBR": "Os módulos de habitação dos Estaleiros de Kuat existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002331EE:DESC:1",
+      "source_fingerprint": "a5c4f4f69c56b93796579f576f80486ce9afbb47f2f92ed1313d85cca3a228d7",
+      "PTBR": "Os módulos de habitação dos Estaleiros de Kuat existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002331EF:DESC:1",
+      "source_fingerprint": "dd79aa9fd6ae560439cfca18f42432f8bd5729e550fa3021c98ed9ac8355358c",
+      "PTBR": "Os módulos de habitação dos Estaleiros de Kuat existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:002331F0:DESC:1",
+      "source_fingerprint": "c55dc4c0c1d1d824f32016de9a503bb50e7779c70a223da1532b49f7cc45739f",
+      "PTBR": "Os módulos de habitação dos Estaleiros de Kuat existem em diferentes configurações internas, com numerosas opções de personalização."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0024FC38:DESC:1",
+      "source_fingerprint": "51ddc313e2b28ec0314d08b622c51619e715fb2c0583f541f5be109a67c12343",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0025A8B9:DESC:1",
+      "source_fingerprint": "c32dd178c91843d50c2c9a242ebc5ea655ed11948e575ab4fbccc372456e5572",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00263734:DESC:1",
+      "source_fingerprint": "0d0135d8f079ae5314e94de41734cdc26f8c1551dd3a5f4fda0cc9f4c5564e80",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00263736:DESC:1",
+      "source_fingerprint": "d1482cb630f24138fa4ee2aa719db8b52b280eb224185994edcac5363c2c2550",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00263738:DESC:1",
+      "source_fingerprint": "54fcff6d9dc45c9b85b96b13ee2254eb6bcbd7c7b4454d52dc14e48a93c4c36e",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00265124:DESC:1",
+      "source_fingerprint": "3f6174b2b0adbe1bfe6ec5f902e7f1e4d0a0c0245758c21c55de3d72550fc615",
+      "PTBR": "Os módulos de carga aumentam o espaço de inventário da sua nave. Uma carga blindada esconderá o contrabando dos olhos das autoridades."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00265125:DESC:1",
+      "source_fingerprint": "825c2e32be8a4956a096bf9b42002205ab90255174d2f710c4cd2ffe1f2d1583",
+      "PTBR": "Os módulos de carga aumentam o espaço de inventário da sua nave. Uma carga blindada esconderá o contrabando dos olhos das autoridades."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00265126:DESC:1",
+      "source_fingerprint": "ce9c3fc31ec2fc21c7db275f37ee02721f40fe946e5d580a7fabe22a86d34116",
+      "PTBR": "Os módulos de carga aumentam o espaço de inventário da sua nave. Uma carga blindada esconderá o contrabando dos olhos das autoridades."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00265127:DESC:1",
+      "source_fingerprint": "fbf70178baaf6d933e8c184d4c09e50bc84b624f71c415b78bad6a7ccf71d8f5",
+      "PTBR": "Os módulos de carga aumentam o espaço de inventário da sua nave. Uma carga blindada esconderá o contrabando dos olhos das autoridades."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00265128:DESC:1",
+      "source_fingerprint": "1a1bf58777cb5c2be0fb6db344632ef76785e180e3f2ebce3992e8cc4a2c712d",
+      "PTBR": "Os módulos de carga aumentam o espaço de inventário da sua nave. Uma carga blindada esconderá o contrabando dos olhos das autoridades."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:00265129:DESC:1",
+      "source_fingerprint": "0a40dc71fdd0ac7a7e2321c6e5d2a7eba08798879dbc28747d328610deb2ab4d",
+      "PTBR": "Os módulos de carga aumentam o espaço de inventário da sua nave. Uma carga blindada esconderá o contrabando dos olhos das autoridades."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADCC:DESC:1",
+      "source_fingerprint": "c1f16848a8ade7d477fdc81726ac707158712909d310305634d1c949a9675d2b",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADCD:DESC:1",
+      "source_fingerprint": "1b9abc343fe7219bf3760c37002d1a1383e85463d448b3a24e67c65e09800865",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADCE:DESC:1",
+      "source_fingerprint": "a895c68712d2b8c6f82dc4115ee71b294310f9459d4c9851125abdc09e81d5ca",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADCF:DESC:1",
+      "source_fingerprint": "38b31ac8aad38d74f7409830ea5a472e2e34930a5c5f565c2827d13279ec89ba",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADD0:DESC:1",
+      "source_fingerprint": "ccff7b321773a83b93504bdbf4d914646aaa78d1f34cf11a44276b2d33ec0702",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADD1:DESC:1",
+      "source_fingerprint": "0426d0cf33909aaef90ca85dae8c373298a32e2c9e3bd06303c486cfab308f74",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADD2:DESC:1",
+      "source_fingerprint": "3cf20554ef4978038f61e335961f0abae59e1e9281f84e3a5717aa82e10168a5",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADD3:DESC:1",
+      "source_fingerprint": "3b58a8fb4046144567f6f01067139b5cc8be05dde78b60453a53a3ecd5d33aad",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADD4:DESC:1",
+      "source_fingerprint": "dea71c5dfc7ef5ff2741ed70c238592c912f0674f000ebf6fa73f81380c9e0ce",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADD5:DESC:1",
+      "source_fingerprint": "bf042df696b9590954b4912b4792dccdfcee2487ea6f6558f8186773b626e772",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADD6:DESC:1",
+      "source_fingerprint": "0fea23adc33e690ed6912bcce17ad094df094b2214b17af80c4c8008c46d2bec",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADD7:DESC:1",
+      "source_fingerprint": "1523f97a84dd390df4600e0ef0635040d7aab4c340e31204e0a694cb0d7e050f",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADD8:DESC:1",
+      "source_fingerprint": "57dab979ef06ea652d5275b07ceca10fb81662526c0cb145a2290df650bf902f",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADD9:DESC:1",
+      "source_fingerprint": "bd6fa1b72e8e9093341b990da936189ee1bea33dc2c40b7e49f2b7ee71b0fc24",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADDA:DESC:1",
+      "source_fingerprint": "24939725469c2a33df7538d7c76fc6755ab2792d1e8a1e6e66c4f445ae527979",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADDB:DESC:1",
+      "source_fingerprint": "f17148b7104a14df42af1725e1fcf654779806de0593b287bf067300e6a6d778",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADDC:DESC:1",
+      "source_fingerprint": "0d7531c6b7c6bf51766e331ae42ec4f3e07aaa5f6faeaaa2357d797d5c7bc95b",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADDD:DESC:1",
+      "source_fingerprint": "1688af0d53ddace6f6cd6c1cb4d98176d80c9efbde462d57c6f1db0df3921c82",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADDE:DESC:1",
+      "source_fingerprint": "626066e1fba3bb40f48dba8527d6fd16ab1c823b6aabfb21a847413e4baee12c",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADDF:DESC:1",
+      "source_fingerprint": "bffdf64b8ed304ce844946d45f98bb2be7bbcd6b0389e4eb5df0a656d4b64aaf",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADE1:DESC:1",
+      "source_fingerprint": "876e2ba2452db569bc7a8ab2a8d9a96ce252e4986cee21dd7bad749ba3846bb3",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADE2:DESC:1",
+      "source_fingerprint": "7ab88208810e4e3a29933c22563428ff3bad33618aad375261adb838a0852d9a",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADE5:DESC:1",
+      "source_fingerprint": "49d82b213e916f941b62599a365aff31537e6c6f10c849b2a727c3b917458dfe",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADE6:DESC:1",
+      "source_fingerprint": "d1cfffe668d41456917a4198e1aff771a6803a33f18a3659775564e0398ea6ad",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADE7:DESC:1",
+      "source_fingerprint": "724dea12cb4c31920ab2f78429d2e1ac3c57a268bb7c6a403da24ba88b78d897",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADE8:DESC:1",
+      "source_fingerprint": "2a2ece7db4f3f491afcab40f887947a509ae32056666996d5d78622ee1d783e9",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADE9:DESC:1",
+      "source_fingerprint": "b421243ca89a4f0667a1b1f31d8f6a950b6659dcdc823561cde554c74979aca2",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADEB:DESC:1",
+      "source_fingerprint": "3755485688703a95adb52b88bf5fde94b18bfec3575f6c55d292596b10e55ae0",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADF1:DESC:1",
+      "source_fingerprint": "bfa5d2c18a5a87cde594600c27363bf2beea9d816de04723e2f7b20d34ab5dfb",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026ADFF:DESC:1",
+      "source_fingerprint": "ecc3f1ae47ea8c9913312734fcc443ef491a00c72f7e93d0f66fadfda5b4d6eb",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AE00:DESC:1",
+      "source_fingerprint": "20d2cc1db5d580faafa307195d153081e8c6cb9dd6e3022997a7c0110a36a904",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AE02:DESC:1",
+      "source_fingerprint": "0e874821d8d46fabe03b84e49be7685eb3add6b243d8216bd8ba52f222d748d5",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AE07:DESC:1",
+      "source_fingerprint": "e6e0dbaa14185e85eebadc0425dd9a0de90774aae29f5a0dd5a49b1fab16629b",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AE08:DESC:1",
+      "source_fingerprint": "87009b9da861a41977c3055f13e5bb0f9117572cefd1939859c5df07d9b6531d",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AE0A:DESC:1",
+      "source_fingerprint": "2625dff5dc7960a0b01bf3e2393d27c84f31f9aa57972ac685f7a5634602c452",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AE0B:DESC:1",
+      "source_fingerprint": "48813cff752e40bf51549c13b87d09beb154c0d74915b0aee97f2a77eb459a3c",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AE0C:DESC:1",
+      "source_fingerprint": "a646eb5a0458a8c2bef9065645faa3d4c4e46371473b3eb91125c539e9d26d92",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AE0D:DESC:1",
+      "source_fingerprint": "814b5da3d27928653a2aefdf7054cce736a2275cb3b5fec8fea603b31eaff546",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AE0E:DESC:1",
+      "source_fingerprint": "3d22bb0a0aa0d092c85dec0b2b2df6411fbb805ef83879d8eed58f4e292006aa",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AE0F:DESC:1",
+      "source_fingerprint": "efdf51a15d85fafb49a8ec6fdbc559464dc8716291a1cf642c90fcb11dd597a4",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AE10:DESC:1",
+      "source_fingerprint": "bb66c551694053c7588d9f0fa1fbaa0bff6e7e28f3e16c67867dcd97205efb0d",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AE11:DESC:1",
+      "source_fingerprint": "5588c57d8193b6574953c9730e958cdbcf10fc3607da8b39d2c06fdb91b29f4d",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AE12:DESC:1",
+      "source_fingerprint": "141b403f0758f27c131000d2e2edbaa796afb529716904c67f65cc9319218f2b",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AE13:DESC:1",
+      "source_fingerprint": "174adfd7c790c2bd77ccf3210fc43e0b20c9840fe6ca629944dfd1795a6912ff",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AE14:DESC:1",
+      "source_fingerprint": "171f64fc06fb3e5d20de08424f871f76495ed464efcaad699017042b5cd4e6d1",
+      "PTBR": "Uma hiperpropulsão permite que sua nave viaje através do hiperespaço entre sistemas estelares. Aprimore-a para aumentar seu alcance de salto máximo."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AEA7:DESC:1",
+      "source_fingerprint": "d9227fcf926733cba75d260622435129a9af868fd7206b5765e795f45efe7a58",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AEA8:DESC:1",
+      "source_fingerprint": "d5b866500497137a0ada7465ea09e27f9f6a86b7adcceec85217f0b1b3991c56",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AEA9:DESC:1",
+      "source_fingerprint": "ceca672e82100e7cbd4cc4656564e152f196cc2c809c73ab4aeee4fd98d5232d",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AEAA:DESC:1",
+      "source_fingerprint": "95db83024b745c457ceadb04505458cf503fbcba83d7c1c0bb0b335a18020365",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AEAB:DESC:1",
+      "source_fingerprint": "0bb6f0d64d7d7510561a890055d6274110dad3331662e615f41f72cf34115284",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AEAC:DESC:1",
+      "source_fingerprint": "43d6e4d00adda2e6ba47b96882a5e4bd8fa5d2c2ff60261d7e845af3e340b7b9",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AEAD:DESC:1",
+      "source_fingerprint": "28856688dd206e71db9cd5f4ac0ba47de8125e326a74167f7c2460f609e21636",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AEAE:DESC:1",
+      "source_fingerprint": "bfc0ad21e1ff238c5cb3ab23852511b58838f1c5bc8a2b0da47f066df96f1cae",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AEAF:DESC:1",
+      "source_fingerprint": "7bd689ed952a66a2ff4f2f63cf261cd6c45a2dbf31c615c618d05e856eb2cc41",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AEB0:DESC:1",
+      "source_fingerprint": "b1e39c42470b436ced97498cf3f8d40e1ccd1e79a15a3f3024169c947bfc7405",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AEB1:DESC:1",
+      "source_fingerprint": "5b23d4509dae67d9f5afb61e61731576a29f4e56d67a9cf036124acf886e5490",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AEB2:DESC:1",
+      "source_fingerprint": "79621382f47c41281d9a930c64cfbf9df89240940232bdd402e055a049874a9e",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AEB3:DESC:1",
+      "source_fingerprint": "b3512cd4a1c92f3451f57593c11a80966d88a4f6f53489905d15780b009c64ad",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AEB4:DESC:1",
+      "source_fingerprint": "4ac850b7d2cd3daaf255d010bd07d201d88f2ae083f6f0b69fda7a16c236978f",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AEB5:DESC:1",
+      "source_fingerprint": "7ce2a10792dba9e3042c25ed0b90753c3e71be0fe30277eb60e65c5dd57ba00c",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AEB6:DESC:1",
+      "source_fingerprint": "9b6fd6768c98896764e99c03c9abfb5e3b9eea468a593d980f875f980d308b9d",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AFDD:DESC:1",
+      "source_fingerprint": "06d539f20d92477707d624a95413461454bfa3c3a1e68ec9058b31fc6670c0c5",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AFDE:DESC:1",
+      "source_fingerprint": "74e0543ea9c3477c825729ff369373726030e2cb4d5f159e500428306348d310",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AFDF:DESC:1",
+      "source_fingerprint": "536f1c9c23c0fcbdfe168368c0e1b97f4ed996825844a89374efa81df0a4f37a",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AFE0:DESC:1",
+      "source_fingerprint": "94c421e4b43f4eefacaccb172a8e306267d1bc0eac9821a4f727b375c5a68322",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AFE1:DESC:1",
+      "source_fingerprint": "6c3c68de61f6af8a8adf1d675d76bb1b3be99825c7e086f6e4c6b8a5a2670fd2",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AFE2:DESC:1",
+      "source_fingerprint": "f6e4805f9e904876fc37446514d9823abe78f3cad00e73f703ea717005c861cf",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AFE3:DESC:1",
+      "source_fingerprint": "060ae24a3b8daca403024b28a28fce929aad196efefe373c79418e6280fd0d1a",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AFE4:DESC:1",
+      "source_fingerprint": "efbe0a737b1866fdae99f2a9f1d3743e2ab15f7737a6ff4f19e5bc1771dafc54",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AFE5:DESC:1",
+      "source_fingerprint": "98d0ebc750720551afe7e38456acd5b3c4d6fa49a3506e373e2ba287207cce60",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AFE6:DESC:1",
+      "source_fingerprint": "2b06f5c1c9f14283c6f14352192289f0da2c61e1b868f679c4ead760f5053ac2",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AFE7:DESC:1",
+      "source_fingerprint": "4d38260e5a4b475115fdc4c1593d993d1f6b49524c1d58702e4ad3d18ef91e77",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AFE8:DESC:1",
+      "source_fingerprint": "ac9e2b7a6415ee8347a8c26c83fb406312f9648079c1623526bd2858823ad44b",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AFE9:DESC:1",
+      "source_fingerprint": "d94584be64eaa96c92a87a2df490e3edf59875b64f747606e9addd83903c4ae2",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AFEA:DESC:1",
+      "source_fingerprint": "6e8cef9dd3a9a6c6022356365e4aa48b74edcd81730c0c8b1d8555a159d005a4",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AFEB:DESC:1",
+      "source_fingerprint": "1c72e024e9cc25e3f209c2d67046df0b6c92edf8791a0084ec297e6bb1c0c584",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AFEC:DESC:1",
+      "source_fingerprint": "fa161e15895212b84f3e01609e808369c2abecb4395d3d8029d94308afc74f46",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AFFE:DESC:1",
+      "source_fingerprint": "f2acbd49ae0bde8b7a388828eb49c07e49a6437f75f2ac36eb3e1e2e9eac4df3",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026AFFF:DESC:1",
+      "source_fingerprint": "180d8aabf9e5f19ca4eefa661fe7a548f0b66da6e803ff2cb3f40491223cd0cf",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026B000:DESC:1",
+      "source_fingerprint": "c64d5d72c8553aefff1d73ecfd6402e6822acc863e9ec92226a3868b8dd33ed3",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026B001:DESC:1",
+      "source_fingerprint": "019476a609b8759d7326d72e5fb314707ea6353d52b57cca2f8fed220a554cb7",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026B002:DESC:1",
+      "source_fingerprint": "dbd504067080c32d8b6b5234932136090f20bc356d76c8edbcede89ba6e69506",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026B003:DESC:1",
+      "source_fingerprint": "00fb7cf23287eb6b13537bdc129d0e8f9254c9dec77c06f3db2ff9cc337581f2",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026B004:DESC:1",
+      "source_fingerprint": "4d417d67b9d1daf0a6bd77c6e66611da00e792e6801da8aca0953ecec4f91cca",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026B005:DESC:1",
+      "source_fingerprint": "1264e89d1fb61b2ff34de7fda6bc8bdde14cfbe8d8f9a7e1957ec2486c2a07cc",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026B006:DESC:1",
+      "source_fingerprint": "4e7201311f40dd4bb1492bd3e33b7860aaee715fc845f13a166bed27c456c9e9",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026B007:DESC:1",
+      "source_fingerprint": "3be7f74fda7dede56f79be0b4599aa0bcc38514b316dd2640b8f4966625246ed",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026B008:DESC:1",
+      "source_fingerprint": "e24a0ab1f0a4d1eba1e2835adab7280a9a3650aa454a7c3bb3dfec10780c0d47",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026B009:DESC:1",
+      "source_fingerprint": "30a0eab8c9eecf76a5d1ff07728913a2468b1d6c9cbdb90a21d806ec2e59ebbd",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026B00A:DESC:1",
+      "source_fingerprint": "619c50e85156dc23635b287a3b5b955cbc07f8f2eb517adad3a310150368073c",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026B00B:DESC:1",
+      "source_fingerprint": "5cb9b7f8b93e8510f3ab5e1480712ed695ee42db9806bde33a132795fa2b962a",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026B00C:DESC:1",
+      "source_fingerprint": "fef8486a29ea8f98a92ed533b5db0f7d731efca4c9f37b89823240c26c5a1566",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026B00D:DESC:1",
+      "source_fingerprint": "befde3af27a8e0e90772bd20beea3c29c3fd3721bc5a39c9eede3e0ed640e442",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026B00E:DESC:1",
+      "source_fingerprint": "7112f2dacc31427e8c3ac38aab9297879734c49c85a53b00dcb005d9aee1ccf7",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026B00F:DESC:1",
+      "source_fingerprint": "3c059d5d20861650d778e0b093b1d1113b767d227e2da9871c61ba53cd2516c7",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026BA9E:DESC:1",
+      "source_fingerprint": "a19120c0c76d88cf61f9d6a15c4978352e62b9f6f1b2f0e05277d5f7493f72f8",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026BA9F:DESC:1",
+      "source_fingerprint": "94fc6da4e4d2a24eeb71561839e9d04487b8890d6b21c16a4916a95b4e969b3f",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026BAA0:DESC:1",
+      "source_fingerprint": "93fdec34ba2f1930819c4bfa9b4171532d093de13ddf430f6986e0ae6164a93a",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026BAA1:DESC:1",
+      "source_fingerprint": "3c911f7fdc766991b69bd6364ec82161cf9b04c29f8030304ba178e9453327c8",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026BAA2:DESC:1",
+      "source_fingerprint": "56ff45a665ee192e8fdb2d0413004e11a696caecf8df6a25581605ebdddec786",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026BAA3:DESC:1",
+      "source_fingerprint": "fda3174124321239c846cf13ef1d85281fdb8ca9050ddfcb35244993240d0344",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026BAA4:DESC:1",
+      "source_fingerprint": "81fb41522f3a1f444bd161db03ad0667c4c91f21e937e9da99560ffbea478934",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026BAA5:DESC:1",
+      "source_fingerprint": "40394e06dfead4e0eb4e6b7dd260cb1cf32a58f2e80eb82f174b8f0fe9eaba48",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026BAA6:DESC:1",
+      "source_fingerprint": "c1316a36efe968d88c6fad1452840a1f0b3521b44cb9f3d608b26a5c144f2d39",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026BAA7:DESC:1",
+      "source_fingerprint": "9f2c6b000f6daa671f6bf3b4f7c7995ef3b7169bd24660f6b69fa7387f5a3d39",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026BAA8:DESC:1",
+      "source_fingerprint": "831f0ed5dfad40d8814566d099c1d1e91e5d85b95df695ba9eea0505488bbfc3",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026BAA9:DESC:1",
+      "source_fingerprint": "9efd9e24b7de8d147de2938b79179de3703acdc6bb5a53d3eb41573928e73c3f",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026BAAA:DESC:1",
+      "source_fingerprint": "03f30b78990d4cf15f6e4abbc17737d067b19b5df4d8598ccdac945122eacfdf",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026BAAC:DESC:1",
+      "source_fingerprint": "63027eaffed3d56942c0dcd9913f9ed25c5677af0a0b8561d312e0be5cea2b29",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026BAAD:DESC:1",
+      "source_fingerprint": "3b3bb157d690f002cc6a55a97cb57e4ffada9f4996dd8889bf81ab4055067927",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026BAAE:DESC:1",
+      "source_fingerprint": "e7f581a629bd6a90925c06fce972a0e3226a01580b110310cd9b8b6172b2a2ff",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026BAAF:DESC:1",
+      "source_fingerprint": "4738377ddfb092badec18c77c0dfce544f6f7617753a4abed0cb1595d9d53113",
+      "PTBR": "Uma nave não funciona sem motores. Aprimore-os para aumentar a velocidade máxima e a aceleração. A massa total da nave afetará seu desempenho."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026FE61:DESC:1",
+      "source_fingerprint": "d7f7482d1e46c6d892f5e2b2074b65c2d5ca7cda1b3e9d271bc223d574e8f639",
+      "PTBR": "As baias de pouso da nave são equipadas com uma rampa de implantação automática para acesso rápido à superfície de um planeta ou à nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026FE62:DESC:1",
+      "source_fingerprint": "88d2a73758d5a4e336d7180be7b3f340b80d16d3d405f9bdfc8d30a09d5cff34",
+      "PTBR": "As baias de pouso da nave são equipadas com uma rampa de implantação automática para acesso rápido à superfície de um planeta ou à nave."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026FE68:DESC:1",
+      "source_fingerprint": "d66b22bfc97f3eb6d51db92beb3cd8b7b2e4ab9e823013ba8216d5002b3192b9",
+      "PTBR": "Os trens de pouso de implantação automática permitem que sua nave pouse mesmo nos terrenos mais acidentados."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026FE6B:DESC:1",
+      "source_fingerprint": "0fa19640dfbfd53864bacdbc95f816b406fa6e94d0de06955ff8105a9f218c46",
+      "PTBR": "Os trens de pouso de implantação automática permitem que sua nave pouse mesmo nos terrenos mais acidentados."
+    },
+    {
+      "id": "StarWarsShipPack.esm#COBJ:0026FE6C:DESC:1",
+      "source_fingerprint": "c2d384d5c9e44fa3af368acbcf9e4f9aa083d4152ef4c24284929c8eeba42c7f",
+      "PTBR": "Os trens de pouso de implantação automática permitem que sua nave pouse mesmo nos terrenos mais acidentados."
+    }
+  ]
+}

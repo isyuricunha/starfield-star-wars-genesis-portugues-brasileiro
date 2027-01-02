@@ -1,0 +1,495 @@
+{"id": "interface/translate_en.txt#$CharGenConfirmExit", "PTBR": "Salvar as alterações?"}
+{"id": "interface/translate_en.txt#$ChargenDownUp", "PTBR": "BAIXO - CIMA"}
+{"id": "interface/translate_en.txt#$ChargenLeftRight", "PTBR": "ESQUERDA - DIREITA"}
+{"id": "interface/translate_en.txt#$CharGenMustChooseBackgroundMessage", "PTBR": "Selecione um histórico para continuar."}
+{"id": "interface/translate_en.txt#$CharGenMustRenamePlayerMessage", "PTBR": "O personagem deve ser renomeado."}
+{"id": "interface/translate_en.txt#$ChargenNarrowWide", "PTBR": "ESTREITO - LARGO"}
+{"id": "interface/translate_en.txt#$ChargenNoseTipDownUp", "PTBR": "PONTA BAIXO - CIMA"}
+{"id": "interface/translate_en.txt#$ChargenNostrilsInOut", "PTBR": "NARINAS INT - EXT"}
+{"id": "interface/translate_en.txt#$ChargenNostrilsUpDown", "PTBR": "NARINAS CIMA - BAIXO"}
+{"id": "interface/translate_en.txt#$ChargenRidgeInOut", "PTBR": "DORSO INT - EXT"}
+{"id": "interface/translate_en.txt#$ChargenRidgeNarrowWide", "PTBR": "DORSO FINO - LARGO"}
+{"id": "interface/translate_en.txt#$ChargenScaleDownUp", "PTBR": "REDUZIR - AUMENTAR"}
+{"id": "interface/translate_en.txt#$ChargenShortLong", "PTBR": "CURTO - LONGO"}
+{"id": "interface/translate_en.txt#$ChargenUnderbiteOverbite", "PTBR": "ALINHAMENTO DENTÁRIO"}
+{"id": "interface/translate_en.txt#$ChargenWattleInOut", "PTBR": "CARÚNCULA INT - EXT"}
+{"id": "interface/translate_en.txt#$Chargen_BodyType", "PTBR": "TIPO DE CORPO"}
+{"id": "interface/translate_en.txt#$Chargen_Locomotion", "PTBR": "LOCOMOÇÃO"}
+{"id": "interface/translate_en.txt#$Chargen_PreviewHabSuit", "PTBR": "COM/SEM TRAJE"}
+{"id": "interface/translate_en.txt#$Chargen_Rotate", "PTBR": "Girar o modelo"}
+{"id": "interface/translate_en.txt#$CHARGEN_TRAITS", "PTBR": "TRAÇOS"}
+{"id": "interface/translate_en.txt#$Chargen_WalkStyle", "PTBR": "ANDAR"}
+{"id": "interface/translate_en.txt#$CHARISMA", "PTBR": "CARISMA"}
+{"id": "interface/translate_en.txt#$Cheeks", "PTBR": "Bochechas"}
+{"id": "interface/translate_en.txt#$Chin", "PTBR": "Queixo"}
+{"id": "interface/translate_en.txt#$Choose", "PTBR": "ESCOLHER"}
+{"id": "interface/translate_en.txt#$Choose (#)", "PTBR": "ESCOLHER (#)"}
+{"id": "interface/translate_en.txt#$CHOOSE COMPONENTS", "PTBR": "ESCOLHER COMPONENTES"}
+{"id": "interface/translate_en.txt#$Cinematic", "PTBR": "Cinemática"}
+{"id": "interface/translate_en.txt#$CLAIM", "PTBR": "REIVINDICAR"}
+{"id": "interface/translate_en.txt#$CLASS", "PTBR": "CLASSE"}
+{"id": "interface/translate_en.txt#$CLEAR", "PTBR": "LIMPAR"}
+{"id": "interface/translate_en.txt#$CLEAR MODE", "PTBR": "MODO LIMPAR"}
+{"id": "interface/translate_en.txt#$CLEAR ROUTE", "PTBR": "LIMPAR ROTA"}
+{"id": "interface/translate_en.txt#$ClearRoute_Confirm", "PTBR": "Deseja realmente excluir todos os saltos?"}
+{"id": "interface/translate_en.txt#$CLEAR_TRANSACTION", "PTBR": "LIMPAR TRANSAÇÃO"}
+{"id": "interface/translate_en.txt#$CLOSE", "PTBR": "FECHAR"}
+{"id": "interface/translate_en.txt#$CloseModManager_Confirm", "PTBR": "Downloads ainda estão em andamento. Deseja realmente sair?"}
+{"id": "interface/translate_en.txt#$CoastalBiome", "PTBR": "{1} (Costa)"}
+{"id": "interface/translate_en.txt#$Cockpit", "PTBR": "Cockpit"}
+{"id": "interface/translate_en.txt#$Colony Goods", "PTBR": "Mercadorias da colônia"}
+{"id": "interface/translate_en.txt#$COLOR", "PTBR": "ESTILO"}
+{"id": "interface/translate_en.txt#$COLOR MODE", "PTBR": "MODO COR"}
+{"id": "interface/translate_en.txt#$COMBAT", "PTBR": "COMBATE"}
+{"id": "interface/translate_en.txt#$Combat", "PTBR": "Combate"}
+{"id": "interface/translate_en.txt#$COMBAT_SKILLS", "PTBR": "COMBATE"}
+{"id": "interface/translate_en.txt#$COMBAT_SKILLS_ADVANCED", "PTBR": "Habilidades de combate avançadas"}
+{"id": "interface/translate_en.txt#$COMBAT_SKILLS_EXPERT", "PTBR": "Habilidades de combate de especialista"}
+{"id": "interface/translate_en.txt#$COMBAT_SKILLS_MASTER", "PTBR": "Habilidades de combate de mestre"}
+{"id": "interface/translate_en.txt#$COMING SOON", "PTBR": "EM BREVE"}
+{"id": "interface/translate_en.txt#$CommandModeFail_Generic", "PTBR": "Este personagem não pode fazer isso."}
+{"id": "interface/translate_en.txt#$CommandModeFail_Moral", "PTBR": "Este personagem se recusa a fazer isso."}
+{"id": "interface/translate_en.txt#$Common", "PTBR": "Comum"}
+{"id": "interface/translate_en.txt#$Companion", "PTBR": "Companheiro"}
+{"id": "interface/translate_en.txt#$Companion Enabled", "PTBR": "App Pip-Boy ativada"}
+{"id": "interface/translate_en.txt#$COMPARE TO EQUIPPED", "PTBR": "COMPARAR COM EQUIPADO"}
+{"id": "interface/translate_en.txt#$COMPARE TO EQUIPPED_LRG", "PTBR": "COMPARAR"}
+{"id": "interface/translate_en.txt#$Compass_East", "PTBR": "L"}
+{"id": "interface/translate_en.txt#$Compass_North", "PTBR": "N"}
+{"id": "interface/translate_en.txt#$Compass_South", "PTBR": "S"}
+{"id": "interface/translate_en.txt#$CHARGEN_BIOMETRIC_TEXT", "PTBR": "Nota: as personalizações Twi'lek, Togruta e outras encontram-se nos menus de penteado e pele."}
+{"id": "interface/translate_en.txt#$ConfirmContinue", "PTBR": "Continuar da sua última salvação?"}
+{"id": "interface/translate_en.txt#$ConfirmCraftPrompt", "PTBR": "Usar estes componentes para fabricar este objeto?"}
+{"id": "interface/translate_en.txt#$ConfirmDeleteFiles", "PTBR": "Excluir os arquivos selecionados? Os arquivos excluídos não poderão ser recuperados."}
+{"id": "interface/translate_en.txt#$ConfirmFastTravel", "PTBR": "Viajar rapidamente até o destino?"}
+{"id": "interface/translate_en.txt#$ConfirmFastTravelFuel", "PTBR": "Viajar até o destino indicado ({1} 3He)?"}
+{"id": "interface/translate_en.txt#$ConfirmInstallPrompt", "PTBR": "Usar estes recursos para instalar este mod?"}
+{"id": "interface/translate_en.txt#$ConfirmLoad", "PTBR": "Carregar esta partida?"}
+{"id": "interface/translate_en.txt#$ConfirmModification", "PTBR": "Confirmar a modificação?"}
+{"id": "interface/translate_en.txt#$ConfirmModificationWithWarnings", "PTBR": "O verificador de voo emite avisos. Confirmar a modificação?"}
+{"id": "interface/translate_en.txt#$ConfirmNew", "PTBR": "Começar a aventura em uma galáxia muito, muito distante?"}
+{"id": "interface/translate_en.txt#$ConfirmNewHomeShipInSpace", "PTBR": "Tornar {1} sua nave principal e armazenar {2}? A tripulação e a carga serão transferidas."}
+{"id": "interface/translate_en.txt#$ConfirmNew_HC", "PTBR": "Começar uma nova partida no modo Sobrevivência?"}
+{"id": "interface/translate_en.txt#$ConfirmNew_HC_Mods", "PTBR": "Começar a aventura em uma galáxia muito, muito distante?"}
+{"id": "interface/translate_en.txt#$ConfirmNew_HC_Mods_PS", "PTBR": "Começar a aventura em uma galáxia muito, muito distante?"}
+{"id": "interface/translate_en.txt#$ConfirmNew_Mods", "PTBR": "Começar a aventura em uma galáxia muito, muito distante?"}
+{"id": "interface/translate_en.txt#$ConfirmNew_Mods_PS", "PTBR": "Começar a aventura em uma galáxia muito, muito distante?"}
+{"id": "interface/translate_en.txt#$ConfirmOutpostRemoval", "PTBR": "A remoção de um posto avançado não pode ser desfeita. Deseja realmente excluí-lo?"}
+{"id": "interface/translate_en.txt#$ConfirmPerkSelect", "PTBR": "Confirmar a escolha?"}
+{"id": "interface/translate_en.txt#$ConfirmSellShip", "PTBR": "Vender a nave por {1} créditos?"}
+{"id": "interface/translate_en.txt#$ConfirmSellShipInsufficientFunds", "PTBR": "O comerciante não tem créditos suficientes. Vender a nave por {1} créditos?"}
+{"id": "interface/translate_en.txt#$ConfirmStarborn", "PTBR": "Começar uma nova partida como Astral?"}
+{"id": "interface/translate_en.txt#$CONNECT INPUT", "PTBR": "CONECTAR ENTRADA"}
+{"id": "interface/translate_en.txt#$CONNECT OUTPUT", "PTBR": "CONECTAR SAÍDA"}
+{"id": "interface/translate_en.txt#$ConsoleOpening", "PTBR": "Depurar"}
+{"id": "interface/translate_en.txt#$ConsoleOpening_Screenshot_KBM", "PTBR": "Captura de tela"}
+{"id": "interface/translate_en.txt#$Constellation", "PTBR": "Missão principal"}
+{"id": "interface/translate_en.txt#$CONSUME", "PTBR": "CONSUMIR"}
+{"id": "interface/translate_en.txt#$CONTAINER", "PTBR": "CONTÊINER"}
+{"id": "interface/translate_en.txt#$Container_Weight", "PTBR": "Peso do contêiner"}
+{"id": "interface/translate_en.txt#$CONTEST", "PTBR": "CONTESTAR"}
+{"id": "interface/translate_en.txt#$ContextForSaveHeader", "PTBR": "Inserir informações sobre esta salvação"}
+{"id": "interface/translate_en.txt#$ContextForSavePrompt", "PTBR": "Contexto desta salvação"}
+{"id": "interface/translate_en.txt#$CONTINUE", "PTBR": "CONTINUAR"}
+{"id": "interface/translate_en.txt#$Contraband", "PTBR": "Contrabando"}
+{"id": "interface/translate_en.txt#$Contrast", "PTBR": "Contraste"}
+{"id": "interface/translate_en.txt#$Controller", "PTBR": "Controle"}
+{"id": "interface/translate_en.txt#$Controller Cursor Sensitivity", "PTBR": "Sensibilidade do cursor do controle"}
+{"id": "interface/translate_en.txt#$Controller Cursor Sensitivity Desc", "PTBR": "Ajusta a velocidade do cursor no jogo quando jogar com controle."}
+{"id": "interface/translate_en.txt#$Controller Look Sensitivity", "PTBR": "Sensibilidade da câmera do controle"}
+{"id": "interface/translate_en.txt#$Controller Look Sensitivity Desc", "PTBR": "Define a sensibilidade do analógico da câmera no controle."}
+{"id": "interface/translate_en.txt#$Controller Look Sensitivity Desc_PS", "PTBR": "Define a sensibilidade do joystick da câmera no controle."}
+{"id": "interface/translate_en.txt#$ControllerHotswap", "PTBR": "Comandos exclusivos"}
+{"id": "interface/translate_en.txt#$Compass_West", "PTBR": "O"}
+{"id": "interface/translate_en.txt#$COMPLETE PROFILE", "PTBR": "CONCLUIR PERFIL"}
+{"id": "interface/translate_en.txt#$Completed", "PTBR": "Concluído"}
+{"id": "interface/translate_en.txt#$Complete_Previous_Rank", "PTBR": "Invista mais pontos de habilidade nesta árvore para desbloquear este nível."}
+{"id": "interface/translate_en.txt#$COMPLETE_TRANSACTION", "PTBR": "CONCLUIR TRANSAÇÃO"}
+{"id": "interface/translate_en.txt#$COMPLEXIONBLEMISHES", "PTBR": "IMPERFEIÇÕES DE PELE"}
+{"id": "interface/translate_en.txt#$COMPLEXIONCOLORTEMP", "PTBR": "COR DE PELE"}
+{"id": "interface/translate_en.txt#$COMPONENT VIEW", "PTBR": "VER COMPONENTES"}
+{"id": "interface/translate_en.txt#$COMPONENTS", "PTBR": "COMPONENTES"}
+{"id": "interface/translate_en.txt#$CONDITION", "PTBR": "ESTADO"}
+{"id": "interface/translate_en.txt#$Confirm", "PTBR": "Confirmar"}
+{"id": "interface/translate_en.txt#$CONFIRM", "PTBR": "CONFIRMAR"}
+{"id": "interface/translate_en.txt#$Confirm change preset", "PTBR": "Escolher novo modelo de personagem e cancelar alterações?"}
+{"id": "interface/translate_en.txt#$Confirm character", "PTBR": "Confirmar personagem?"}
+{"id": "interface/translate_en.txt#$Confirm character changes", "PTBR": "Confirmar alterações?"}
+{"id": "interface/translate_en.txt#$CONFIRM SETTINGS", "PTBR": "CONFIRMAR CONFIGURAÇÕES"}
+{"id": "interface/translate_en.txt#$CONFIRMATION", "PTBR": "CONFIRMAÇÃO"}
+{"id": "interface/translate_en.txt#$Confirmation", "PTBR": "? Ao confirmar, você comprará, baixará e instalará imediatamente esta criação"}
+{"id": "interface/translate_en.txt#$ControllerHotswap Desc", "PTBR": "Se esta opção estiver ativada, usar o controle desativará os comandos de teclado e vice-versa."}
+{"id": "interface/translate_en.txt#$CONTROLS", "PTBR": "COMANDOS"}
+{"id": "interface/translate_en.txt#$Controls", "PTBR": "Comandos"}
+{"id": "interface/translate_en.txt#$COOK", "PTBR": "PREPARAR"}
+{"id": "interface/translate_en.txt#$CookConfirm1", "PTBR": "Preparar com:"}
+{"id": "interface/translate_en.txt#$CookingStation", "PTBR": "Estação de culinária"}
+{"id": "interface/translate_en.txt#$COORDINATES:", "PTBR": "COORDENADAS:"}
+{"id": "interface/translate_en.txt#$CoppaText", "PTBR": "Li e aceito os Termos de Uso, a Política de Privacidade e as Regras de Conduta."}
+{"id": "interface/translate_en.txt#$CORROSIVE RESISTANCE", "PTBR": "RESISTÊNCIA À CORROSÃO"}
+{"id": "interface/translate_en.txt#$COST", "PTBR": "CUSTO"}
+{"id": "interface/translate_en.txt#$Count", "PTBR": "Quantidade"}
+{"id": "interface/translate_en.txt#$COURSE LOCKED", "PTBR": "TRAJETÓRIA TRAVADA"}
+{"id": "interface/translate_en.txt#$CRAFT", "PTBR": "FABRICAR"}
+{"id": "interface/translate_en.txt#$Craft", "PTBR": "FABRICAR"}
+{"id": "interface/translate_en.txt#$CRAFTING", "PTBR": "ARTESANATO"}
+{"id": "interface/translate_en.txt#$Crafting", "PTBR": "Artesanato"}
+{"id": "interface/translate_en.txt#$CRATERFACE", "PTBR": "CRATERAS"}
+{"id": "interface/translate_en.txt#$CREATE CONNECTION", "PTBR": "CRIAR CONEXÃO"}
+{"id": "interface/translate_en.txt#$CREATE OUTPUT LINK", "PTBR": "CRIAR LINK DE SAÍDA"}
+{"id": "interface/translate_en.txt#$CREATE TRANSFER LINK", "PTBR": "CRIAR LINK DE TRANSFERÊNCIA"}
+{"id": "interface/translate_en.txt#$CREATE ACCOUNT", "PTBR": "CRIAR CONTA"}
+{"id": "interface/translate_en.txt#$CreateAcct_AgeRestrict", "PTBR": "As configurações de controle parental desativaram o compartilhamento de conteúdo online."}
+{"id": "interface/translate_en.txt#$CreateAcct_AccountExternalLinkConflict", "PTBR": "Esta conta Bethesda.net já está vinculada. Conecte-se a outra conta Bethesda.net ou acesse http://beth.games/account para gerenciar ou desvincular sua conta.\n\nSe o problema persistir, acesse http://help.bethesda.net.\n\nErro: AccountExternalLinkConflict"}
+{"id": "interface/translate_en.txt#$CreateAcct_BNET_BEAM_EMAIL_ADDRESS_ALREADY_TAKEN", "PTBR": "Este e-mail já foi usado para criar uma conta."}
+{"id": "interface/translate_en.txt#$CreateAcct_BNET_BEAM_INVALID_EMAIL_ADDRESS", "PTBR": "O e-mail inserido não é válido."}
+{"id": "interface/translate_en.txt#$CreateAcct_BNET_BEAM_INVALID_USERNAME", "PTBR": "O nome de usuário inserido não é válido."}
+{"id": "interface/translate_en.txt#$CreateAcct_BNET_BEAM_USERNAME_ALREADY_TAKEN", "PTBR": "Este nome de usuário já foi usado para criar uma conta."}
+{"id": "interface/translate_en.txt#$CreateAcct_BNET_CANNOT_CONNECT", "PTBR": "Não foi possível conectar aos servidores da Bethesda.net."}
+{"id": "interface/translate_en.txt#$CreateAcct_BNET_CDP_AUTHENTICATION_FAILED", "PTBR": "Não foi possível autenticar no servidor da Bethesda.net."}
+{"id": "interface/translate_en.txt#$CreateAcct_BNET_CLIENT_ERROR", "PTBR": "A operação não pôde ser concluída."}
+{"id": "interface/translate_en.txt#$CreateAcct_BNET_DNS_ERROR", "PTBR": "Não foi possível conectar aos servidores da Bethesda.net."}
+{"id": "interface/translate_en.txt#$CreateAcct_BNET_INTERNAL", "PTBR": "Não foi possível autenticar nos servidores da Bethesda.net."}
+{"id": "interface/translate_en.txt#$CreateAcct_BNET_SERVER_ERROR", "PTBR": "Não foi possível autenticar nos servidores da Bethesda.net."}
+{"id": "interface/translate_en.txt#$CreateAcct_BNET_TIMEOUT", "PTBR": "A conexão foi interrompida."}
+{"id": "interface/translate_en.txt#$CreateAcct_BNET_UNACCEPTED_LEGAL_DOCUMENT", "PTBR": "O EULA não foi aceito. Acesse Bethesda.net pelo seu navegador."}
+{"id": "interface/translate_en.txt#$CreateAcct_BNET_UNKNOWN_ERROR", "PTBR": "A operação não pôde ser concluída."}
+{"id": "interface/translate_en.txt#$CreateAcct_BNET_WINHTTP_INVALID_SERVER_RESPONSE", "PTBR": "Não foi possível conectar aos servidores da Bethesda.net."}
+{"id": "interface/translate_en.txt#$CreateAcct_BNET_XBOX_ONE_USER_ERROR", "PTBR": "Não foi possível conectar aos servidores da Bethesda.net."}
+{"id": "interface/translate_en.txt#$CreateAcct_Needs1stPartyUpdate", "PTBR": "Uma atualização é necessária para continuar."}
+{"id": "interface/translate_en.txt#$CreateOutputLink", "PTBR": "Criar link de saída"}
+{"id": "interface/translate_en.txt#$CreatePowerLink", "PTBR": "Criar link de energia"}
+{"id": "interface/translate_en.txt#$Creating quick account...", "PTBR": "Criando conta rápida..."}
+{"id": "interface/translate_en.txt#$CREATIONS", "PTBR": "CRIAÇÕES"}
+{"id": "interface/translate_en.txt#$Creations Enabled", "PTBR": "Criações ativadas"}
+{"id": "interface/translate_en.txt#$CreationsAllDownloaded", "PTBR": "Todas as criações baixadas"}
+{"id": "interface/translate_en.txt#$CreationsDisableMissingCreationCheck", "PTBR": "Desativar verificação de criações ausentes na inicialização"}
+{"id": "interface/translate_en.txt#$CreationsEnableMissingCreationCheck", "PTBR": "Ativar verificação de criações ausentes na inicialização"}
+{"id": "interface/translate_en.txt#$CreationsEnableFailDependency", "PTBR": "Esta criação não pode ser ativada pois requer arquivos ausentes."}
+{"id": "interface/translate_en.txt#$CreationsGameUpdateRequired", "PTBR": "Uma atualização é necessária. Atualize o jogo para acessar os serviços online da Bethesda."}
+{"id": "interface/translate_en.txt#$CreationsLoadOrderAbort", "PTBR": "Esta ordem de carregamento depende de arquivos externos. Envio cancelado."}
+{"id": "interface/translate_en.txt#$CreationsLoadOrderArchive", "PTBR": "ARQUIVO DA ORDEM DE CARREGAMENTO"}
+{"id": "interface/translate_en.txt#$CreationsLoadOrderEmpty", "PTBR": "Sua ordem de carregamento está vazia."}
+{"id": "interface/translate_en.txt#$CreationsLoadOrderFail", "PTBR": "Não foi possível salvar a ordem de carregamento atual na Bethesda.net."}
+{"id": "interface/translate_en.txt#$CreationsLoadOrderMustDownload", "PTBR": "Sua ordem de carregamento requer criações não instaladas. Você deve baixá-las para continuar."}
+{"id": "interface/translate_en.txt#$CreationsLoadOrderNotInLibrary", "PTBR": "As seguintes criações não estão na sua biblioteca e não puderam ser ativadas:"}
+{"id": "interface/translate_en.txt#$CreationsLoadOrderNoSave", "PTBR": "Nenhuma ordem de carregamento salva disponível."}
+{"id": "interface/translate_en.txt#$CreationsLoadOrderOverwrite", "PTBR": "A ordem de carregamento atual será sobrescrita. Continuar?"}
+{"id": "interface/translate_en.txt#$CreationsLoadOrderRestore", "PTBR": "Restaurar ordem de carregamento da Bethesda.net"}
+{"id": "interface/translate_en.txt#$CreationsLoadOrderSave", "PTBR": "Salvar ordem de carregamento na Bethesda.net"}
+{"id": "interface/translate_en.txt#$CreationsLoadOrderSuccess", "PTBR": "A ordem de carregamento atual foi salva na Bethesda.net."}
+{"id": "interface/translate_en.txt#$CreationsNoDescriptionLO", "PTBR": "Nenhuma descrição disponível"}
+{"id": "interface/translate_en.txt#$CreationsNotEnoughSpaceToDownloadMod", "PTBR": "Não foi possível baixar esta criação: espaço insuficiente!"}
+{"id": "interface/translate_en.txt#$CreationsOptionDeleteAll", "PTBR": "Excluir todas as criações"}
+{"id": "interface/translate_en.txt#$CreationsOptionDisableAll", "PTBR": "Desativar todas as criações"}
+{"id": "interface/translate_en.txt#$CreationsOptionDownloadAll", "PTBR": "Baixar todas as criações da minha biblioteca"}
+{"id": "interface/translate_en.txt#$CreationsOptionDownloadAllCC", "PTBR": "Baixar todas as criações do Creation Club em minha posse"}
+{"id": "interface/translate_en.txt#$CreationsOptionEnableAll", "PTBR": "Ativar todas as criações"}
+{"id": "interface/translate_en.txt#$CreationsOptionUpdateAll", "PTBR": "Atualizar todas as criações instaladas"}
+{"id": "interface/translate_en.txt#$CreationsOptionUpdateAllNotAvailableMessage", "PTBR": "Nenhuma atualização disponível no momento"}
+{"id": "interface/translate_en.txt#$CreationsReportingLegalText", "PTBR": "Para denunciar uma criação, acesse https://creations.bethesda.net/starfield, encontre a criação, selecione-a e clique em 'DENUNCIAR'."}
+{"id": "interface/translate_en.txt#$CreationsRequestFailData", "PTBR": "Ocorreu um problema com estes dados. Operação cancelada."}
+{"id": "interface/translate_en.txt#$CreationsRequestFailIoBadData", "PTBR": "Dados do arquivo corrompidos. Operação interrompida."}
+{"id": "interface/translate_en.txt#$CreationsRequestFailIoNoSpace", "PTBR": "Espaço insuficiente. Operação falhou."}
+{"id": "interface/translate_en.txt#$CreationsRequestFailLogic", "PTBR": "Ocorreu um erro excepcional. Operação cancelada."}
+{"id": "interface/translate_en.txt#$CreationsRequestFailMemory", "PTBR": "Memória insuficiente. Operação falhou."}
+{"id": "interface/translate_en.txt#$CreationsRequestFailModCannotBeDownloaded", "PTBR": "Esta criação não pode ser baixada. Download cancelado."}
+{"id": "interface/translate_en.txt#$CreationsRequestFailNetwork", "PTBR": "Ocorreu um problema de rede. Operação falhou."}
+{"id": "interface/translate_en.txt#$CreationsRequestFailNetworkException", "PTBR": "Ocorreu um problema de rede. Operação falhou, tente novamente mais tarde."}
+{"id": "interface/translate_en.txt#$CreationsRequestFailNotEnoughCredits", "PTBR": "Créditos insuficientes para esta compra. Transação cancelada."}
+{"id": "interface/translate_en.txt#$CreationsRequestFailPermissions", "PTBR": "Permissões insuficientes para escrever na pasta de download. Operação cancelada."}
+{"id": "interface/translate_en.txt#$CreationsRequestFailPurchaseError", "PTBR": "Compra impossível por motivo indeterminado. Transação cancelada, tente novamente mais tarde."}
+{"id": "interface/translate_en.txt#$CreationsRequestFailSkipped", "PTBR": "Dados corrompidos no arquivo. Download cancelado."}
+{"id": "interface/translate_en.txt#$CreationsRequestFailUnknown", "PTBR": "Ocorreu um problema indeterminado."}
+{"id": "interface/translate_en.txt#$CreationsSaleText", "PTBR": "de desconto!"}
+{"id": "interface/translate_en.txt#$CreationsSurePromptDeleteAll", "PTBR": "Deseja realmente excluir todas as suas criações?"}
+{"id": "interface/translate_en.txt#$CreationsSurePromptDisableAll", "PTBR": "Deseja realmente desativar todas as suas criações?"}
+{"id": "interface/translate_en.txt#$CreationsSurePromptDownloadAll", "PTBR": "Deseja realmente baixar todas as suas criações?"}
+{"id": "interface/translate_en.txt#$CreationsSurePromptDownloadAllCC", "PTBR": "Deseja realmente baixar todos os seus conteúdos do Creation Club?"}
+{"id": "interface/translate_en.txt#$CreationsSurePromptEnableAll", "PTBR": "Deseja realmente ativar todas as suas criações?"}
+{"id": "interface/translate_en.txt#$CreationsTurnMusicOn", "PTBR": "Ativar música"}
+{"id": "interface/translate_en.txt#$CreationsTurnMusicOff", "PTBR": "Desativar música"}
+{"id": "interface/translate_en.txt#$CreationsUnableToConnectChangeLoadOrder", "PTBR": "Não foi possível conectar aos servidores Bethesda.net. Deseja modificar a ordem de carregamento?"}
+{"id": "interface/translate_en.txt#$CreationsVisitStore_Microsoft", "PTBR": "Acessar a Microsoft Store"}
+{"id": "interface/translate_en.txt#$CreationsVisitStore_Sony", "PTBR": "Acessar a PlayStation Store"}
+{"id": "interface/translate_en.txt#$CreationsVisitStore_Steam", "PTBR": "Acessar a loja Steam"}
+{"id": "interface/translate_en.txt#$Creations_CC_Content_LoadOrder_Desc", "PTBR": "O conteúdo do Creation Club sempre carrega antes das outras criações e não pode ser desativado."}
+{"id": "interface/translate_en.txt#$CreationPriceChange", "PTBR": "O preço desta criação mudou. Tente novamente."}
+{"id": "interface/translate_en.txt#$Creations_Credits_500", "PTBR": "Créditos de criação Starfield - 500"}
+{"id": "interface/translate_en.txt#$Creations_Credits_1000", "PTBR": "Créditos de criação Starfield - 1.000"}
+{"id": "interface/translate_en.txt#$Creations_Credits_2700", "PTBR": "Créditos de criação Starfield - 2.700"}
+{"id": "interface/translate_en.txt#$Creations_Credits_5500", "PTBR": "Créditos de criação Starfield - 5.500"}
+{"id": "interface/translate_en.txt#$CreditRedemptionCTA", "PTBR": "AS CRIAÇÕES CHEGARAM!\n\nLeve sua aventura em Starfield mais longe com as Criações! Descubra novos conteúdos da Bethesda Game Studios e de talentosos criadores da comunidade que enriquecerão sua experiência de jogo.\n\nObrigado por comprar a Edição Premium de Starfield! Como agradecimento, oferecemos 1.000 créditos de criação!\n\nResgate estes créditos e comece a explorar o universo de novo conteúdo disponível no novo menu Criações no jogo."}
+{"id": "interface/translate_en.txt#$CreditRedemptionRedeem", "PTBR": "RESgatar CRÉDITOS\n\nMuito obrigado por escolher a Starfield Premium Edition! Sua conta receberá 1.000 créditos de criação para gastar no menu Criações e melhorar sua experiência em Starfield com todo novo conteúdo!\n\nPressione [SIM] para resgatar seus créditos de criação.\n\nOBS: seus créditos de criação serão adicionados à sua plataforma de jogo atual."}
+{"id": "interface/translate_en.txt#$CreditRedemptionJPRedeem", "PTBR": "RESgatar CRÉDITOS\n\nMuito obrigado por escolher a Starfield Premium Edition! Sua conta receberá 1.000 créditos de criação para gastar no menu Criações e melhorar sua experiência em Starfield com todo novo conteúdo!\n\nPressione [SIM] para receber seus créditos de criação.\n\nOs termos especificados neste parágrafo aplicam-se se você residir no Japão. Sua conta receberá 1.000 créditos de criação. Os créditos de criação serão válidos por SEIS (6) meses a partir da data de emissão."}
+{"id": "interface/translate_en.txt#$CREDITS", "PTBR": "CRÉDITOS"}
+{"id": "interface/translate_en.txt#$Credits", "PTBR": "Créditos"}
+{"id": "interface/translate_en.txt#$CREW", "PTBR": "TRIPULAÇÃO"}
+{"id": "interface/translate_en.txt#$CREW MAXIMUM", "PTBR": "TRIPULAÇÃO MÁX."}
+{"id": "interface/translate_en.txt#$CREW ROSTER", "PTBR": "TRIPULAÇÃO"}
+{"id": "interface/translate_en.txt#$Crime", "PTBR": "Crimes"}
+{"id": "interface/translate_en.txt#$CRIME", "PTBR": "CRIMES"}
+{"id": "interface/translate_en.txt#$CrimsonFleet", "PTBR": "Frota Carmesim"}
+{"id": "interface/translate_en.txt#$CRIT", "PTBR": "CRIT."}
+{"id": "interface/translate_en.txt#$CRITICAL", "PTBR": "CRÍTICO"}
+{"id": "interface/translate_en.txt#$CRITICAL SUCCESS!", "PTBR": "SUCESSO CRÍTICO!"}
+{"id": "interface/translate_en.txt#$Crosshair", "PTBR": "Reticula"}
+{"id": "interface/translate_en.txt#$Crosshair Desc", "PTBR": "Ativa a reticula no HUD."}
+{"id": "interface/translate_en.txt#$CRUISE", "PTBR": "Cruzeiro"}
+{"id": "interface/translate_en.txt#$CRUISE MODE", "PTBR": "MODO CRUZEIRO"}
+{"id": "interface/translate_en.txt#$CruiseCourseClear", "PTBR": "Piloto automático desativado"}
+{"id": "interface/translate_en.txt#$CruiseCourseLock", "PTBR": "Piloto automático"}
+{"id": "interface/translate_en.txt#$CRUISE_SYSTEMBOUNDARY_HEADER", "PTBR": "Vias livres - Cruzeiro"}
+{"id": "interface/translate_en.txt#$CRUISE_SYSTEMBOUNDARY_WARNING", "PTBR": "Você atingiu os confins do sistema estelar.\nAbra o mapa galáctico para saltar para outro sistema ou ajuste sua rota para permanecer no sistema atual."}
+{"id": "interface/translate_en.txt#$CRUISESTAGE1", "PTBR": "MASSA ABSOLUTA"}
+{"id": "interface/translate_en.txt#$CRUISESTAGE2", "PTBR": "MASSA PROXIMAL"}
+{"id": "interface/translate_en.txt#$CRUISESTAGE3", "PTBR": "LIMITE DE MASSA"}
+{"id": "interface/translate_en.txt#$CRUISESTAGE4", "PTBR": "CRUZEIRO"}
+{"id": "interface/translate_en.txt#$CURRENT BIOME:", "PTBR": "BIOMA ATUAL:"}
+{"id": "interface/translate_en.txt#$CURRENT MODS", "PTBR": "MODS ATUAIS"}
+{"id": "interface/translate_en.txt#$CURRENT MODS:", "PTBR": "MODS ATUAIS:"}
+{"id": "interface/translate_en.txt#$CurrentlyBuilt", "PTBR": "Construção(ões) atual(is)"}
+{"id": "interface/translate_en.txt#$CURRENT_LINK:", "PTBR": "LINK ATUAL:"}
+{"id": "interface/translate_en.txt#$CURRENT_RANK", "PTBR": "RANK ATUAL:"}
+{"id": "interface/translate_en.txt#$CURRENT_RANK:", "PTBR": "RANK ATUAL:"}
+{"id": "interface/translate_en.txt#$CUSTOMIZE", "PTBR": "PERSONALIZAR"}
+{"id": "interface/translate_en.txt#$CYCLE DAMAGE", "PTBR": "TIPO DE DANO"}
+{"id": "interface/translate_en.txt#$Cycle Parts", "PTBR": "ALTERAR PEÇA"}
+{"id": "interface/translate_en.txt#$CycleSystem", "PTBR": "ALTERAR SISTEMA"}
+{"id": "interface/translate_en.txt#$CycleTarget", "PTBR": "ALTERAR ALVO"}
+{"id": "interface/translate_en.txt#$CYCLE_COLUMN", "PTBR": "ALTERAR COLUNA"}
+{"id": "interface/translate_en.txt#$DAMAGE", "PTBR": "DANO"}
+{"id": "interface/translate_en.txt#$Damage Rating:", "PTBR": "Avaliação de dano:"}
+{"id": "interface/translate_en.txt#$Damage Resistance", "PTBR": "Resistência a dano"}
+{"id": "interface/translate_en.txt#$DAMAGE RESISTANCES", "PTBR": "RESISTÊNCIAS A DANO"}
+{"id": "interface/translate_en.txt#$DAMAGE TYPES", "PTBR": "TIPOS DE DANO"}
+{"id": "interface/translate_en.txt#$DANGER", "PTBR": "PERIGO"}
+{"id": "interface/translate_en.txt#$DATA", "PTBR": "DADOS"}
+{"id": "interface/translate_en.txt#$DataMenu", "PTBR": "MENU DE DADOS"}
+{"id": "interface/translate_en.txt#$DataMenu_Cancel", "PTBR": "Sair"}
+{"id": "interface/translate_en.txt#$DataMenu_OpenAlmanac_KBM", "PTBR": "Abrir a base de dados"}
+{"id": "interface/translate_en.txt#$DataMenu_OpenAlmanac_GP", "PTBR": "Abrir a base de dados"}
+{"id": "interface/translate_en.txt#$DataMenu_Pause", "PTBR": "Abrir menu Pausa"}
+{"id": "interface/translate_en.txt#$DataSlate_AudioLog", "PTBR": "REGISTRO DE ÁUDIO"}
+{"id": "interface/translate_en.txt#$DataSlate_ImageLog", "PTBR": "REGISTRO DE IMAGENS"}
+{"id": "interface/translate_en.txt#$DataSlate_TextLog", "PTBR": "REGISTRO DE TEXTO"}
+{"id": "interface/translate_en.txt#$Date (Ascending)", "PTBR": "Data (crescente)"}
+{"id": "interface/translate_en.txt#$Date (Descending)", "PTBR": "Data (decrescente)"}
+{"id": "interface/translate_en.txt#$DAY", "PTBR": "DIA"}
+{"id": "interface/translate_en.txt#$DAYS", "PTBR": "DIAS"}
+{"id": "interface/translate_en.txt#$DECLINE", "PTBR": "RECUSAR"}
+{"id": "interface/translate_en.txt#$DeconnectedController", "PTBR": "Conecte um controle e pressione A para continuar."}
+{"id": "interface/translate_en.txt#$DECORATE", "PTBR": "DECORAR"}
+{"id": "interface/translate_en.txt#$DEEP SPACE", "PTBR": "ESPAÇO PROFUNDO"}
+{"id": "interface/translate_en.txt#$Default", "PTBR": "Padrão"}
+{"id": "interface/translate_en.txt#$DEFAULTS", "PTBR": "PADRÕES"}
+{"id": "interface/translate_en.txt#$DEFAULT_COLOR", "PTBR": "Padrão"}
+{"id": "interface/translate_en.txt#$DEFAULT_COLOR_ALL", "PTBR": "Tudo padrão"}
+{"id": "interface/translate_en.txt#$DELETE", "PTBR": "EXCLUIR"}
+{"id": "interface/translate_en.txt#$Delete", "PTBR": "Excluir"}
+{"id": "interface/translate_en.txt#$DELETE ALL", "PTBR": "EXCLUIR TUDO"}
+{"id": "interface/translate_en.txt#$Delete Photo?", "PTBR": "Excluir a foto?"}
+{"id": "interface/translate_en.txt#$DELETE SELECTED", "PTBR": "EXCLUIR SELEÇÃO"}
+{"id": "interface/translate_en.txt#$Delete this save?", "PTBR": "Excluir esta salvação?"}
+{"id": "interface/translate_en.txt#$DeleteAllMods", "PTBR": "Excluir todas as criações"}
+{"id": "interface/translate_en.txt#$DeleteAllMods_Confirm", "PTBR": "Deseja realmente excluir todas as criações baixadas?"}
+{"id": "interface/translate_en.txt#$DeleteLibraryMod_Confirm", "PTBR": "Deseja realmente excluir esta criação? Se não estiver salva na Bethesda.net, não será mais possível recuperá-la."}
+{"id": "interface/translate_en.txt#$DeleteMod_Confirm", "PTBR": "Deseja excluir esta criação?"}
+{"id": "interface/translate_en.txt#$DELETE_BINDING", "PTBR": "LIMPAR ATALHOS"}
+{"id": "interface/translate_en.txt#$Deleting", "PTBR": "Excluindo..."}
+{"id": "interface/translate_en.txt#$Depth of Field", "PTBR": "Profundidade de campo"}
+{"id": "interface/translate_en.txt#$DERMAESTHETIC", "PTBR": "DERMESTÉTICA"}
+{"id": "interface/translate_en.txt#$DESCENDING", "PTBR": "DESC"}
+{"id": "interface/translate_en.txt#$Description", "PTBR": "DESCRIÇÃO"}
+{"id": "interface/translate_en.txt#$DescriptionLabel", "PTBR": "Descrição:"}
+{"id": "interface/translate_en.txt#$DESELECT", "PTBR": "DESSELECIONAR"}
+{"id": "interface/translate_en.txt#$Designation", "PTBR": "DESIGNAÇÃO"}
+{"id": "interface/translate_en.txt#$Desktop", "PTBR": "Área de trabalho"}
+{"id": "interface/translate_en.txt#$DESKTOP", "PTBR": "ÁREA DE TRABALHO"}
+{"id": "interface/translate_en.txt#$DEST", "PTBR": "DEST"}
+{"id": "interface/translate_en.txt#$DESTINATION", "PTBR": "DESTINO"}
+{"id": "interface/translate_en.txt#$Detach", "PTBR": "DESANEXAR"}
+{"id": "interface/translate_en.txt#$DETAILED SPECS", "PTBR": "ESPECIFICAÇÕES DETALHADAS"}
+{"id": "interface/translate_en.txt#$Details", "PTBR": "Detalhes"}
+{"id": "interface/translate_en.txt#$DETAILS", "PTBR": "DETALHES"}
+{"id": "interface/translate_en.txt#$DetailsPageError_ExtractFail", "PTBR": "Esta criação não pôde ser instalada corretamente."}
+{"id": "interface/translate_en.txt#$DetailsPageError_ExtractInvalidMod", "PTBR": "Esta criação não é válida e não pode ser instalada."}
+{"id": "interface/translate_en.txt#$DetailsPageError_ExtractTooLarge", "PTBR": "Espaço disponível insuficiente para instalar esta criação."}
+{"id": "interface/translate_en.txt#$DetailsPageError_Generic", "PTBR": "A operação não pôde ser concluída."}
+{"id": "interface/translate_en.txt#$DetailsPageError_ModDeleted", "PTBR": "Esta criação não está mais disponível."}
+{"id": "interface/translate_en.txt#$DetailsPageError_ModDownloadFail", "PTBR": "Esta criação não pôde ser baixada."}
+{"id": "interface/translate_en.txt#$DetailsPageError_ModTooLarge", "PTBR": "Espaço disponível insuficiente para baixar esta criação."}
+{"id": "interface/translate_en.txt#$DETECTED", "PTBR": "DETECTADO"}
+{"id": "interface/translate_en.txt#$DETECTION WARNING", "PTBR": "ALERTA DE DETECÇÃO"}
+{"id": "interface/translate_en.txt#$Detrimental", "PTBR": "Prejudiciais"}
+{"id": "interface/translate_en.txt#$DEV_CREW", "PTBR": "EQUIPE"}
+{"id": "interface/translate_en.txt#$Dialogue Camera", "PTBR": "Câmera de diálogos"}
+{"id": "interface/translate_en.txt#$Dialogue Camera Desc", "PTBR": "Usuários de Star Wars Genesis NÃO devem ativar esta opção."}
+{"id": "interface/translate_en.txt#$Dialogue Subtitles", "PTBR": "Legendas de diálogos"}
+{"id": "interface/translate_en.txt#$Dialogue Subtitles Desc", "PTBR": "Ativa legendas durante diálogos."}
+{"id": "interface/translate_en.txt#$DialogueNegative", "PTBR": "Negativo"}
+{"id": "interface/translate_en.txt#$DialogueNeutral", "PTBR": "Neutro"}
+{"id": "interface/translate_en.txt#$DialoguePositive", "PTBR": "Positivo"}
+{"id": "interface/translate_en.txt#$DialogueQuestion", "PTBR": "Pergunta"}
+{"id": "interface/translate_en.txt#$Difficulty", "PTBR": "Dificuldade"}
+{"id": "interface/translate_en.txt#$DIGIPICKLINKED", "PTBR": "ALINHADOR CONECTADO"}
+{"id": "interface/translate_en.txt#$DIGIPICKS", "PTBR": "ALINHADORES"}
+{"id": "interface/translate_en.txt#$DIPLOMACY", "PTBR": "DIPLOMACIA"}
+{"id": "interface/translate_en.txt#$Directory", "PTBR": "Diretório"}
+{"id": "interface/translate_en.txt#$DIRT", "PTBR": "SUJEIRA"}
+{"id": "interface/translate_en.txt#$DisableAllMods", "PTBR": "Desativar todas as criações"}
+{"id": "interface/translate_en.txt#$DisableControllerAudio", "PTBR": "Desativar áudio do controle"}
+{"id": "interface/translate_en.txt#$DisableControllerAudioDesc", "PTBR": "Desativa sons do controle DualSense®."}
+{"id": "interface/translate_en.txt#$Disabled", "PTBR": "Desativado"}
+{"id": "interface/translate_en.txt#$DisableMod", "PTBR": "Desativar"}
+{"id": "interface/translate_en.txt#$Disarm", "PTBR": "DESARMAR"}
+{"id": "interface/translate_en.txt#$DISCOVERED", "PTBR": "DESCOBERTO"}
+{"id": "interface/translate_en.txt#$DiscoveredPOIs", "PTBR": "PONTOS DE INTERESSE DESCOBERTOS"}
+{"id": "interface/translate_en.txt#$DiscoveredText", "PTBR": "Descoberto"}
+{"id": "interface/translate_en.txt#$DISMISS", "PTBR": "DISPENSAR"}
+{"id": "interface/translate_en.txt#$DISPLAY", "PTBR": "EXIBIÇÃO"}
+{"id": "interface/translate_en.txt#$Display", "PTBR": "Exibição"}
+{"id": "interface/translate_en.txt#$DISTANCE", "PTBR": "DISTÂNCIA"}
+{"id": "interface/translate_en.txt#$Distance", "PTBR": "Distância"}
+{"id": "interface/translate_en.txt#$distance (ly)", "PTBR": "DISTÂNCIA (AL)"}
+{"id": "interface/translate_en.txt#$DLSS", "PTBR": "DLSS"}
+{"id": "interface/translate_en.txt#$DLSS_G", "PTBR": "Ativado (DLSS)"}
+{"id": "interface/translate_en.txt#$dmg", "PTBR": "Dano"}
+{"id": "interface/translate_en.txt#$DMG", "PTBR": "DAN"}
+{"id": "interface/translate_en.txt#$DOCK", "PTBR": "ATRACAR"}
+{"id": "interface/translate_en.txt#$DOCKED", "PTBR": "ATRACADO"}
+{"id": "interface/translate_en.txt#$DocsHeader", "PTBR": "Acordo atualizado"}
+{"id": "interface/translate_en.txt#$DocsInstructions", "PTBR": "Ao clicar em \"Aceitar\", confirmo ter lido e compreendido a Política de Privacidade da ZeniMax Media e aceito o Contrato de Licença de Usuário Final, os Termos de Uso e as Regras de Conduta da ZeniMax Media."}
+{"id": "interface/translate_en.txt#$DONE", "PTBR": "CONCLUÍDO"}
+{"id": "interface/translate_en.txt#$Done", "PTBR": "Concluído"}
+{"id": "interface/translate_en.txt#$Download", "PTBR": "Baixar"}
+{"id": "interface/translate_en.txt#$DOWNLOAD", "PTBR": "BAIXAR"}
+{"id": "interface/translate_en.txt#$Download All", "PTBR": "Baixar tudo"}
+{"id": "interface/translate_en.txt#$Download and Activate All", "PTBR": "Baixar e ativar tudo"}
+{"id": "interface/translate_en.txt#$DOWNLOADABLE CONTENT", "PTBR": "CONTEÚDO BAIXÁVEL"}
+{"id": "interface/translate_en.txt#$DOWNLOADING", "PTBR": "BAIXANDO"}
+{"id": "interface/translate_en.txt#$Downloading...", "PTBR": "Baixando..."}
+{"id": "interface/translate_en.txt#$Downloading", "PTBR": "Baixando"}
+{"id": "interface/translate_en.txt#$DownloadSize:", "PTBR": "Tamanho do download:"}
+{"id": "interface/translate_en.txt#$DPS", "PTBR": "DPS"}
+{"id": "interface/translate_en.txt#$dr", "PTBR": "Resist. dano"}
+{"id": "interface/translate_en.txt#$DRAirborne", "PTBR": "Atmos."}
+{"id": "interface/translate_en.txt#$DRAirborne_LRG", "PTBR": "Atmos."}
+{"id": "interface/translate_en.txt#$DRCorrosive", "PTBR": "Corro."}
+{"id": "interface/translate_en.txt#$DRCorrosive_LRG", "PTBR": "Corro."}
+{"id": "interface/translate_en.txt#$DRIVE DAMAGE", "PTBR": "DANO DO MOTOR"}
+{"id": "interface/translate_en.txt#$DROP", "PTBR": "DESCARTAR"}
+{"id": "interface/translate_en.txt#$Drop:", "PTBR": "Descartar:"}
+{"id": "interface/translate_en.txt#$DRRadiation", "PTBR": "Rad."}
+{"id": "interface/translate_en.txt#$DRRadiation_LRG", "PTBR": "Rad."}
+{"id": "interface/translate_en.txt#$DRThermal", "PTBR": "Term."}
+{"id": "interface/translate_en.txt#$DRThermal_LRG", "PTBR": "Term."}
+{"id": "interface/translate_en.txt#$DTI", "PTBR": "DTI"}
+{"id": "interface/translate_en.txt#$DUPLICATE", "PTBR": "DUPLICAR"}
+{"id": "interface/translate_en.txt#$Easy", "PTBR": "Fácil"}
+{"id": "interface/translate_en.txt#$Edit", "PTBR": "Editar"}
+{"id": "interface/translate_en.txt#$EDIT", "PTBR": "EDITAR"}
+{"id": "interface/translate_en.txt#$EDIT COLOR", "PTBR": "COR"}
+{"id": "interface/translate_en.txt#$Effects", "PTBR": "Efeitos sonoros"}
+{"id": "interface/translate_en.txt#$EFFECTS", "PTBR": "EFEITOS"}
+{"id": "interface/translate_en.txt#$Effects Audio Desc", "PTBR": "Define o volume dos efeitos sonoros."}
+{"id": "interface/translate_en.txt#$ELC", "PTBR": "ELC"}
+{"id": "interface/translate_en.txt#$ELECTROMAGNETIC", "PTBR": "ELETROMAGNÉTICO"}
+{"id": "interface/translate_en.txt#$ELECTROMAGNETIC DAMAGE", "PTBR": "DANO ELETROMAGNÉTICO"}
+{"id": "interface/translate_en.txt#$ELEMENTAL STATS", "PTBR": "ESTATS ELEMENTAIS"}
+{"id": "interface/translate_en.txt#$EliminateUnusedKeys", "PTBR": "Eliminar passes não usados"}
+{"id": "interface/translate_en.txt#$ELM", "PTBR": "ELM"}
+{"id": "interface/translate_en.txt#$EM", "PTBR": "EM"}
+{"id": "interface/translate_en.txt#$Email Address", "PTBR": "Endereço de e-mail"}
+{"id": "interface/translate_en.txt#$EMERGENCY DECELERATION BURN", "PTBR": "DESCELERAÇÃO DE EMERGÊNCIA"}
+{"id": "interface/translate_en.txt#$EMPLOYEE NUMBER:", "PTBR": "CÓDIGO DA CORRENTE:"}
+{"id": "interface/translate_en.txt#$EMPTY", "PTBR": "VAZIO"}
+{"id": "interface/translate_en.txt#$EMPTY SLOT", "PTBR": "SLOT VAZIO"}
+{"id": "interface/translate_en.txt#$Enable Depth of Field", "PTBR": "Ativar profundidade de campo"}
+{"id": "interface/translate_en.txt#$Enable Depth of Field Desc", "PTBR": "Ativa efeitos de profundidade de campo."}
+{"id": "interface/translate_en.txt#$Enable Motion Blur", "PTBR": "Ativar desfoque de movimento"}
+{"id": "interface/translate_en.txt#$Enable Motion Blur Desc", "PTBR": "Ativa efeito de desfoque de movimento."}
+{"id": "interface/translate_en.txt#$Enable RTX", "PTBR": "Iluminação global com ray tracing"}
+{"id": "interface/translate_en.txt#$Enable RTX Desc", "PTBR": "Ativa ray tracing na iluminação indireta. (*Reinicialização do jogo necessária.)"}
+{"id": "interface/translate_en.txt#$Enable VRS", "PTBR": "Ativar VRS"}
+{"id": "interface/translate_en.txt#$Enable VRS Desc", "PTBR": "Permite renderização com diferentes níveis de sombra."}
+{"id": "interface/translate_en.txt#$EnableMod", "PTBR": "Ativar"}
+{"id": "interface/translate_en.txt#$ENDURANCE", "PTBR": "RESISTÊNCIA"}
+{"id": "interface/translate_en.txt#$ENERGY", "PTBR": "ENERGIA"}
+{"id": "interface/translate_en.txt#$ENERGY DAMAGE", "PTBR": "DANO DE ENERGIA"}
+{"id": "interface/translate_en.txt#$ENG", "PTBR": "MOTOR"}
+{"id": "interface/translate_en.txt#$ENGINES", "PTBR": "MOTORES"}
+{"id": "interface/translate_en.txt#$English", "PTBR": "Inglês"}
+{"id": "interface/translate_en.txt#$Enhancer", "PTBR": "Aprimoramento"}
+{"id": "interface/translate_en.txt#$ENLARGE", "PTBR": "AMPLIAR"}
+{"id": "interface/translate_en.txt#$ENTER", "PTBR": "ENTRAR"}
+{"id": "interface/translate_en.txt#$Enter name.", "PTBR": "Insira um nome."}
+{"id": "interface/translate_en.txt#$ENTER SCAN RANGE", "PTBR": "INSERIR ALCANCE DE ESCANEAMENTO PARA REGISTRAR DADOS CORPORAIS"}
+{"id": "interface/translate_en.txt#$ENTER TEXT", "PTBR": "INSERIR TEXTO"}
+{"id": "interface/translate_en.txt#$Entering Patrolled Area", "PTBR": "ENTRADA EM ÁREA PATRULHADA"}
+{"id": "interface/translate_en.txt#$ENTER_NAME", "PTBR": "INSERIR NOME"}
+{"id": "interface/translate_en.txt#$Environment", "PTBR": "Ambiente"}
+{"id": "interface/translate_en.txt#$ENVIRONMENT RATING", "PTBR": "CLASSIFICAÇÃO DE AMBIENTE"}
+{"id": "interface/translate_en.txt#$Epic", "PTBR": "Épico"}
+{"id": "interface/translate_en.txt#$EQUIP", "PTBR": "EQUIPAR"}
+{"id": "interface/translate_en.txt#$EQUIP HOLD", "PTBR": "SEGURAR PARA EQUIPAR"}
+{"id": "interface/translate_en.txt#$EQUIP POWER", "PTBR": "POT. EQUIP."}
+{"id": "interface/translate_en.txt#$EquipItemFailed", "PTBR": "Não foi possível equipar o objeto"}
+{"id": "interface/translate_en.txt#$Equipped Item", "PTBR": "Objeto equipado"}
+{"id": "interface/translate_en.txt#$ERROR", "PTBR": "ERRO"}
+{"id": "interface/translate_en.txt#$ERRORS", "PTBR": "ERROS"}
+{"id": "interface/translate_en.txt#$Errors", "PTBR": "Erros"}
+{"id": "interface/translate_en.txt#$ET", "PTBR": "E"}
+{"id": "interface/translate_en.txt#$Every # Seconds", "PTBR": "A cada {0} segundos"}
+{"id": "interface/translate_en.txt#$EULAHeader", "PTBR": "EULA aplicável a jogadores residentes na América do Norte e América Latina:"}
+{"id": "interface/translate_en.txt#$Exceptional", "PTBR": "Excepcional"}
+{"id": "interface/translate_en.txt#$Excessive Drive Damage", "PTBR": "Dano excessivo do motor"}
+{"id": "interface/translate_en.txt#$EXECUTE", "PTBR": "EXECUTAR"}
+{"id": "interface/translate_en.txt#$Execute", "PTBR": "EXECUTAR"}
+{"id": "interface/translate_en.txt#$Execute Critical", "PTBR": "EXECUTAR CRÍTICO"}
+{"id": "interface/translate_en.txt#$EXIT", "PTBR": "SAIR"}
+{"id": "interface/translate_en.txt#$Exit", "PTBR": "Sair"}
+{"id": "interface/translate_en.txt#$EXIT AND CANCEL", "PTBR": "SAIR E CANCELAR"}
+{"id": "interface/translate_en.txt#$EXIT ANYWAY", "PTBR": "SAIR MESMO ASSIM"}
+{"id": "interface/translate_en.txt#$EXIT HOLD", "PTBR": "SEGURAR PARA SAIR"}
+{"id": "interface/translate_en.txt#$EXIT HOLD_LRG", "PTBR": "SAIR"}
+{"id": "interface/translate_en.txt#$Exit Monocle", "PTBR": "Sair do scanner"}
+{"id": "interface/translate_en.txt#$EXIT SHIP", "PTBR": "SAIR"}
+{"id": "interface/translate_en.txt#$Exit Targeting", "PTBR": "Sair do modo mira"}
+{"id": "interface/translate_en.txt#$ExitConfirmHeader", "PTBR": "Confirmação de cancelamento"}
+{"id": "interface/translate_en.txt#$EXITSAVE", "PTBR": "SALVAÇÃO FIM DE SESSÃO"}
+{"id": "interface/translate_en.txt#$ExitSurvivalConfirmMessage", "PTBR": "Deseja realmente diminuir a dificuldade? Este personagem não poderá mais jogar no modo Sobrevivência no futuro."}
+{"id": "interface/translate_en.txt#$Exotic", "PTBR": "Exótico"}
+{"id": "interface/translate_en.txt#$EXPERIENCE", "PTBR": "EXPERIÊNCIA"}
+{"id": "interface/translate_en.txt#$Expert", "PTBR": "Especialista"}
+{"id": "interface/translate_en.txt#$EXPLORATION", "PTBR": "EXPLORAÇÃO"}
+{"id": "interface/translate_en.txt#$ExplorationBodiesExplored", "PTBR": "Planetas/Luas explorados"}
+{"id": "interface/translate_en.txt#$ExplorationBodiesScanned", "PTBR": "Planetas/Luas escaneados"}
+{"id": "interface/translate_en.txt#$ExplorationOrganicsScanned", "PTBR": "Organismos escaneados"}
+{"id": "interface/translate_en.txt#$ExplorationStarSystemsVisited", "PTBR": "Sistemas planetários visitados"}
+{"id": "interface/translate_en.txt#$Explored", "PTBR": "Explorado"}
+{"id": "interface/translate_en.txt#$ExploredPOIs", "PTBR": "PONTOS DE INTERESSE EXPLORADOS"}
+{"id": "interface/translate_en.txt#$Expression", "PTBR": "Expressão"}
+{"id": "interface/translate_en.txt#$EXTRAS", "PTBR": "EXTRAS"}
+{"id": "interface/translate_en.txt#$EXTRAS HOLD", "PTBR": "SEGURAR: EXTRAS"}
+{"id": "interface/translate_en.txt#$Extreme environment", "PTBR": "Ambiente extremo"}
+{"id": "interface/translate_en.txt#$EYE COLOR", "PTBR": "COR DOS OLHOS"}
+{"id": "interface/translate_en.txt#$Eyebrows", "PTBR": "Sobrancelhas"}
+{"id": "interface/translate_en.txt#$EYELINERLOWER", "PTBR": "DELINEADOR INFERIOR"}
+{"id": "interface/translate_en.txt#$EYELINERUPPER", "PTBR": "DELINEADOR SUPERIOR"}
+{"id": "interface/translate_en.txt#$Eyes", "PTBR": "Olhos"}
+{"id": "interface/translate_en.txt#$EYESHADOWLOWER", "PTBR": "SOMBRA INFERIOR"}
+{"id": "interface/translate_en.txt#$EYESHADOWUPPER", "PTBR": "SOMBRA SUPERIOR"}
+{"id": "interface/translate_en.txt#$FACE", "PTBR": "ROSTO"}
+{"id": "interface/translate_en.txt#$FacePaint", "PTBR": "PINTURA"}
+{"id": "interface/translate_en.txt#$FACEPAINT", "PTBR": "PINTURA"}
+{"id": "interface/translate_en.txt#$FACIAL HAIR", "PTBR": "PELOS FACIAIS"}
+{"id": "interface/translate_en.txt#$Facial Feature", "PTBR": "Traços do rosto"}
+{"id": "interface/translate_en.txt#$FACIALFEATURES", "PTBR": "TRAÇOS DO ROSTO"}
+{"id": "interface/translate_en.txt#$CreationsSurePromptBuy", "PTBR": "Deseja realmente comprar:  "}
+{"id": "interface/translate_en.txt#$CreationsSurePromptDelete", "PTBR": "Deseja realmente excluir  "}
+{"id": "interface/translate_en.txt#$CreationsSurePromptDisable", "PTBR": "Deseja realmente desativar  "}
+{"id": "interface/translate_en.txt#$CreationsSurePromptDownload", "PTBR": "Deseja realmente baixar  "}
+{"id": "interface/translate_en.txt#$CreationsSurePromptEnable", "PTBR": "Deseja realmente ativar  "}
+{"id": "interface/translate_en.txt#$CreationsSurePromptUpdate", "PTBR": "Deseja realmente atualizar  "}
+{"id": "interface/translate_en.txt#$CreationsSurePromptUpdateAll", "PTBR": "Deseja realmente atualizar todos os seus conteúdos instalados?  "}

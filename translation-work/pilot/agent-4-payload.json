@@ -1,0 +1,36 @@
+{
+  "generation": "a44a35b9ef8b174e15049e457b55a9696fb9429d61ac322316c2188642c2a811",
+  "expected_count": 6,
+  "updates": [
+    {
+      "id": "SWNewGalaxy.esm#LCTN:02000A3F:FULL:1",
+      "source_fingerprint": "194487b44a8dd9da92b7d4c55059ce229c9c9f24662b8da80995afb8424a2fa6",
+      "PTBR": "Cinturão de Sullust"
+    },
+    {
+      "id": "SWNewGalaxy.esm#LCTN:02000A40:FULL:1",
+      "source_fingerprint": "30c9ef351accd47a1c7a11175668dff16898c211936611e6badaae4d45b6d27b",
+      "PTBR": "Cinturão de Sullust"
+    },
+    {
+      "id": "SWNewGalaxy.esm#LCTN:02000B0D:FULL:1",
+      "source_fingerprint": "536b2a7b91d71c0d83af21ff6db5f6fb90e44609a6fa7a36bf77993d9191ea26",
+      "PTBR": "Cinturão de asteroides"
+    },
+    {
+      "id": "SWNewGalaxy.esm#LCTN:02000B0B:FULL:1",
+      "source_fingerprint": "2f166b452f8baad395764d38185910f4d9d5cfc51d1d3b22711aa4924cfdb21b",
+      "PTBR": "Cinturão de asteroides"
+    },
+    {
+      "id": "SWNewGalaxy.esm#LCTN:02000A41:FULL:1",
+      "source_fingerprint": "5658a7b952655088c4985aa2ba971592885ae4c63fcaaf0d025ddb5aabb047e0",
+      "PTBR": "Cinturão de Sullust"
+    },
+    {
+      "id": "SWNewGalaxy.esm#LCTN:02000B0C:FULL:1",
+      "source_fingerprint": "c5d89a93fe95a014227dc3622dd52e26a7202eb02b285ae98fdb451ed467492e",
+      "PTBR": "Cinturão de asteroides"
+    }
+  ]
+}

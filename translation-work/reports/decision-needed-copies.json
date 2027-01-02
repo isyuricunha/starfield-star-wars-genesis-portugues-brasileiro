@@ -1,0 +1,406 @@
+{
+  "copied_without_exception_entries": 259363,
+  "copied_without_exception_unique": 194063,
+  "top_100": [
+    {
+      "count": 337,
+      "fr": "Suivant le type de dégâts, l'armement de votre vaisseau nuit différemment aux ennemis. Celui à énergie affecte : boucliers ; balistique, coque ; et EM, systèmes."
+    },
+    {
+      "count": 302,
+      "fr": "Récolter"
+    },
+    {
+      "count": 262,
+      "fr": "Chaise"
+    },
+    {
+      "count": 239,
+      "fr": "Vaisseau pirate"
+    },
+    {
+      "count": 235,
+      "fr": "Citoyen"
+    },
+    {
+      "count": 233,
+      "fr": "Porte"
+    },
+    {
+      "count": 196,
+      "fr": "Un vaisseau ne fonctionne pas sans moteurs. Améliorez-les pour augmenter la vitesse max et l'accélération. La masse totale du vaisseau affectera sa perf."
+    },
+    {
+      "count": 192,
+      "fr": "stormtrooper"
+    },
+    {
+      "count": 181,
+      "fr": "Aucun mod"
+    },
+    {
+      "count": 180,
+      "fr": "Système cible"
+    },
+    {
+      "count": 172,
+      "fr": "Par défaut"
+    },
+    {
+      "count": 165,
+      "fr": "Suivant le type de dgt, l'armement de votre vaisseau nuit différemment aux ennemis. Celui à énergie affecte : boucliers ; balistique, coque ; et EM, systèmes."
+    },
+    {
+      "count": 157,
+      "fr": "Les composants structurels sont surtout cosmétiques et permettent de modifier : forme, taille, personnalité et silhouette de votre vaisseau."
+    },
+    {
+      "count": 157,
+      "fr": "Planète cible"
+    },
+    {
+      "count": 146,
+      "fr": "Ordinateur"
+    },
+    {
+      "count": 146,
+      "fr": "Citoyenne"
+    },
+    {
+      "count": 145,
+      "fr": "Grotte"
+    },
+    {
+      "count": 141,
+      "fr": "Lieu cible"
+    },
+    {
+      "count": 125,
+      "fr": "Recul"
+    },
+    {
+      "count": 121,
+      "fr": "Contact du détecteur"
+    },
+    {
+      "count": 121,
+      "fr": "Entrée"
+    },
+    {
+      "count": 119,
+      "fr": "Quick Test Cell"
+    },
+    {
+      "count": 106,
+      "fr": "Stormtrooper"
+    },
+    {
+      "count": 106,
+      "fr": "Banc"
+    },
+    {
+      "count": 99,
+      "fr": "Client"
+    },
+    {
+      "count": 95,
+      "fr": "Tous niveaux de qualité"
+    },
+    {
+      "count": 94,
+      "fr": "[Jawaïen incompréhensible]"
+    },
+    {
+      "count": 92,
+      "fr": "Standard"
+    },
+    {
+      "count": 89,
+      "fr": "Ouvrir"
+    },
+    {
+      "count": 86,
+      "fr": "Très bien."
+    },
+    {
+      "count": 85,
+      "fr": "Scientifique"
+    },
+    {
+      "count": 81,
+      "fr": "Groupe de mods 01"
+    },
+    {
+      "count": 79,
+      "fr": "Au revoir."
+    },
+    {
+      "count": 78,
+      "fr": "Groupe de mods 02"
+    },
+    {
+      "count": 78,
+      "fr": "À la prochaine."
+    },
+    {
+      "count": 75,
+      "fr": "Niveau de qualité 04"
+    },
+    {
+      "count": 73,
+      "fr": "Non."
+    },
+    {
+      "count": 73,
+      "fr": "Niveau de qualité 02"
+    },
+    {
+      "count": 73,
+      "fr": "Niveau de qualité 03"
+    },
+    {
+      "count": 73,
+      "fr": "Mineur"
+    },
+    {
+      "count": 73,
+      "fr": "Tabouret"
+    },
+    {
+      "count": 72,
+      "fr": "Cible"
+    },
+    {
+      "count": 72,
+      "fr": "Simple"
+    },
+    {
+      "count": 71,
+      "fr": "Niveau de qualité 01"
+    },
+    {
+      "count": 71,
+      "fr": "Oui."
+    },
+    {
+      "count": 68,
+      "fr": "Canapé"
+    },
+    {
+      "count": 67,
+      "fr": "Pilote"
+    },
+    {
+      "count": 66,
+      "fr": "Viseur laser"
+    },
+    {
+      "count": 64,
+      "fr": "Colon"
+    },
+    {
+      "count": 63,
+      "fr": "Standard (faible)"
+    },
+    {
+      "count": 63,
+      "fr": "Terminal"
+    },
+    {
+      "count": 62,
+      "fr": "Canon standard"
+    },
+    {
+      "count": 62,
+      "fr": "Tablette de membre d'équipage"
+    },
+    {
+      "count": 62,
+      "fr": "Monument naturel"
+    },
+    {
+      "count": 60,
+      "fr": "Standard (moyen)"
+    },
+    {
+      "count": 59,
+      "fr": "Chargeur standard"
+    },
+    {
+      "count": 59,
+      "fr": "Merci."
+    },
+    {
+      "count": 59,
+      "fr": "Niveau de qualité 06"
+    },
+    {
+      "count": 59,
+      "fr": "Niveau de qualité 05"
+    },
+    {
+      "count": 57,
+      "fr": "Groupe de mods 03"
+    },
+    {
+      "count": 57,
+      "fr": "Lunette courte"
+    },
+    {
+      "count": 57,
+      "fr": "Améliore la précision, le contrôle du recul et la portée au prix d'une réduction de la vitesse de visée."
+    },
+    {
+      "count": 57,
+      "fr": "Standard (élevé)"
+    },
+    {
+      "count": 56,
+      "fr": "étroit - large"
+    },
+    {
+      "count": 56,
+      "fr": "Les modules d'habitation des Chantiers navals Mon Calamari existent dans différentes configurations d'intérieur, avec de nombreuses options de personnalisation."
+    },
+    {
+      "count": 56,
+      "fr": "Mise à jour : quelqu'un d'autre est manifestement passé ici avant ; il n'y avait rien à l'emplacement."
+    },
+    {
+      "count": 54,
+      "fr": "Viseur laser de reconnaissance"
+    },
+    {
+      "count": 54,
+      "fr": "Collines"
+    },
+    {
+      "count": 53,
+      "fr": "Table"
+    },
+    {
+      "count": 53,
+      "fr": "Canon long"
+    },
+    {
+      "count": 53,
+      "fr": "Compris."
+    },
+    {
+      "count": 53,
+      "fr": "Bien."
+    },
+    {
+      "count": 53,
+      "fr": "Faites attention à vous."
+    },
+    {
+      "count": 53,
+      "fr": "Habitation K5-2L"
+    },
+    {
+      "count": 52,
+      "fr": "Poignée standard"
+    },
+    {
+      "count": 52,
+      "fr": "Viseur reflex"
+    },
+    {
+      "count": 52,
+      "fr": "Rendez-vous sur une planète du système <Alias=TargetSystemLocation>."
+    },
+    {
+      "count": 51,
+      "fr": "Amélioré (faible)"
+    },
+    {
+      "count": 50,
+      "fr": "Semi-automatique"
+    },
+    {
+      "count": 50,
+      "fr": "Equinox de bagarreur"
+    },
+    {
+      "count": 50,
+      "fr": "Le centrifugeur à gravitons, ou hyperpropulsion, permet à votre vaisseau de sauter vers d'autres systèmes. Améliorez-le pour augmenter votre portée de saut."
+    },
+    {
+      "count": 50,
+      "fr": "Prenez soin de vous."
+    },
+    {
+      "count": 49,
+      "fr": "D'accord."
+    },
+    {
+      "count": 49,
+      "fr": "Viseur en fer"
+    },
+    {
+      "count": 49,
+      "fr": "bas - haut"
+    },
+    {
+      "count": 49,
+      "fr": "Je vous écoute."
+    },
+    {
+      "count": 49,
+      "fr": "Une hyperpropulsion permet à votre vaisseau de voyager à travers l'hyperespace entre systèmes stellaires. Améliorez-la pour augmenter votre portée de saut maximale."
+    },
+    {
+      "count": 48,
+      "fr": "Salut."
+    },
+    {
+      "count": 48,
+      "fr": "Attention !"
+    },
+    {
+      "count": 48,
+      "fr": "Messages"
+    },
+    {
+      "count": 47,
+      "fr": "Bouche"
+    },
+    {
+      "count": 47,
+      "fr": "Sourcils"
+    },
+    {
+      "count": 47,
+      "fr": "Améliore la stabilité et la précision de tir au jugé au prix d'une réduction de la précision à grande distance."
+    },
+    {
+      "count": 47,
+      "fr": "Compensateur"
+    },
+    {
+      "count": 47,
+      "fr": "Lit"
+    },
+    {
+      "count": 46,
+      "fr": "Front"
+    },
+    {
+      "count": 46,
+      "fr": "Allons-y."
+    },
+    {
+      "count": 46,
+      "fr": "Frein de bouche"
+    },
+    {
+      "count": 46,
+      "fr": "À plus."
+    },
+    {
+      "count": 45,
+      "fr": "Nez"
+    }
+  ]
+}

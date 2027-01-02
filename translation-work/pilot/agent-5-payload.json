@@ -1,0 +1,951 @@
+{
+  "generation": "a44a35b9ef8b174e15049e457b55a9696fb9429d61ac322316c2188642c2a811",
+  "expected_count": 189,
+  "updates": [
+    {
+      "id": "SWNewGalaxy.esm#STDT:02000FFC:ANAM:1",
+      "source_fingerprint": "c036bffe9d0bf684d42c55ff5fcd402aab2427d0cc58d25320a263fe122a6756",
+      "PTBR": "Y'Toub"
+    },
+    {
+      "id": "SW_DataSpike.esm#MISC:0000000A:FULL:1",
+      "source_fingerprint": "2499ff57693915e19d65d8f23a5062ef91a1a4d7b4b89cc0905ae8479bb6a72f",
+      "PTBR": "Pico de dados"
+    },
+    {
+      "id": "Samantha Says - Dynamic Repair Bill.esm#MESG:0100081B:DESC:1",
+      "source_fingerprint": "abec66d606d7860b0a96d4c1f23cd33db4ea4c004be6b5f65850f3cfb68cecbe",
+      "PTBR": "Modifica dinamicamente o custo de reparos de naves com base nos danos sofridos. Consulte as Opções para personalizar o tipo de cálculo do custo de reparo e seu multiplicador.\r\n\r\nRequer um novo jogo ou New Game+ para ser ativado.\r\n\r\nVISÃO GERAL DO CÁLCULO\r\nVALOR FIXO: o custo de reparo estático padrão de 1.000 créditos. Este preço pode ser modificado pelo parâmetro Multiplicador de custo de reparo da nave.\r\nPORCENTAGEM: os custos de reparo são baseados na integridade restante do casco da sua nave, até 1.000 créditos por padrão. Uma nave totalmente danificada custará 1.000 créditos para reparar, enquanto uma nave meio danificada custará 500 créditos para reparar. O preço máximo pode ser modificado pelo parâmetro Multiplicador de custo de reparo da nave.\r\nBASEADO EM PONTOS: os custos de reparo aumentam por ponto de casco reparado, o que torna a manutenção de naves mais robustas mais cara. Reparar 300 pontos de dano no casco custará 900 créditos, enquanto reparar 1.000 pontos de dano no casco custará 3.000 créditos. O custo por ponto de dano no casco pode ser modificado pelo parâmetro Multiplicador de custo de reparo da nave.\r\n\r\nO custo mínimo para reparar sua nave será de 100 créditos, antes da aplicação do multiplicador de custo de reparo.\r\n\r\nDETALHES DO CÁLCULO\r\nVALOR FIXO = 1.000 * Multiplicador\r\nPORCENTAGEM = ( 1.000 - ( ( Casco restante * 1.000 ) / Casco máx. ) ) * Multiplicador\r\nBASEADO EM PONTOS = ( ( Casco máx. - Casco restante ) * 3 ) * Multiplicador"
+    },
+    {
+      "id": "Samantha Says - Dynamic Repair Bill.esm#MESG:0100081B:FULL:1",
+      "source_fingerprint": "7a67e9483d87861e508023b0a3e7e6ee6769dde97fef045f4c2d1ac0225e466e",
+      "PTBR": "Fatura de reparo dinâmica"
+    },
+    {
+      "id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000814:NNAM:1",
+      "source_fingerprint": "ceed1b3b3a39510ec32dda4a0863704fc3e76569c5ba0eec264e2dc187cad626",
+      "PTBR": "Multiplicador de reparo da nave"
+    },
+    {
+      "id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000814:DNAM:1",
+      "source_fingerprint": "5ecd9fc6519272ffa9dbb4c269b1e24e2b9ce8c95c8954a9ed773d3568eaced5",
+      "PTBR": "Define o multiplicador do custo de reparo."
+    },
+    {
+      "id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000813:NNAM:1",
+      "source_fingerprint": "2790e54f820db738deb818224ab670257c473fa97a2ac957ee2fa85cee9a0d35",
+      "PTBR": "Cálculo de reparo da nave"
+    },
+    {
+      "id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000813:DNAM:1",
+      "source_fingerprint": "016626159ba4553cbe1b6fb4bec0db3344e4c823545a87db0d896060cb547d37",
+      "PTBR": "Define como os custos de reparo da nave são calculados.\n\n{0}\n\n{1}\n\n{2}"
+    },
+    {
+      "id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000813:VOVS:1",
+      "source_fingerprint": "c28236c2a6cdc6cff8a2083c387c8732f2b30a68c973d2dfb2bdf5d3292c2290",
+      "PTBR": "{0}: custo de reparo fixo padrão."
+    },
+    {
+      "id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000813:RESN:1",
+      "source_fingerprint": "a3151e934d7ea9a68770c38e1ab56794cbf6f12fba7aceb2787c7ac8e5636c45",
+      "PTBR": "VALOR FIXO"
+    },
+    {
+      "id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000813:VOVS:2",
+      "source_fingerprint": "83a241ade79d484e50038596f5e1e1e3b2315800b9aa5287815c06103612de57",
+      "PTBR": "{0}: o custo de reparo depende da integridade do casco restante."
+    },
+    {
+      "id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000813:RESN:2",
+      "source_fingerprint": "2fe50e9f381afcd66d01f3944e4532431160658ccde53c2c0c29c8986b8eb867",
+      "PTBR": "PORCENTAGEM"
+    },
+    {
+      "id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000813:VOVS:3",
+      "source_fingerprint": "05a4e017e8200ae2fa047f6e108da2aabcf70631e333661b0a9c30b9d761a4cf",
+      "PTBR": "{0}: o custo de reparo aumenta com os pontos de dano no casco reparados."
+    },
+    {
+      "id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000813:RESN:3",
+      "source_fingerprint": "7e2e55c8da1e7f29642d56ece261cf0901663d93cb3842881ac6ad6496b2717e",
+      "PTBR": "BASEADO EM PONTOS"
+    },
+    {
+      "id": "Samantha Says - Dynamic Repair Bill.esm#GPOG:01000812:NNAM:1",
+      "source_fingerprint": "27cc0dd055c0b7e71fb725e637793722965027908eb3d551d9b958166fee87f5",
+      "PTBR": "Fatura de reparo dinâmica"
+    },
+    {
+      "id": "Scripts/EAA_BSQModScript.pex#86",
+      "source_fingerprint": "85ed3ec8a2552d2dd4d731b08443665e769bcf3096587c36d5185521064b8d5f",
+      "PTBR": "Temos um fugitivo\u0001"
+    },
+    {
+      "id": "Scripts/EAA_BSQModScript.pex#87",
+      "source_fingerprint": "1ad8339ec8d61336147036bc16fed5325880b8140caef1407bb0dccb908c2656",
+      "PTBR": "Oh não, de novo não\u0001"
+    },
+    {
+      "id": "Scripts/EAA_BSQModScript.pex#88",
+      "source_fingerprint": "2bedcabc415e74eef1d1e2a33ef70de2f95ce1a85540dccb50571392b46ac716",
+      "PTBR": "O que é tudo isso\u0001"
+    },
+    {
+      "id": "Scripts/EAA_BSQModScript.pex#89",
+      "source_fingerprint": "3b7804dec1ddbaa7903151d324fbc6845bb93928f94afe2f2d7309fe2c29a94b",
+      "PTBR": "Pode correr, mas não vai se esconder\u0001"
+    },
+    {
+      "id": "Scripts/EAA_BSQModScript.pex#90",
+      "source_fingerprint": "20c1687bb2632eb553da1bc3864e01c872d86f757fd0e5081ca9b96ab5cf8b1a",
+      "PTBR": "Vai se arrepender quando eu te pegar\u0001"
+    },
+    {
+      "id": "Scripts/EAA_BSQModScript.pex#94",
+      "source_fingerprint": "3559a0536adea891cb592c39dcbcc9c69e504a360bf8518cc061f1596577661d",
+      "PTBR": "Eventos de recompensas escaneadas desativados."
+    },
+    {
+      "id": "Scripts/EAA_BSQModScript.pex#99",
+      "source_fingerprint": "88c824745f610e8557a1af36bca4534f0d1e0beba3731b84e0e95cd498dbb220",
+      "PTBR": "Sim\u0001 Dinheiro fácil\u0001"
+    },
+    {
+      "id": "Scripts/EAA_BSQModScript.pex#100",
+      "source_fingerprint": "a0b9f7f2b666bebb63632797a4672254879922191118eae419934598b75ea679",
+      "PTBR": "Esse nem luta..."
+    },
+    {
+      "id": "Scripts/EAA_BSQModScript.pex#101",
+      "source_fingerprint": "cf1c5c70339025abf88cf81a31e26268267aad06c527295606ee47459afcf935",
+      "PTBR": "Sério\u0001 Um criminoso inteligente\u0001"
+    },
+    {
+      "id": "Scripts/EAA_BSQModScript.pex#102",
+      "source_fingerprint": "a5218999bc20de95cc39fed4156cbdda72060c3004b3e23afc303046aa2bf7cf",
+      "PTBR": "Fácil demais..."
+    },
+    {
+      "id": "Scripts/EAA_BSQModScript.pex#103",
+      "source_fingerprint": "40529e21d1a48b143dad85cc89bf21408eeaa996950a92cd1bdc33d1b80fae94",
+      "PTBR": "Oh yeah... Fator de intimidação 10\u0001"
+    },
+    {
+      "id": "Scripts/EAA_BSQModScript.pex#107",
+      "source_fingerprint": "235778425b2aeea9013deefef2753faf3c2e2401b244c0c95041a3c7fd62fed1",
+      "PTBR": "Hora de tirar o lixo\u0001"
+    },
+    {
+      "id": "Scripts/EAA_BSQModScript.pex#108",
+      "source_fingerprint": "095eb395bbd294b8935d8f6d29c3984c08d55a686859f6028501633ee7e8abe0",
+      "PTBR": "Escolhi o dia errado para parar com o café\u0001"
+    },
+    {
+      "id": "Scripts/EAA_BSQModScript.pex#109",
+      "source_fingerprint": "4b0bd1f93fd65294430dcea905ca76d56f6743f969a01ffcd5df17551b7063fb",
+      "PTBR": "Yeah\u0001 Toma essa\u0001!!"
+    },
+    {
+      "id": "Scripts/EAA_BSQModScript.pex#110",
+      "source_fingerprint": "b873e7140f142ea1d3270714fe03e9a9767da0b377c9e197260e546b527c92ac",
+      "PTBR": "Hasta la vista, baby\u0001"
+    },
+    {
+      "id": "Scripts/EAA_BSQModScript.pex#111",
+      "source_fingerprint": "6dfc92d74e031e66c3c617f29471d157ca3c93bcf690e1888aae94df28794129",
+      "PTBR": "Bora\u0001"
+    },
+    {
+      "id": "Scripts/EAA_BSQModScript.pex#170",
+      "source_fingerprint": "e3641c72c7cc9541b5032fecacb3596acf0970ecdbee768dd98fb503286cf0d6",
+      "PTBR": "Alvo de recompensa na área\u0001"
+    },
+    {
+      "id": "Scripts/EAA_BSQModScript.pex#181",
+      "source_fingerprint": "78f110ab935dfbbeba9a3ec768ed3384089bd359b45f543114a3fd916ac5e6cd",
+      "PTBR": "Vocês o mataram de medo\u0001"
+    },
+    {
+      "id": "Scripts/EAA_BSQScanTester.pex#66",
+      "source_fingerprint": "e6d4659ec0f200bdcf403c2904a2844d99285662889c77319baba2b2c72b2c29",
+      "PTBR": "Erro de probabilidade de aparecimento de recompensas detectado e corrigido\u0001"
+    },
+    {
+      "id": "Scripts/EAA_BSQScanTester.pex#72",
+      "source_fingerprint": "f864498cfc572ba14cab71fd842a464e87610baca001ee3ea51854e039aad306",
+      "PTBR": "Eventos principais ativados"
+    },
+    {
+      "id": "Scripts/EAA_BSQScanTester.pex#75",
+      "source_fingerprint": "bda0868fa506d4ebda74b93b476b839907ed0622261575e96e2bab9b82179bb6",
+      "PTBR": "Eventos utilitários ativados"
+    },
+    {
+      "id": "Scripts/EAA_BSQUtility.pex#91",
+      "source_fingerprint": "c76a39abedaec6c83a7f45b667deb4afff88487a76922eab260f1bde8ac584a9",
+      "PTBR": "Erro de probabilidade de aparecimento de recompensas detectado e corrigido\u0001"
+    },
+    {
+      "id": "Scripts/EAA_BSQUtility.pex#96",
+      "source_fingerprint": "edbab6e68f4cdc090e4174c96e5b2f8c59ce0e0081036784f97bc3c6036aa6ca",
+      "PTBR": "Eventos do menu de configurações desativados."
+    },
+    {
+      "id": "Scripts/EAA_BSQUtility.pex#97",
+      "source_fingerprint": "327b5b81f20ebed1dcfc798bee6d4b4cee7153926433babf2b2c5c76b3d89bdd",
+      "PTBR": "Eventos de recompensas de elite desativados."
+    },
+    {
+      "id": "Scripts/EAA_BSQUtility.pex#104",
+      "source_fingerprint": "161cb0c12dcddc51f9f0c46da183edf9b964379ea3ff3199f0271e2eefcbe0d6",
+      "PTBR": "Eventos principais ativados"
+    },
+    {
+      "id": "Scripts/ESOWNSHIPScript.pex#24",
+      "source_fingerprint": "083951f1213a724626737ddcecff203431f3586eec336a9d0f5a06294c576371",
+      "PTBR": "Que a Força esteja com você."
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans0_010021D5.pex#20",
+      "source_fingerprint": "a2b2a826a48f3df9495385092c19698e0903411e656a6fc5a82bc9c46c75a315",
+      "PTBR": "Concluído\u0001!!!!!"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans0_010021D5.pex#30",
+      "source_fingerprint": "bb3cdb7ce39f9bb2f42e4687b44d7e7a6a2ce57cd885a64e3a89b736f6dd0807",
+      "PTBR": "Ataque a posto avançado iniciado\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans0_010021D5.pex#44",
+      "source_fingerprint": "d6f5ddfb653e98b4e9703a53da5f1729770d42d93d1fc6674f4145813dd5f78b",
+      "PTBR": "Recuperem seus recursos\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans0_010021D6.pex#20",
+      "source_fingerprint": "b9e3553c8255b550a9454d0be534bf91388a68a316c8b4898a84bbd78d668c0e",
+      "PTBR": "Concluído\u0001!!!!!"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans0_010021D6.pex#30",
+      "source_fingerprint": "0869629990b61e70675dce1ec888846869a13a6b6dd894bfdcf3b12f2aef3554",
+      "PTBR": "Ataque a posto avançado iniciado\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans0_010021D6.pex#44",
+      "source_fingerprint": "544a1fd62c213887cbbf5e979b8b2edbad42b7f419b4f38fd97337712e9a241a",
+      "PTBR": "Recuperem seus recursos\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000011.pex#20",
+      "source_fingerprint": "44fd52bd6d41153af1b1e824a8cec627780e0a1bda1784fbfa0e2f3160305f25",
+      "PTBR": "Concluído\u0001!!!!!"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000011.pex#35",
+      "source_fingerprint": "9a57a2645d46e453176a7d124f7241d33e0d78711503b64a1cf6684dc7f63d67",
+      "PTBR": "Recuperem seus recursos\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000011.pex#39",
+      "source_fingerprint": "bf1a810424f3ef101d47f4155b8f673e8e919d5995456495baad4c6f815ff194",
+      "PTBR": "Ataque a posto avançado iniciado\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000012.pex#20",
+      "source_fingerprint": "6474300e12af6754cb9284bca4e441e0428dcf93b2cdaa893fcbeac744a900c7",
+      "PTBR": "Concluído\u0001!!!!!"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000012.pex#35",
+      "source_fingerprint": "9a3a4c9c1b0a307e866452dcae265662c1fa63f36094c14de119ca02e06442de",
+      "PTBR": "Recuperem seus recursos\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000012.pex#46",
+      "source_fingerprint": "43ceee5e3a0e9206e7d265cb0c3f21f4709594a71e3e92ea9b6f295d2d612a9a",
+      "PTBR": "Ataque a posto avançado iniciado\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000013.pex#20",
+      "source_fingerprint": "8062710c4a9b62cc6fbd7832e7c247fe74128c560ecf0e4b4fb487b39bb52e41",
+      "PTBR": "Concluído\u0001!!!!!"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000013.pex#35",
+      "source_fingerprint": "3c4a5a7eb4452bdf11792acde00302f66b456e16a2506cde3b9db30b3b183dfd",
+      "PTBR": "Recuperem seus recursos\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000013.pex#40",
+      "source_fingerprint": "28b25cb1e8b8decca9538f66e5f534ff956e13f0fdd9990725435d6dcc7e1e9b",
+      "PTBR": "Ataque a posto avançado iniciado\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000014.pex#20",
+      "source_fingerprint": "f4543194487bf8008e915a352680c83d8aa59b5c0eb132d4105cec09dee3d271",
+      "PTBR": "Concluído\u0001!!!!!"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000014.pex#35",
+      "source_fingerprint": "3460ad34346da0d906240ea163734e3db64274a3ab82cc546f5fd6140f377ffa",
+      "PTBR": "Recuperem seus recursos\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000014.pex#43",
+      "source_fingerprint": "ef8912127fc4548bc56b2f5544293a47f085af15d9cdafad20bdcffd2a7bf49f",
+      "PTBR": "Ataque a posto avançado iniciado\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000015.pex#20",
+      "source_fingerprint": "73e554d11b5067b2e6fcdfb2d5dda7b23274a7ee47305e314de51d228393f901",
+      "PTBR": "Concluído\u0001!!!!!"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000015.pex#35",
+      "source_fingerprint": "32d0faf28f5deebda721e58550e546de3956b27abf4b7ad38c714c88b9602190",
+      "PTBR": "Recuperem seus recursos\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000015.pex#46",
+      "source_fingerprint": "3b359aa4fc13170a4a5c4938064583f726071defa99e2f162adfa054cc5524b0",
+      "PTBR": "Ataque a posto avançado iniciado\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__0100218D.pex#20",
+      "source_fingerprint": "5227e0b7887647e6758791fc512b54ff648b789318364e93e48b83b26c532984",
+      "PTBR": "Concluído\u0001!!!!!"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__0100218D.pex#35",
+      "source_fingerprint": "fafdbd310b7a44f60dc714e4325910f7663bb13885fea2cd5c3a46092cfdf680",
+      "PTBR": "Recuperem seus recursos\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__0100218D.pex#39",
+      "source_fingerprint": "91f248534c4cbc6adda1b843d43c90a94ac6158fd58f83cae8cc48e500082d13",
+      "PTBR": "Ataque a posto avançado iniciado\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__0100218E.pex#20",
+      "source_fingerprint": "7e602a28419745b134879724093a4b62085b850597334164d2d734ea3442a69f",
+      "PTBR": "Concluído\u0001!!!!!"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__0100218E.pex#35",
+      "source_fingerprint": "bb6107e7824ce3b15191405b35725bd5e490f66738659893751f8f64277e757d",
+      "PTBR": "Recuperem seus recursos\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__0100218E.pex#40",
+      "source_fingerprint": "2d418d849c938d9119699689b232301bc5d06274d7c12fcff82a392f7aa017e1",
+      "PTBR": "Ataque a posto avançado iniciado\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01_00341FCD.pex#20",
+      "source_fingerprint": "f6f6756e7a8e0438a03beea85fce3a0e8c1a0b5c2bf17fddfb26fe58354fd062",
+      "PTBR": "Concluído\u0001!!!!!"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01_00341FCD.pex#30",
+      "source_fingerprint": "9cade5461e00ed073e0acb682d5217286bb25178d61603f9c568a7bda5868dde",
+      "PTBR": "Ataque a posto avançado iniciado\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01_00341FCD.pex#44",
+      "source_fingerprint": "1c50b232dd7bfa3601017986aa47979aeda9bccf3cf51fe50fee66b6a7e56ad5",
+      "PTBR": "Recuperem seus recursos\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF__0100217E.pex#28",
+      "source_fingerprint": "c8e154f63e7112f09ac82f7a97e805df12336e5f8a2f5479211307a91c034225",
+      "PTBR": "Concluído\u0001!!!!!"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF__0100217E.pex#41",
+      "source_fingerprint": "7f33449c25be09c423e22970aacd01a7403c2a6461637f8683b97060b23db672",
+      "PTBR": "Recuperem seus recursos\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF__0100217E.pex#51",
+      "source_fingerprint": "1f5ea32c08acaad28c3eafd9925633e4a0befccdc33b38950269aed130025f75",
+      "PTBR": "Ataque a posto avançado iniciado\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF__0100217F.pex#20",
+      "source_fingerprint": "32ee198610907bc082b787072a41d739c2701b2ccf194a739afccb54b862c801",
+      "PTBR": "Concluído\u0001!!!!!"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF__0100217F.pex#30",
+      "source_fingerprint": "5f54f6d5215640ef53414d63e4b2e3e1cf8e257681ca632fcad87155142f8334",
+      "PTBR": "Ataque a posto avançado iniciado\u0001"
+    },
+    {
+      "id": "Scripts/Fragments/Quests/QF__0100217F.pex#44",
+      "source_fingerprint": "4813851221d607a265d2e04f930e06e9a1c2a0f1b6322fbf5078ac89fc3fecbc",
+      "PTBR": "Recuperem seus recursos\u0001"
+    },
+    {
+      "id": "Scripts/Huttslayer.pex#22",
+      "source_fingerprint": "131b1052efae8d3b7d062d8c84c08a2be9d305e7e79a3687b7586f8e68a6fecd",
+      "PTBR": "Traje de Huttslayer disponível na loja!"
+    },
+    {
+      "id": "Scripts/Huttslayer.pex#25",
+      "source_fingerprint": "e52159fae2598d409219d9d8695763089d7e6bb527beec66bd7250d4f4695dca",
+      "PTBR": "Falha no traje de Huttslayer!"
+    },
+    {
+      "id": "Scripts/JBC_LossLedger.pex#109",
+      "source_fingerprint": "cc9f3440b5ff36e42c4d5b03ca092c376fb6f78eb1a1277c02afdf963c317b25",
+      "PTBR": "Os homens de Jabba recuperaram 1 caixa de especiaria lacrada na sua nave."
+    },
+    {
+      "id": "Scripts/JBC_LossLedger.pex#110",
+      "source_fingerprint": "759583630888e691c048103b87a934b6bae74dfaa3cf924af0eae36456d94ed6",
+      "PTBR": "Os homens de Jabba recuperaram "
+    },
+    {
+      "id": "Scripts/JBC_LossLedger.pex#111",
+      "source_fingerprint": "fe00a2874bf532ae147502d37a9632b8eccd186a3d6a14f201ba664473b18666",
+      "PTBR": " caixas de especiaria lacrada na sua nave."
+    },
+    {
+      "id": "Scripts/JBC_SmuggleJob.pex#107",
+      "source_fingerprint": "00c044fce948ce3e3318847a02e92daa949e33df81ea3feed2cb8453381345ca",
+      "PTBR": "A carga de Jabba requer "
+    },
+    {
+      "id": "Scripts/JBC_SmuggleJob.pex#108",
+      "source_fingerprint": "8dc693556da5641d5d0ae230e93285349dfdf5b0a1c198e5211c3dc3c971d64f",
+      "PTBR": " de capacidade de carga livre na sua nave principal."
+    },
+    {
+      "id": "Scripts/JBC_SmuggleJob.pex#117",
+      "source_fingerprint": "63fe0a2081b3d9f1da45f28c703576072c43205849c2a80211e8e217f1b9a790",
+      "PTBR": "A carga não pôde ser preparada. Nenhum contrato foi aceito."
+    },
+    {
+      "id": "Scripts/JBC_SmuggleJob.pex#126",
+      "source_fingerprint": "fd7d472a293da4ade903d284ea417ad0709edf61d0d0d0ef92216bf852315728",
+      "PTBR": "A carga não pôde ser carregada. Nenhum pagamento nem progresso foram alterados."
+    },
+    {
+      "id": "Scripts/JBC_SmuggleJob.pex#133",
+      "source_fingerprint": "a5ff231ccb0ca655f7ce9f78f2691c2d873cfeb30060d0dcdf94554cc6bc8f18",
+      "PTBR": "Especiaria lacrada de Jabba: "
+    },
+    {
+      "id": "Scripts/JBC_SmuggleJob.pex#134",
+      "source_fingerprint": "ef05cb441ff077d8642c1b161969268510e7ed7b27c9cd47593ebfbe9871f2c2",
+      "PTBR": " caixas carregadas, massa total "
+    },
+    {
+      "id": "Scripts/JBC_SmuggleJob.pex#185",
+      "source_fingerprint": "71e8b5488dab0843f4cdcf0f11a870c12a61f4cf89bb959c9036ef44bf0c09fe",
+      "PTBR": "A carga de Jabba foi perdida. Nenhum pagamento de entrega foi recebido."
+    },
+    {
+      "id": "Scripts/Oola.pex#22",
+      "source_fingerprint": "d62494a66704960c76b0835dc8f30a72353bca6acf73c1e48c9711c71d49788f",
+      "PTBR": "Traje de Oola disponível na loja!"
+    },
+    {
+      "id": "Scripts/Oola.pex#25",
+      "source_fingerprint": "2b8c4a2f978c0aadf940765ab919f91ccd438e83b1100f17d1c77de0c8f4b4cd",
+      "PTBR": "Falha no traje de Oola!"
+    },
+    {
+      "id": "Shadow Collective.esm#ARMO:00066824:FULL:1",
+      "source_fingerprint": "a5aa7f0b91acc68646564f620ebeddb0c703b7b674f1c4fdae488eee6e607e4b",
+      "PTBR": "Mochila a jato JT-12"
+    },
+    {
+      "id": "Shadow Collective.esm#ARMO:00066824:FULL:2",
+      "source_fingerprint": "ea95df61ba1d54442fd50bb423f6749f5d9a79a02e023eba453aaee426505065",
+      "PTBR": "Entrada"
+    },
+    {
+      "id": "Shadow Collective.esm#ARMO:00066825:FULL:1",
+      "source_fingerprint": "8e7cd0a1a4f7cf5dc16aed38ddc366a22718e697c6f81c6cf51a373aa0b8994c",
+      "PTBR": "Mochila a jato Z6"
+    },
+    {
+      "id": "Shadow Collective.esm#ARMO:00066825:FULL:2",
+      "source_fingerprint": "8683c99bf68ec6a6341266dd8f0f4fe7e18f3ab8143ddabf3ac62cd3d1264e8f",
+      "PTBR": "Entrada"
+    },
+    {
+      "id": "Shadow Collective.esm#ARMO:00066828:FULL:1",
+      "source_fingerprint": "64d12156ccf6199571946d6f45784979127cc700eb5b6d096edb2393d163e86d",
+      "PTBR": "Armadura de supercomando"
+    },
+    {
+      "id": "Shadow Collective.esm#ARMO:00066828:FULL:2",
+      "source_fingerprint": "bd370f8cb006f9f3e514934d8590771ef7dfa0ec952271588bb92b01037d6072",
+      "PTBR": "Padrão"
+    },
+    {
+      "id": "Shadow Collective.esm#ARMO:00066829:FULL:1",
+      "source_fingerprint": "8147b47b366ed8fc020d2e55423fce5fbccbb67fe6e68e96f865c179162d3fd5",
+      "PTBR": "Capacete de supercomando"
+    },
+    {
+      "id": "Shadow Collective.esm#ARMO:0016D50B:FULL:1",
+      "source_fingerprint": "420f152395d7aacbf95e848b4d4da17a6f54821c6d7c4c46bed73b50ffd9358f",
+      "PTBR": "Traje de voo mandaloriano"
+    },
+    {
+      "id": "Shadow Collective.esm#ARMO:0022766B:FULL:1",
+      "source_fingerprint": "2f36852e1c7a6f29065286fba8f6181d5c93a40db663f1946a3361cb97b57c3e",
+      "PTBR": "Traje de voo mandaloriano"
+    },
+    {
+      "id": "Shadow Collective.esm#ARMO:03000879:FULL:1",
+      "source_fingerprint": "ecbfad179d3e8a1bb43a4979d059dedf5eefaa90653cc6ceb47664bdc4538747",
+      "PTBR": "Armadura de durasteel do Coletivo Sombrio"
+    },
+    {
+      "id": "Shadow Collective.esm#ARMO:03000879:FULL:2",
+      "source_fingerprint": "5265a15a37539e094f88e54682fb9b060f8d8681be5a0094b08d4127ae123968",
+      "PTBR": "Padrão"
+    },
+    {
+      "id": "Shadow Collective.esm#ARMO:03000885:FULL:1",
+      "source_fingerprint": "7affb6e68d27daac308287bd35781069880af86467b2d6bbdbfbfde59ba323e7",
+      "PTBR": "Capacete de capanga do Coletivo Sombrio"
+    },
+    {
+      "id": "Shadow Collective.esm#ARMO:03000889:FULL:1",
+      "source_fingerprint": "90dca4e69861188f17120334e3b9b9ad1c86da5799083407f3a8b1b8fa2d3318",
+      "PTBR": "Capacete de atirador de elite do Coletivo Sombrio"
+    },
+    {
+      "id": "Shadow Collective.esm#ARMO:0300088A:FULL:1",
+      "source_fingerprint": "3354486bda166e2fb5a7dbf22cb0fb3b48f6f9b28f4136ce30ffc83f31bfb19a",
+      "PTBR": "Capacete de vanguarda do Coletivo Sombrio"
+    },
+    {
+      "id": "Shadow Collective.esm#ARMO:0300088B:FULL:1",
+      "source_fingerprint": "7c56fea6c9cf4c1faff57a8aa0d54e6d505db22d2c9e3f08154a5913ecd400fe",
+      "PTBR": "Capacete de recruta mandaloriano"
+    },
+    {
+      "id": "Shadow Collective.esm#ARMO:0300088C:FULL:1",
+      "source_fingerprint": "e7893ea460d7393371f51955b1dbd0143fecc30b1808878457cf7bab103f2693",
+      "PTBR": "Armadura de durasteel do Coletivo Sombrio"
+    },
+    {
+      "id": "Shadow Collective.esm#ARMO:0300088C:FULL:2",
+      "source_fingerprint": "f0ed471a57bb2446dbd013d3bfb8452dccf32296c39eb490a06d51bb786cd36d",
+      "PTBR": "Padrão"
+    },
+    {
+      "id": "Shadow Collective.esm#ARMO:03000890:FULL:1",
+      "source_fingerprint": "bf4e7dcc2960adda0e8dd2fa865a38b94ee1e6ecabaab5019b790814808760e0",
+      "PTBR": "Armadura de durasteel do Coletivo Sombrio"
+    },
+    {
+      "id": "Shadow Collective.esm#ARMO:03000890:FULL:2",
+      "source_fingerprint": "1d82c64b082d87d8f5418b7db7fe64c45854dc797e20c4ad2e1b86fe06bde448",
+      "PTBR": "Padrão"
+    },
+    {
+      "id": "Shadow Collective.esm#ARMO:03000891:FULL:1",
+      "source_fingerprint": "575bb722b69c8fca8fad960fc280cbc608a81f438c51682b2e41c2d7cb40326f",
+      "PTBR": "Armadura de durasteel do Coletivo Sombrio"
+    },
+    {
+      "id": "Shadow Collective.esm#ARMO:03000891:FULL:2",
+      "source_fingerprint": "d8a7050ace90d1a231615dad9d7ff2a1af78397921d407c31514d9be9a632d5e",
+      "PTBR": "Padrão"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:00006FE2:FULL:1",
+      "source_fingerprint": "9c3dec14b13059ea81b57c90fc42064b200acfda62138f8fb7ef713372b48120",
+      "PTBR": "Piloto"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:00010B38:FULL:1",
+      "source_fingerprint": "2749457b61b3c0c38a1ca46c7a60a12da216d09d85baf5dd166e7ecc7d78cd2a",
+      "PTBR": "Bandido guaviano"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:00054328:FULL:1",
+      "source_fingerprint": "d96db50650e8c41e8199ac9989328bbde4f70e53ac377ac9d59f5849272708b5",
+      "PTBR": "Caçador de recompensas"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:00054328:SHRT:1",
+      "source_fingerprint": "6a72cfd08a1fe38da9550c11f0c341463e6bf0a6c3962f58de52ca035572820f",
+      "PTBR": "Caçador de recompensas"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:00054329:FULL:1",
+      "source_fingerprint": "9590769318b597441b701046220a41a3808b2073973203c52e353713c7414c39",
+      "PTBR": "Mercenário guaviano"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:00054329:SHRT:1",
+      "source_fingerprint": "a0e5307ca89f6d23cdc890b412bfa2dd977741d92e55579ec94ddba9c7c7e112",
+      "PTBR": "Mercenário guaviano"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:000BDA76:FULL:1",
+      "source_fingerprint": "a51114a07b943ab598661f104eda09182a97a83e5608d79d01e2d44800fa8309",
+      "PTBR": "Tripulação do Coletivo Sombrio"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:0012D02E:FULL:1",
+      "source_fingerprint": "1c84dd9672a04a24294df09e6d8dbeae3bd598fcc2576877a2a9357706db0642",
+      "PTBR": "Lenda do Coletivo Sombrio"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:0012D030:FULL:1",
+      "source_fingerprint": "e1d682495ebb051e2c80d872037adbd17a6408cba16a99aca9d22aa692361586",
+      "PTBR": "Escoriador guaviano"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:0012D031:FULL:1",
+      "source_fingerprint": "12af38f9e950964a5b10599d7d2dafa0252b300da5662b7ea8ef942656863d07",
+      "PTBR": "Degolador guaviano"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:0012D032:FULL:1",
+      "source_fingerprint": "1a889c1428760693f492627d863d5895c71d0c3d9293afcd7829f52ea08aea5f",
+      "PTBR": "Saqueador do Coletivo Sombrio"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:0012D033:FULL:1",
+      "source_fingerprint": "2293a51e8f9c5f073a2371a760875a4ec21d6a4832bdff799e73c453d7e9c13e",
+      "PTBR": "Pilhador guaviano"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:0012D034:FULL:1",
+      "source_fingerprint": "a4494ec071661cb0b434e8bd66da3de7e0a3043767e5a22ec9dd5d86f8693bfd",
+      "PTBR": "Corsário guaviano"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:001336E0:SHRT:1",
+      "source_fingerprint": "29b57398e507a6fbf1bc7b5f6e4e2496a1eb8e7fdba482f0595487f5351706e2",
+      "PTBR": "Recruta"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:001336ED:SHRT:1",
+      "source_fingerprint": "f8fb57fb73ab3275a23e828aea25dd77e26c2be233adf27677ca2516861305a1",
+      "PTBR": "Supercomando"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:001336EF:SHRT:1",
+      "source_fingerprint": "2dd6fd1b6451dfcea40854ba53ca77ccbfbaa16e0e24c3652e8a0a21854698d6",
+      "PTBR": "Supercomando"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:0015E25D:FULL:1",
+      "source_fingerprint": "1c6565cee45f3db8b562f7efe879b03ee97043ca1d760f17b669c8c46bf2dbe2",
+      "PTBR": "Pilhador guaviano"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:0015E260:FULL:1",
+      "source_fingerprint": "792130d2334f57efa472402fbc422f00afc52f1ad51a5f46a0bf2b8fbcbbdce5",
+      "PTBR": "Corsário guaviano"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:0015E261:FULL:1",
+      "source_fingerprint": "d0dac1f2f1fe1a871a6db98fe25490e78bab34b8e1c488cce9fd8796e3ca32e2",
+      "PTBR": "Escoriador guaviano"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:0015E262:FULL:1",
+      "source_fingerprint": "7c326f0904a98329f0febfca77e2522a4c67da04f0c99fbda1629bc628c186b1",
+      "PTBR": "Mercenário guaviano"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:0015E263:SHRT:1",
+      "source_fingerprint": "df7017b316578efc6ae9f5b21755b9af4b997247a8a8a7252a3561e2b56a9dbd",
+      "PTBR": "Supercomando"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:0015E264:FULL:1",
+      "source_fingerprint": "ef3dea8139bbfe3ee7f1fb1257e643079104e66a41e940c57b26651dcc5cf08f",
+      "PTBR": "Degolador guaviano"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:00168A8C:FULL:1",
+      "source_fingerprint": "21eed39df993467c950c82cb6ffe2a361f1abae7447276df69e55e9046db4f6d",
+      "PTBR": "Sistema de controle"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:001C2002:FULL:1",
+      "source_fingerprint": "41fee5a1e7624e95cf4be06c425e74988c8c0ad1ddbb07acb33b102eb7ce9a22",
+      "PTBR": "Degolador guaviano"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:001C2002:SHRT:1",
+      "source_fingerprint": "dd74f81a97dbd0ab1234e52fb02ddb9644cf996faa1cf4d927d578131bc35207",
+      "PTBR": "Degolador guaviano"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:001C2006:FULL:1",
+      "source_fingerprint": "a5962ecd28aadc64fd00ee384047343d665a26ffb9f84b3d6c2d56da7b92649d",
+      "PTBR": "Corsário guaviano"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:001C2006:SHRT:1",
+      "source_fingerprint": "da9b98cdbab76a7ce7a8f379166a427215ab4b47a73a73b1bd13aa99abb206f6",
+      "PTBR": "Corsário guaviano"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:001C2248:FULL:1",
+      "source_fingerprint": "f7462e19d551d3de6d3b94a0e2e9b6cce3a6572575127c15999c7fa5bdb561ca",
+      "PTBR": "Saqueador do Coletivo Sombrio"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:001C2248:SHRT:1",
+      "source_fingerprint": "3d5e767cdbfc5906fda544c2db5f1e2a64691c6b59875974711adeb243f8a93d",
+      "PTBR": "Saqueador do Coletivo Sombrio"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:001C224E:SHRT:1",
+      "source_fingerprint": "097ac4a02c4618d78830c7375b7032dafe8dbfa91715885e64798a0e6524699d",
+      "PTBR": "Capanga"
+    },
+    {
+      "id": "Shadow Collective.esm#NPC_:002C8FE1:SHRT:1",
+      "source_fingerprint": "2d87780a1029612e28bb306276738819ffffa0745b83e88f06eebec04e6639a2",
+      "PTBR": "Supercomando"
+    },
+    {
+      "id": "Ship Power Fix.esm#AVIF:01000801:FULL:1",
+      "source_fingerprint": "8f2a982d928c1f7aa88f5bd3ff4a90005edfac1d3094f6705dcace57ab8a2c21",
+      "PTBR": "Potência memorizada do hiperpropulsor"
+    },
+    {
+      "id": "Ship Power Fix.esm#AVIF:01000802:FULL:1",
+      "source_fingerprint": "6006ea015352fd330843f3be106cba0c16d7221e210fa2bc39b8ee3bc7170c86",
+      "PTBR": "Potência memorizada do motor"
+    },
+    {
+      "id": "Ship Power Fix.esm#AVIF:01000803:FULL:1",
+      "source_fingerprint": "72900a62356737c524eb5f4dbf3a036cd208e0e81ea5f39fdb407321c1d9151d",
+      "PTBR": "Potência memorizada do escudo"
+    },
+    {
+      "id": "Ship Power Fix.esm#AVIF:01000804:FULL:1",
+      "source_fingerprint": "7495102443dde7c389c0b74cdca46ffde2ce71c2ce45346b17b0ac03be3247fc",
+      "PTBR": "Potência memorizada da arma 1"
+    },
+    {
+      "id": "Ship Power Fix.esm#AVIF:01000805:FULL:1",
+      "source_fingerprint": "24d0171a50f6ff60f30b92de62cea82263a3e1a48a1c72b3479b11eca0d1aa33",
+      "PTBR": "Potência memorizada da arma 2"
+    },
+    {
+      "id": "Ship Power Fix.esm#AVIF:01000806:FULL:1",
+      "source_fingerprint": "ee5906d57297c7f2cf6538086276bdbd4be5b661ca3b46a32b69f81de7b235aa",
+      "PTBR": "Potência memorizada da arma 3"
+    },
+    {
+      "id": "Ship Power Fix.esm#AVIF:01000807:FULL:1",
+      "source_fingerprint": "07fe4910cb4817f9817f2be1b2d2c0d9b8152bcb3042ba6f77d5db3626435d19",
+      "PTBR": "Inicializado"
+    },
+    {
+      "id": "ShipVendorFramework.esm#QUST:00143472:FULL:1",
+      "source_fingerprint": "89142bde97d6a30e120dbd5a9b266d3813a576abf97c80da73e5a46c9b50fc2d",
+      "PTBR": "Cobertura pós-missão do Coletivo Sombrio"
+    },
+    {
+      "id": "ShipVendorFramework.esm#INFO:010008F6:NAM1:1",
+      "source_fingerprint": "13089b98fdec521d1d82a82681927c093ea7843c0feb4741bd8a5658951bae0b",
+      "PTBR": "Mostre-me essas naves que você tem à venda."
+    },
+    {
+      "id": "ShipVendorFramework.esm#INFO:010008F8:NAM1:1",
+      "source_fingerprint": "f4c18a642e1afe833d5728c8b8bae6556a6b4c96c13f9122a61352b4125a1b83",
+      "PTBR": "Bem, vamos ver do que você precisa."
+    },
+    {
+      "id": "ShipVendorFramework.esm#INFO:010008FE:NAM1:1",
+      "source_fingerprint": "f74b4ecd8091dd13d13b251bb43f38704f39376864e05fb71f1e4c1739fca903",
+      "PTBR": "Vamos ver o que podemos fazer por você."
+    },
+    {
+      "id": "ShipVendorFramework.esm#INFO:010008FD:NAM1:1",
+      "source_fingerprint": "49314167844b79a12fd39253a5cd95bc346f5444d0a2d597044088b9374c244c",
+      "PTBR": "Faremos todo o possível."
+    },
+    {
+      "id": "ShipVendorFramework.esm#MESG:010008E7:DESC:1",
+      "source_fingerprint": "33515f6e9384ac436b63e6d7767a00b28e4c893a169a36ca71cbbb4940c98aed",
+      "PTBR": "mercador de naves pronto"
+    },
+    {
+      "id": "ShipVendorFramework.esm#MESG:010008E7:FULL:1",
+      "source_fingerprint": "b960a8b970aef20e18f0e31af85cbf9c156538b849569b5343e71a427e2e6022",
+      "PTBR": "Ship Vendor Framework: mercador pronto"
+    },
+    {
+      "id": "ShipVendorFramework.esm#MESG:010008E7:NNAM:1",
+      "source_fingerprint": "a5ac12371dadd167fb40f9d16cad057b5662533fe41c56b2814f19a86a4adbb1",
+      "PTBR": "Mercador pronto"
+    },
+    {
+      "id": "ShipVendorFramework.esm#MESG:010008F3:DESC:1",
+      "source_fingerprint": "8360742d3f1ad226b1d66362ebe99bf74a5afb5ea660f51a55358caa7e552dc6",
+      "PTBR": "criando naves em andamento, por favor aguarde..."
+    },
+    {
+      "id": "ShipVendorFramework.esm#MESG:010008F3:FULL:1",
+      "source_fingerprint": "f53b6094627ba8031a1250cd7709c13123f216d62dd900b096434e3d4ea54796",
+      "PTBR": "Ship Vendor Framework: mercador não pronto"
+    },
+    {
+      "id": "ShipVendorFramework.esm#MESG:010008F3:NNAM:1",
+      "source_fingerprint": "6610e92db79812546615b7bbc9459d21f033e392ad35966fc4dae932287c5b3a",
+      "PTBR": "Vendedor não pronto"
+    },
+    {
+      "id": "ShipVendorFramework.esm#MESG:010008FA:DESC:1",
+      "source_fingerprint": "0e579b4d2b51dfe0087054440cd8b9fcadecedb632376ef5ec1137527f037899",
+      "PTBR": "Uma ou mais correspondências de vendedores estão definidas como Nenhuma. Isso provavelmente indica que os dados mudaram por algum motivo desconhecido.\r\n\r\nTrata-se de um erro crítico e o Ship Vendor Framework não funcionará corretamente no estado atual. Recomenda-se parar de jogar até que o problema seja corrigido.\r\n\r\nAnote sua ordem de carregamento e peça ajuda ao autor na página do Nexus Mods. A URL está no arquivo readme deste mod. Se estiver no PC, por favor, também envie seus logs. Mais informações estão disponíveis no readme."
+    },
+    {
+      "id": "ShipVendorFramework.esm#MESG:010008FA:FULL:1",
+      "source_fingerprint": "19815b6ed10a652cef360901a25ef4a23ac45fc5e6d79659fd6e8beed30a65dc",
+      "PTBR": "Erro crítico do Ship Vendor Framework"
+    },
+    {
+      "id": "ShipVendorFramework.esm#MESG:010008FA:NNAM:1",
+      "source_fingerprint": "a35aab4c1b270b636d9a4ce637e1669b604c9ec229db317c9c6c1c47c87cff9d",
+      "PTBR": "Erro crítico SVF"
+    },
+    {
+      "id": "ShipVendorFramework.esm#MESG:010008FB:DESC:1",
+      "source_fingerprint": "e0de99f3a733f34c06981f46178e3435a259ff8a8215e142a824235e1263d5da",
+      "PTBR": "Uma ou mais listas de ponteiros de correspondência de vendedores estão vazias. Isso geralmente se deve a informações de correspondência SVF incompletas em um dos seus mods carregados.\r\n\r\nVocê pode continuar jogando, mas um ou mais vendedores correm o risco de não funcionar corretamente. Recomenda-se parar de jogar até que o problema seja corrigido.\r\n\r\nAnote sua ordem de carregamento e peça ajuda ao autor na página do Nexus Mods. A URL está no arquivo readme deste mod. Se estiver no PC, por favor, também envie seus logs. Mais informações estão disponíveis no readme."
+    },
+    {
+      "id": "ShipVendorFramework.esm#MESG:010008FB:FULL:1",
+      "source_fingerprint": "028e2fa9fb93415099fb0eece399f7053c8c6bf8c630c1734f1b5d66fb7d948d",
+      "PTBR": "Erro do Ship Vendor Framework"
+    },
+    {
+      "id": "ShipVendorFramework.esm#MESG:010008FB:NNAM:1",
+      "source_fingerprint": "85253179bf34c53e6283b2e0f71a9f5f669c8ad235d737fbaa4e99b5fa1e711f",
+      "PTBR": "Erro SVF"
+    },
+    {
+      "id": "ShipVendorFramework.esm#MESG:010008FC:DESC:1",
+      "source_fingerprint": "0a03668afd76d7718865758dc3039aa77b87bc0757fbae64aa17e80fe351f69e",
+      "PTBR": "Uma inconsistência no número de entradas de correspondência de vendedores foi detectada. Isso geralmente se deve a informações de correspondência SVF incompletas em um dos seus mods carregados.\r\n\r\nTrata-se de um erro crítico e o Ship Vendor Framework não funcionará corretamente no estado atual. Recomenda-se parar de jogar até que o problema seja corrigido.\r\n\r\nAnote sua ordem de carregamento e peça ajuda ao autor na página do Nexus Mods. A URL está no arquivo readme deste mod. Se estiver no PC, por favor, também envie seus logs. Mais informações estão disponíveis no readme."
+    },
+    {
+      "id": "ShipVendorFramework.esm#MESG:010008FC:FULL:1",
+      "source_fingerprint": "e6d67da3381d12329464f721abc085ec5cad63a92d5cca229fcd1156fb92f24f",
+      "PTBR": "Erro crítico do Ship Vendor Framework"
+    },
+    {
+      "id": "ShipVendorFramework.esm#MESG:010008FC:NNAM:1",
+      "source_fingerprint": "f509db4072f1bbe1455d6ca64150d6bccb2409640d9e8454450d0ac54476045a",
+      "PTBR": "Erro crítico SVF"
+    },
+    {
+      "id": "ShipVendorFramework.esm#MESG:0100090D:DESC:1",
+      "source_fingerprint": "740785c094d72164f876ebd158a8038a7f54d0140cde3d131ab32b4c9b82db2b",
+      "PTBR": "<p align='center'><font color='#ED0000'>!!! AVISO !!! AVISO !!! AVISO !!! AVISO !!!</font>\r\nCorrupção detectada!\r\n<font color='#ED0000'>!!! AVISO !!! AVISO !!! AVISO !!! AVISO !!!</font></p>\r\nO Ship Vendor Framework detectou uma nave corrompida corrompendo sua sessão atual. ESTA SITUAÇÃO É IRRECUPERÁVEL.\r\n\r\nPor favor, faça uma captura de tela desta mensagem, tenha sua ordem de carregamento em mãos, e peça ajuda ao autor do Ship Vendor Framework. Os dados de contato estão no arquivo lisez-moi, e mais informações figuram na seção \"Dealing with Corruption\".\r\n\r\nID do mercador: %.0f\r\nID da nave: %.0f\r\nNível do jogador: %.0f\r\n\r\nO jogo agora vai fechar e voltar ao menu principal."
+    },
+    {
+      "id": "ShipVendorFramework.esm#MESG:0100090D:FULL:1",
+      "source_fingerprint": "d0e9050f7b4b7c4efceb442e7db39f6eec1776140293e337fbecda0105570e0c",
+      "PTBR": "SVF: Corrupção detectada"
+    },
+    {
+      "id": "ShipVendorFramework.esm#MESG:0100090D:NNAM:1",
+      "source_fingerprint": "c9909d2b48c6ac9c9076d5a6407f4bfd9e53378412820981ee282998f018b30d",
+      "PTBR": "Corrupção detectada"
+    },
+    {
+      "id": "ShipVendorFramework.esm#GPOF:01000896:NNAM:1",
+      "source_fingerprint": "525bd65e7d9234cab3ed4991e8e4bda2ded100264fe58ce2c04bc285442e0e12",
+      "PTBR": "    Serviços de naves de Eleos Retreat: Mín"
+    },
+    {
+      "id": "ShipVendorFramework.esm#GPOF:01000896:DNAM:1",
+      "source_fingerprint": "894d47f64795de3e28539c93364ba52e63a5e85d399ca4632c289f3ce7fcf2c7",
+      "PTBR": "<font color=\"#EDEDED\">OBSERVAÇÃO: se o valor desta opção for superior ao da opção \"Máx\" associada, o valor desta última será usado em seu lugar.</font>\n\nO número mínimo de naves na categoria \"aleatória\" que o técnico dos serviços de naves de Eleos Retreat tentará vender.\n\n<font color=\"#EDEDED\">4</font>: valor padrão desta opção."
+    },
+    {
+      "id": "ShipVendorFramework.esm#GPOF:010008E6:NNAM:1",
+      "source_fingerprint": "2d62662b8b0dc8e6f7c9d5d976a04f7384a56e8fd933d60316d3737e1b7908ee",
+      "PTBR": "  Mercadores de naves abastados"
+    },
+    {
+      "id": "ShipVendorFramework.esm#GPOF:010008E6:DNAM:1",
+      "source_fingerprint": "312d0f18b33ae588c68eb8a8400a01804887b1b5bee314096cc5e3aff266ead5",
+      "PTBR": "Determina se os vendedores de naves disporão de uma grande quantidade de créditos, regenerada cada vez que você acessar a interface de compra.\n\n<font color=\"#EDEDED\">DESATIVADO</font>: valor padrão desta opção."
+    },
+    {
+      "id": "ShipVendorFramework.esm#GPOF:0100093F:NNAM:1",
+      "source_fingerprint": "eccdecc817c959a98641f6176736a993c4cca962f11836d72626183d90d3762e",
+      "PTBR": "    [Atualização: Free Lanes]"
+    },
+    {
+      "id": "ShipVendorFramework.esm#GPOF:0100093F:DNAM:1",
+      "source_fingerprint": "5194941639c4919168b79455071eb2cc9aa55a8f52853e9f17243f4397e82181",
+      "PTBR": "Estas configurações só serão utilizadas quando a atualização Free Lanes e seu patch associado do Ship Vendor Framework estiverem ambos ativados.\r\n\r\nStatus atual: <font color=\"#ED0000\">Inativo</font>"
+    },
+    {
+      "id": "ShipVendorFramework.esm#GPOF:0100085F:NNAM:1",
+      "source_fingerprint": "168f6fd60c1459c3b59145337d5bf96447437bd1dfc0f3aaa3642f4afbc8aba2",
+      "PTBR": "    Serviços de naves de Hope Town: Máx"
+    },
+    {
+      "id": "ShipVendorFramework.esm#GPOF:0100085F:DNAM:1",
+      "source_fingerprint": "3576b98e7ab43be0467880084135f8232465dda3db78c084918613f9411cc7ec",
+      "PTBR": "<font color=\"#EDEDED\">OBSERVAÇÃO: se o valor desta opção for inferior ao da opção \"Mín\" associada, o valor desta última será usado em seu lugar.</font>\n\nO número máximo de naves na categoria \"aleatória\" que o técnico dos serviços de naves de Hope Town tentará vender.\n\n<font color=\"#EDEDED\">8</font>: valor padrão desta opção."
+    },
+    {
+      "id": "ShipVendorFramework.esm#GPOF:01000890:NNAM:1",
+      "source_fingerprint": "8bf9979fb8b7e61cb9fe7bffdd3fdf54ba3267f9ecceddad123c99aecbced9c2",
+      "PTBR": "    Serviços de naves de Vandor-3: Mín"
+    },
+    {
+      "id": "ShipVendorFramework.esm#GPOF:01000890:DNAM:1",
+      "source_fingerprint": "30b190a7dcfcfbe93fcea9f11b003a37d75f9799076624a503139f2a02e76347",
+      "PTBR": "<font color=\"#EDEDED\">OBSERVAÇÃO: se o valor desta opção for superior ao da opção \"Máx\" associada, o valor desta última será usado em seu lugar.</font>\n\nO número mínimo de naves na categoria \"aleatória\" que o técnico dos serviços de naves de Vandor-3 tentará vender.\n\n<font color=\"#EDEDED\">4</font>: valor padrão desta opção."
+    },
+    {
+      "id": "ShipVendorFramework.esm#GPOF:01000858:NNAM:1",
+      "source_fingerprint": "bcc196b3c4ca5c78ab367b1fd2f138c5b55b3fd42c2c7e002feadeec5acba579",
+      "PTBR": "    Serviços de naves de Eleos Retreat: Máx"
+    },
+    {
+      "id": "ShipVendorFramework.esm#GPOF:01000858:DNAM:1",
+      "source_fingerprint": "f645acb04b970cc1f922527b9491db64cdf8510824369b14eda0d17e1b1609c6",
+      "PTBR": "<font color=\"#EDEDED\">OBSERVAÇÃO: se o valor desta opção for inferior ao da opção \"Mín\" associada, o valor desta última será usado em seu lugar.</font>\n\nO número máximo de naves na categoria \"aleatória\" que o técnico dos serviços de naves de Eleos Retreat tentará vender.\n\n<font color=\"#EDEDED\">8</font>: valor padrão desta opção."
+    },
+    {
+      "id": "ShipVendorFramework.esm#GPOF:0100086C:NNAM:1",
+      "source_fingerprint": "c7051939cf53dda0a6f1cd847541bbbe563643d0dfe7696196b2670ebf4f3a0b",
+      "PTBR": "    Serviços de naves da Instalação de Mineração Imperial: Máx"
+    },
+    {
+      "id": "ShipVendorFramework.esm#GPOF:0100086C:DNAM:1",
+      "source_fingerprint": "e06ff67b614f0fcb810647bd43a03b300dc5280f0e29c168150a3ea5cffb285c",
+      "PTBR": "<font color=\"#EDEDED\">OBSERVAÇÃO: se o valor desta opção for inferior ao da opção \"Mín\" associada, o valor desta última será usado em seu lugar.</font>\n\nO número máximo de naves na categoria \"aleatória\" que o técnico dos serviços de naves da Instalação de Mineração Imperial tentará vender.\n\n<font color=\"#EDEDED\">8</font>: valor padrão desta opção."
+    },
+    {
+      "id": "ShipVendorFramework.esm#GPOF:01000008:NNAM:1",
+      "source_fingerprint": "c7e14f09a936ffa3e57bf09a18e2264ed0e025412a7c43633207b7a2ee749c92",
+      "PTBR": "    Jasmine Durand: Máx"
+    },
+    {
+      "id": "ShipVendorFramework.esm#GPOF:01000008:DNAM:1",
+      "source_fingerprint": "722873c69e59d0a926790b14c5eb2c82357269bfbcb99bcbe1a3826e633cb263",
+      "PTBR": "<font color=\"#EDEDED\">OBSERVAÇÃO: se o valor desta opção for inferior ao da opção \"Mín\" associada, o valor desta última será usado em seu lugar.</font>\n\nO número máximo de naves na categoria \"aleatória\" que Jasmine Durand tentará vender.\n\n<font color=\"#EDEDED\">8</font>: valor padrão desta opção."
+    }
+  ]
+}

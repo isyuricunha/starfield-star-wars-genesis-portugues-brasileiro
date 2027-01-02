@@ -1,0 +1,239 @@
+{"id": "Scripts/EAA_BSQModScript.pex#86", "PTBR": "Temos um fugitivo\u0001"}
+{"id": "Scripts/EAA_BSQModScript.pex#87", "PTBR": "Oh não, de novo não\u0001"}
+{"id": "Scripts/EAA_BSQModScript.pex#88", "PTBR": "O que é tudo isso\u0001"}
+{"id": "Scripts/EAA_BSQModScript.pex#89", "PTBR": "Pode correr, mas não vai se esconder\u0001"}
+{"id": "Scripts/EAA_BSQModScript.pex#90", "PTBR": "Vai se arrepender quando eu te pegar\u0001"}
+{"id": "Scripts/EAA_BSQModScript.pex#94", "PTBR": "Eventos de recompensas escaneadas desativados."}
+{"id": "Scripts/EAA_BSQModScript.pex#99", "PTBR": "Sim\u0001 Dinheiro fácil\u0001"}
+{"id": "Scripts/EAA_BSQModScript.pex#100", "PTBR": "Esse nem luta..."}
+{"id": "Scripts/EAA_BSQModScript.pex#101", "PTBR": "Sério\u0001 Um criminoso inteligente\u0001"}
+{"id": "Scripts/EAA_BSQModScript.pex#102", "PTBR": "Fácil demais..."}
+{"id": "Scripts/EAA_BSQModScript.pex#103", "PTBR": "Oh yeah... Fator de intimidação 10\u0001"}
+{"id": "Scripts/EAA_BSQModScript.pex#107", "PTBR": "Hora de tirar o lixo\u0001"}
+{"id": "Scripts/EAA_BSQModScript.pex#108", "PTBR": "Escolhi o dia errado para parar com o café\u0001"}
+{"id": "Scripts/EAA_BSQModScript.pex#109", "PTBR": "Yeah\u0001 Toma essa\u0001!!"}
+{"id": "Scripts/EAA_BSQModScript.pex#110", "PTBR": "Hasta la vista, baby\u0001"}
+{"id": "Scripts/EAA_BSQModScript.pex#111", "PTBR": "Bora\u0001"}
+{"id": "Scripts/EAA_BSQModScript.pex#170", "PTBR": "Alvo de recompensa na área\u0001"}
+{"id": "Scripts/EAA_BSQModScript.pex#181", "PTBR": "Vocês o mataram de medo\u0001"}
+{"id": "Scripts/EAA_BSQScanTester.pex#66", "PTBR": "Erro de probabilidade de aparecimento de recompensas detectado e corrigido\u0001"}
+{"id": "Scripts/EAA_BSQScanTester.pex#72", "PTBR": "Eventos principais ativados"}
+{"id": "Scripts/EAA_BSQScanTester.pex#75", "PTBR": "Eventos utilitários ativados"}
+{"id": "Scripts/EAA_BSQUtility.pex#91", "PTBR": "Erro de probabilidade de aparecimento de recompensas detectado e corrigido\u0001"}
+{"id": "Scripts/EAA_BSQUtility.pex#96", "PTBR": "Eventos do menu de configurações desativados."}
+{"id": "Scripts/EAA_BSQUtility.pex#97", "PTBR": "Eventos de recompensas de elite desativados."}
+{"id": "Scripts/EAA_BSQUtility.pex#104", "PTBR": "Eventos principais ativados"}
+{"id": "Scripts/ESOWNSHIPScript.pex#24", "PTBR": "Que a Força esteja com você."}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans0_010021D5.pex#20", "PTBR": "Concluído\u0001!!!!!"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans0_010021D5.pex#30", "PTBR": "Ataque a posto avançado iniciado\u0001"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans0_010021D5.pex#44", "PTBR": "Recuperem seus recursos\u0001"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans0_010021D6.pex#20", "PTBR": "Concluído\u0001!!!!!"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans0_010021D6.pex#30", "PTBR": "Ataque a posto avançado iniciado\u0001"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans0_010021D6.pex#44", "PTBR": "Recuperem seus recursos\u0001"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000011.pex#20", "PTBR": "Concluído\u0001!!!!!"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000011.pex#35", "PTBR": "Recuperem seus recursos\u0001"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000011.pex#39", "PTBR": "Ataque a posto avançado iniciado\u0001"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000012.pex#20", "PTBR": "Concluído\u0001!!!!!"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000012.pex#35", "PTBR": "Recuperem seus recursos\u0001"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000012.pex#46", "PTBR": "Ataque a posto avançado iniciado\u0001"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000013.pex#20", "PTBR": "Concluído\u0001!!!!!"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000013.pex#35", "PTBR": "Recuperem seus recursos\u0001"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000013.pex#40", "PTBR": "Ataque a posto avançado iniciado\u0001"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000014.pex#20", "PTBR": "Concluído\u0001!!!!!"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000014.pex#35", "PTBR": "Recuperem seus recursos\u0001"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000014.pex#43", "PTBR": "Ataque a posto avançado iniciado\u0001"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000015.pex#20", "PTBR": "Concluído\u0001!!!!!"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000015.pex#35", "PTBR": "Recuperem seus recursos\u0001"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__01000015.pex#46", "PTBR": "Ataque a posto avançado iniciado\u0001"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__0100218D.pex#20", "PTBR": "Concluído\u0001!!!!!"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__0100218D.pex#35", "PTBR": "Recuperem seus recursos\u0001"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__0100218D.pex#39", "PTBR": "Ataque a posto avançado iniciado\u0001"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__0100218E.pex#20", "PTBR": "Concluído\u0001!!!!!"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__0100218E.pex#35", "PTBR": "Recuperem seus recursos\u0001"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01Humans__0100218E.pex#40", "PTBR": "Ataque a posto avançado iniciado\u0001"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01_00341FCD.pex#20", "PTBR": "Concluído\u0001!!!!!"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01_00341FCD.pex#30", "PTBR": "Ataque a posto avançado iniciado\u0001"}
+{"id": "Scripts/Fragments/Quests/QF_SQ_OutpostAttack01_00341FCD.pex#44", "PTBR": "Recuperem seus recursos\u0001"}
+{"id": "Scripts/Fragments/Quests/QF__0100217E.pex#28", "PTBR": "Concluído\u0001!!!!!"}
+{"id": "Scripts/Fragments/Quests/QF__0100217E.pex#41", "PTBR": "Recuperem seus recursos\u0001"}
+{"id": "Scripts/Fragments/Quests/QF__0100217E.pex#51", "PTBR": "Ataque a posto avançado iniciado\u0001"}
+{"id": "Scripts/Fragments/Quests/QF__0100217F.pex#20", "PTBR": "Concluído\u0001!!!!!"}
+{"id": "Scripts/Fragments/Quests/QF__0100217F.pex#30", "PTBR": "Ataque a posto avançado iniciado\u0001"}
+{"id": "Scripts/Fragments/Quests/QF__0100217F.pex#44", "PTBR": "Recuperem seus recursos\u0001"}
+{"id": "Scripts/Huttslayer.pex#22", "PTBR": "Traje de Huttslayer disponível na loja!"}
+{"id": "Scripts/Huttslayer.pex#25", "PTBR": "Falha no traje de Huttslayer!"}
+{"id": "Scripts/JBC_LossLedger.pex#109", "PTBR": "Os homens de Jabba recuperaram 1 caixa de especiaria lacrada na sua nave."}
+{"id": "Scripts/JBC_LossLedger.pex#110", "PTBR": "Os homens de Jabba recuperaram "}
+{"id": "Scripts/JBC_LossLedger.pex#111", "PTBR": " caixas de especiaria lacrada na sua nave."}
+{"id": "Scripts/JBC_SmuggleJob.pex#107", "PTBR": "A carga de Jabba requer "}
+{"id": "Scripts/JBC_SmuggleJob.pex#108", "PTBR": " de capacidade de carga livre na sua nave principal."}
+{"id": "Scripts/JBC_SmuggleJob.pex#117", "PTBR": "A carga não pôde ser preparada. Nenhum contrato foi aceito."}
+{"id": "Scripts/JBC_SmuggleJob.pex#126", "PTBR": "A carga não pôde ser carregada. Nenhum pagamento nem progresso foram alterados."}
+{"id": "Scripts/JBC_SmuggleJob.pex#133", "PTBR": "Especiaria lacrada de Jabba: "}
+{"id": "Scripts/JBC_SmuggleJob.pex#134", "PTBR": " caixas carregadas, massa total "}
+{"id": "Scripts/JBC_SmuggleJob.pex#185", "PTBR": "A carga de Jabba foi perdida. Nenhum pagamento de entrega foi recebido."}
+{"id": "Scripts/Oola.pex#22", "PTBR": "Traje de Oola disponível na loja!"}
+{"id": "Scripts/Oola.pex#25", "PTBR": "Falha no traje de Oola!"}
+{"id": "SWNewGalaxy.esm#STDT:02000FE8:FULL:1", "PTBR": "Dathomir"}
+{"id": "SWNewGalaxy.esm#STDT:02000FE8:ANAM:1", "PTBR": "Dathomir"}
+{"id": "SWNewGalaxy.esm#STDT:02000FEF:FULL:1", "PTBR": "Kuat"}
+{"id": "SWNewGalaxy.esm#STDT:02000FEF:ANAM:1", "PTBR": "Kuat"}
+{"id": "SWNewGalaxy.esm#STDT:02000FF0:FULL:1", "PTBR": "Malastare"}
+{"id": "SWNewGalaxy.esm#STDT:02000FF0:ANAM:1", "PTBR": "Striar"}
+{"id": "SWNewGalaxy.esm#STDT:02000FF1:FULL:1", "PTBR": "Mustafar"}
+{"id": "SWNewGalaxy.esm#STDT:02000FF1:ANAM:1", "PTBR": "Priate"}
+{"id": "SWNewGalaxy.esm#STDT:02000FF2:FULL:1", "PTBR": "Mygeeto"}
+{"id": "SWNewGalaxy.esm#STDT:02000FF2:ANAM:1", "PTBR": "Malola"}
+{"id": "SWNewGalaxy.esm#STDT:02000FEE:FULL:1", "PTBR": "Kamino"}
+{"id": "SWNewGalaxy.esm#STDT:02000FEE:ANAM:1", "PTBR": "Kamino"}
+{"id": "SWNewGalaxy.esm#STDT:02000FF4:FULL:1", "PTBR": "Nevarro"}
+{"id": "SWNewGalaxy.esm#STDT:02000FF4:ANAM:1", "PTBR": "Nevarro"}
+{"id": "SWNewGalaxy.esm#STDT:02000FF5:FULL:1", "PTBR": "Polis"}
+{"id": "SWNewGalaxy.esm#STDT:02000FF5:ANAM:1", "PTBR": "Polis Massa"}
+{"id": "SWNewGalaxy.esm#STDT:02000FF6:FULL:1", "PTBR": "Raxus"}
+{"id": "SWNewGalaxy.esm#STDT:02000FF6:ANAM:1", "PTBR": "Raxus"}
+{"id": "SWNewGalaxy.esm#STDT:02000FF7:FULL:1", "PTBR": "Rhen Var"}
+{"id": "SWNewGalaxy.esm#STDT:02000FF7:ANAM:1", "PTBR": "Tobali"}
+{"id": "SWNewGalaxy.esm#STDT:02000FF8:FULL:1", "PTBR": "Ryloth"}
+{"id": "SWNewGalaxy.esm#STDT:02000FF8:ANAM:1", "PTBR": "Ryloth"}
+{"id": "SWNewGalaxy.esm#STDT:02000D16:FULL:1", "PTBR": "Gargon"}
+{"id": "SWNewGalaxy.esm#STDT:02000D16:ANAM:1", "PTBR": "Gargon"}
+{"id": "SWNewGalaxy.esm#STDT:02000FFA:FULL:1", "PTBR": "Toydar"}
+{"id": "SWNewGalaxy.esm#STDT:02000FFA:ANAM:1", "PTBR": "Toydar"}
+{"id": "SWNewGalaxy.esm#STDT:02000FFB:FULL:1", "PTBR": "Little Toydar"}
+{"id": "SWNewGalaxy.esm#STDT:02000FFB:ANAM:1", "PTBR": "Little Toydar"}
+{"id": "SWNewGalaxy.esm#STDT:02000FFC:FULL:1", "PTBR": "Y'Toub"}
+{"id": "SWNewGalaxy.esm#STDT:02000FFC:ANAM:1", "PTBR": "Y'Toub"}
+{"id": "SWNewGalaxy.esm#STDT:02000FFD:FULL:1", "PTBR": "Ziost"}
+{"id": "SWNewGalaxy.esm#STDT:02000FFD:ANAM:1", "PTBR": "Ziost"}
+{"id": "SW_DataSpike.esm#MISC:0000000A:FULL:1", "PTBR": "Pico de dados"}
+{"id": "Samantha Says - Dynamic Repair Bill.esm#MESG:0100081B:DESC:1", "PTBR": "Modifica dinamicamente o custo de reparos de naves com base nos danos sofridos. Consulte as Opções para personalizar o tipo de cálculo do custo de reparo e seu multiplicador.\n\nRequer um novo jogo ou New Game+ para ser ativado.\n\nVISÃO GERAL DO CÁLCULO\nVALOR FIXO: o custo de reparo estático padrão de 1.000 créditos. Este preço pode ser modificado pelo parâmetro Multiplicador de custo de reparo da nave.\nPORCENTAGEM: os custos de reparo são baseados na integridade restante do casco da sua nave, até 1.000 créditos por padrão. Uma nave totalmente danificada custará 1.000 créditos para reparar, enquanto uma nave meio danificada custará 500 créditos para reparar. O preço máximo pode ser modificado pelo parâmetro Multiplicador de custo de reparo da nave.\nBASEADO EM PONTOS: os custos de reparo aumentam por ponto de casco reparado, o que torna a manutenção de naves mais robustas mais cara. Reparar 300 pontos de dano no casco custará 900 créditos, enquanto reparar 1.000 pontos de dano no casco custará 3.000 créditos. O custo por ponto de dano no casco pode ser modificado pelo parâmetro Multiplicador de custo de reparo da nave.\n\nO custo mínimo para reparar sua nave será de 100 créditos, antes da aplicação do multiplicador de custo de reparo.\n\nDETALHES DO CÁLCULO\nVALOR FIXO = 1.000 * Multiplicador\nPORCENTAGEM = ( 1.000 - ( ( Casco restante * 1.000 ) / Casco máx. ) ) * Multiplicador\nBASEADO EM PONTOS = ( ( Casco máx. - Casco restante ) * 3 ) * Multiplicador"}
+{"id": "Samantha Says - Dynamic Repair Bill.esm#MESG:0100081B:FULL:1", "PTBR": "Fatura de reparo dinâmica"}
+{"id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000814:NNAM:1", "PTBR": "Multiplicador de reparo da nave"}
+{"id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000814:DNAM:1", "PTBR": "Define o multiplicador do custo de reparo."}
+{"id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000814:RESN:1", "PTBR": "x0,5"}
+{"id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000814:RESN:2", "PTBR": "x1"}
+{"id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000814:RESN:3", "PTBR": "x2"}
+{"id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000814:RESN:4", "PTBR": "x3"}
+{"id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000814:RESN:5", "PTBR": "x5"}
+{"id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000814:RESN:6", "PTBR": "x10"}
+{"id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000813:NNAM:1", "PTBR": "Cálculo de reparo da nave"}
+{"id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000813:DNAM:1", "PTBR": "Define como os custos de reparo da nave são calculados.\n\n{0}\n\n{1}\n\n{2}"}
+{"id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000813:VOVS:1", "PTBR": "{0}: custo de reparo fixo padrão."}
+{"id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000813:RESN:1", "PTBR": "VALOR FIXO"}
+{"id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000813:VOVS:2", "PTBR": "{0}: o custo de reparo depende da integridade do casco restante."}
+{"id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000813:RESN:2", "PTBR": "PORCENTAGEM"}
+{"id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000813:VOVS:3", "PTBR": "{0}: o custo de reparo aumenta com os pontos de dano no casco reparados."}
+{"id": "Samantha Says - Dynamic Repair Bill.esm#GPOF:01000813:RESN:3", "PTBR": "BASEADO EM PONTOS"}
+{"id": "Samantha Says - Dynamic Repair Bill.esm#GPOG:01000812:NNAM:1", "PTBR": "Fatura de reparo dinâmica"}
+{"id": "Shadow Collective.esm#ARMO:00066824:FULL:1", "PTBR": "Mochila a jato JT-12"}
+{"id": "Shadow Collective.esm#ARMO:00066824:FULL:2", "PTBR": "Entrada"}
+{"id": "Shadow Collective.esm#ARMO:00066825:FULL:1", "PTBR": "Mochila a jato Z6"}
+{"id": "Shadow Collective.esm#ARMO:00066825:FULL:2", "PTBR": "Entrada"}
+{"id": "Shadow Collective.esm#ARMO:00066828:FULL:1", "PTBR": "Armadura de supercomando"}
+{"id": "Shadow Collective.esm#ARMO:00066828:FULL:2", "PTBR": "Padrão"}
+{"id": "Shadow Collective.esm#ARMO:00066829:FULL:1", "PTBR": "Capacete de supercomando"}
+{"id": "Shadow Collective.esm#ARMO:0016D50B:FULL:1", "PTBR": "Traje de voo mandaloriano"}
+{"id": "Shadow Collective.esm#ARMO:0022766B:FULL:1", "PTBR": "Traje de voo mandaloriano"}
+{"id": "Shadow Collective.esm#ARMO:03000879:FULL:1", "PTBR": "Armadura de durasteel do Collectivo Sombrio"}
+{"id": "Shadow Collective.esm#ARMO:03000879:FULL:2", "PTBR": "Padrão"}
+{"id": "Shadow Collective.esm#ARMO:03000885:FULL:1", "PTBR": "Capacete de capanga do Collectivo Sombrio"}
+{"id": "Shadow Collective.esm#ARMO:03000889:FULL:1", "PTBR": "Capacete de atirador de elite do Collectivo Sombrio"}
+{"id": "Shadow Collective.esm#ARMO:0300088A:FULL:1", "PTBR": "Capacete de vanguarda do Collectivo Sombrio"}
+{"id": "Shadow Collective.esm#ARMO:0300088B:FULL:1", "PTBR": "Capacete de recruta mandaloriano"}
+{"id": "Shadow Collective.esm#ARMO:0300088C:FULL:1", "PTBR": "Armadura de durasteel do Collectivo Sombrio"}
+{"id": "Shadow Collective.esm#ARMO:0300088C:FULL:2", "PTBR": "Padrão"}
+{"id": "Shadow Collective.esm#ARMO:03000890:FULL:1", "PTBR": "Armadura de durasteel do Collectivo Sombrio"}
+{"id": "Shadow Collective.esm#ARMO:03000890:FULL:2", "PTBR": "Padrão"}
+{"id": "Shadow Collective.esm#ARMO:03000891:FULL:1", "PTBR": "Armadura de durasteel do Collectivo Sombrio"}
+{"id": "Shadow Collective.esm#ARMO:03000891:FULL:2", "PTBR": "Padrão"}
+{"id": "Shadow Collective.esm#NPC_:00006FE2:FULL:1", "PTBR": "Piloto"}
+{"id": "Shadow Collective.esm#NPC_:00009138:FULL:1", "PTBR": "Rook Kast"}
+{"id": "Shadow Collective.esm#NPC_:00009138:SHRT:1", "PTBR": "Kast"}
+{"id": "Shadow Collective.esm#NPC_:00010B38:FULL:1", "PTBR": "Bandido guaviano"}
+{"id": "Shadow Collective.esm#NPC_:00015399:FULL:1", "PTBR": "Gar Saxon"}
+{"id": "Shadow Collective.esm#NPC_:00015399:SHRT:1", "PTBR": "Saxon"}
+{"id": "Shadow Collective.esm#NPC_:0001539B:FULL:1", "PTBR": "Radley Jaso"}
+{"id": "Shadow Collective.esm#NPC_:0001539B:SHRT:1", "PTBR": "Radley"}
+{"id": "Shadow Collective.esm#NPC_:0001539E:FULL:1", "PTBR": "Jasmine Durand"}
+{"id": "Shadow Collective.esm#NPC_:0001539E:SHRT:1", "PTBR": "Jazz"}
+{"id": "Shadow Collective.esm#NPC_:0001539F:FULL:1", "PTBR": "Aludra Tahan"}
+{"id": "Shadow Collective.esm#NPC_:0001539F:SHRT:1", "PTBR": "Aludra"}
+{"id": "Shadow Collective.esm#NPC_:000153A1:FULL:1", "PTBR": "Bog"}
+{"id": "Shadow Collective.esm#NPC_:000153A1:SHRT:1", "PTBR": "Bog"}
+{"id": "Shadow Collective.esm#NPC_:00054328:FULL:1", "PTBR": "Caçador de recompensas"}
+{"id": "Shadow Collective.esm#NPC_:00054328:SHRT:1", "PTBR": "Caçador de recompensas"}
+{"id": "Shadow Collective.esm#NPC_:00054329:FULL:1", "PTBR": "Mercenário guaviano"}
+{"id": "Shadow Collective.esm#NPC_:00054329:SHRT:1", "PTBR": "Mercenário guaviano"}
+{"id": "Shadow Collective.esm#NPC_:000BDA76:FULL:1", "PTBR": "Tripulação do Collectivo Sombrio"}
+{"id": "Shadow Collective.esm#NPC_:0012D02E:FULL:1", "PTBR": "Lenda do Collectivo Sombrio"}
+{"id": "Shadow Collective.esm#NPC_:0012D030:FULL:1", "PTBR": "Escoriador guaviano"}
+{"id": "Shadow Collective.esm#NPC_:0012D031:FULL:1", "PTBR": "Degolador guaviano"}
+{"id": "Shadow Collective.esm#NPC_:0012D032:FULL:1", "PTBR": "Saqueador do Collectivo Sombrio"}
+{"id": "Shadow Collective.esm#NPC_:0012D033:FULL:1", "PTBR": "Pilhador guaviano"}
+{"id": "Shadow Collective.esm#NPC_:0012D034:FULL:1", "PTBR": "Corsário guaviano"}
+{"id": "Shadow Collective.esm#NPC_:001336E0:SHRT:1", "PTBR": "Recruta"}
+{"id": "Shadow Collective.esm#NPC_:001336ED:SHRT:1", "PTBR": "Supercomando"}
+{"id": "Shadow Collective.esm#NPC_:001336EF:SHRT:1", "PTBR": "Supercomando"}
+{"id": "Shadow Collective.esm#NPC_:0015E25D:FULL:1", "PTBR": "Pilhador guaviano"}
+{"id": "Shadow Collective.esm#NPC_:0015E260:FULL:1", "PTBR": "Corsário guaviano"}
+{"id": "Shadow Collective.esm#NPC_:0015E261:FULL:1", "PTBR": "Escoriador guaviano"}
+{"id": "Shadow Collective.esm#NPC_:0015E262:FULL:1", "PTBR": "Mercenário guaviano"}
+{"id": "Shadow Collective.esm#NPC_:0015E263:SHRT:1", "PTBR": "Supercomando"}
+{"id": "Shadow Collective.esm#NPC_:0015E264:FULL:1", "PTBR": "Degolador guaviano"}
+{"id": "Shadow Collective.esm#NPC_:00168A8C:FULL:1", "PTBR": "Sistema de controle"}
+{"id": "Shadow Collective.esm#NPC_:001C2002:FULL:1", "PTBR": "Degolador guaviano"}
+{"id": "Shadow Collective.esm#NPC_:001C2002:SHRT:1", "PTBR": "Degolador guaviano"}
+{"id": "Shadow Collective.esm#NPC_:001C2006:FULL:1", "PTBR": "Corsário guaviano"}
+{"id": "Shadow Collective.esm#NPC_:001C2006:SHRT:1", "PTBR": "Corsário guaviano"}
+{"id": "Shadow Collective.esm#NPC_:001C2248:FULL:1", "PTBR": "Saqueador do Collectivo Sombrio"}
+{"id": "Shadow Collective.esm#NPC_:001C2248:SHRT:1", "PTBR": "Saqueador do Collectivo Sombrio"}
+{"id": "Shadow Collective.esm#NPC_:001C224E:SHRT:1", "PTBR": "Capanga"}
+{"id": "Shadow Collective.esm#NPC_:001F25C4:FULL:1", "PTBR": "Jasper Kryx"}
+{"id": "Shadow Collective.esm#NPC_:002C8FE1:SHRT:1", "PTBR": "Supercomando"}
+{"id": "Ship Power Fix.esm#AVIF:01000801:FULL:1", "PTBR": "Potência memorizada do hiperpropulsor"}
+{"id": "Ship Power Fix.esm#AVIF:01000802:FULL:1", "PTBR": "Potência memorizada do motor"}
+{"id": "Ship Power Fix.esm#AVIF:01000803:FULL:1", "PTBR": "Potência memorizada do escudo"}
+{"id": "Ship Power Fix.esm#AVIF:01000804:FULL:1", "PTBR": "Potência memorizada da arma 1"}
+{"id": "Ship Power Fix.esm#AVIF:01000805:FULL:1", "PTBR": "Potência memorizada da arma 2"}
+{"id": "Ship Power Fix.esm#AVIF:01000806:FULL:1", "PTBR": "Potência memorizada da arma 3"}
+{"id": "Ship Power Fix.esm#AVIF:01000807:FULL:1", "PTBR": "Inicializado"}
+{"id": "ShipVendorFramework.esm#QUST:00143472:FULL:1", "PTBR": "Cobertura pós-missão do Collectivo Sombrio"}
+{"id": "ShipVendorFramework.esm#INFO:010008F6:NAM1:1", "PTBR": "Mostre-me essas naves que você tem à venda."}
+{"id": "ShipVendorFramework.esm#INFO:010008F8:NAM1:1", "PTBR": "Bem, vamos ver do que você precisa."}
+{"id": "ShipVendorFramework.esm#INFO:010008FE:NAM1:1", "PTBR": "Vamos ver o que podemos fazer por você."}
+{"id": "ShipVendorFramework.esm#INFO:010008FD:NAM1:1", "PTBR": "Faremos todo o possível."}
+{"id": "ShipVendorFramework.esm#MESG:010008E7:DESC:1", "PTBR": "mercador de naves pronto"}
+{"id": "ShipVendorFramework.esm#MESG:010008E7:FULL:1", "PTBR": "Ship Vendor Framework: mercador pronto"}
+{"id": "ShipVendorFramework.esm#MESG:010008E7:NNAM:1", "PTBR": "Mercador pronto"}
+{"id": "ShipVendorFramework.esm#MESG:010008F3:DESC:1", "PTBR": "criando naves em andamento, por favor aguarde..."}
+{"id": "ShipVendorFramework.esm#MESG:010008F3:FULL:1", "PTBR": "Ship Vendor Framework: mercador não pronto"}
+{"id": "ShipVendorFramework.esm#MESG:010008F3:NNAM:1", "PTBR": "Mercador não pronto"}
+{"id": "ShipVendorFramework.esm#MESG:010008FA:DESC:1", "PTBR": "Uma ou mais correspondências de vendedores estão definidas como Nenhuma. Isso provavelmente indica que os dados mudaram por algum motivo desconhecido.\r\n\r\nTrata-se de um erro crítico e o Ship Vendor Framework não funcionará corretamente no estado atual. Recomenda-se parar de jogar até que o problema seja corrigido.\r\n\r\nAnote sua ordem de carregamento e peça ajuda ao autor na página do Nexus Mods. A URL está no arquivo readme deste mod. Se estiver no PC, por favor, também envie seus logs. Mais informações estão disponíveis no readme."}
+{"id": "ShipVendorFramework.esm#MESG:010008FA:FULL:1", "PTBR": "Erro crítico do Ship Vendor Framework"}
+{"id": "ShipVendorFramework.esm#MESG:010008FA:NNAM:1", "PTBR": "Erro crítico SVF"}
+{"id": "ShipVendorFramework.esm#MESG:010008FB:DESC:1", "PTBR": "Uma ou mais listas de ponteiros de correspondência de vendedores estão vazias. Isso geralmente se deve a informações de correspondência SVF incompletas em um dos seus mods carregados.\r\n\r\nVocê pode continuar jogando, mas um ou mais vendedores correm o risco de não funcionar corretamente. Recomenda-se parar de jogar até que o problema seja corrigido.\r\n\r\nAnote sua ordem de carregamento e peça ajuda ao autor na página do Nexus Mods. A URL está no arquivo readme deste mod. Se estiver no PC, por favor, também envie seus logs. Mais informações estão disponíveis no readme."}
+{"id": "ShipVendorFramework.esm#MESG:010008FB:FULL:1", "PTBR": "Erro do Ship Vendor Framework"}
+{"id": "ShipVendorFramework.esm#MESG:010008FB:NNAM:1", "PTBR": "Erro SVF"}
+{"id": "ShipVendorFramework.esm#MESG:010008FC:DESC:1", "PTBR": "Uma inconsistência no número de entradas de correspondência de vendedores foi detectada. Isso geralmente se deve a informações de correspondência SVF incompletas em um dos seus mods carregados.\r\n\r\nTrata-se de um erro crítico e o Ship Vendor Framework não funcionará corretamente no estado atual. Recomenda-se parar de jogar até que o problema seja corrigido.\r\n\r\nAnote sua ordem de carregamento e peça ajuda ao autor na página do Nexus Mods. A URL está no arquivo readme deste mod. Se estiver no PC, por favor, também envie seus logs. Mais informações estão disponíveis no readme."}
+{"id": "ShipVendorFramework.esm#MESG:010008FC:FULL:1", "PTBR": "Erro crítico do Ship Vendor Framework"}
+{"id": "ShipVendorFramework.esm#MESG:010008FC:NNAM:1", "PTBR": "Erro crítico SVF"}
+{"id": "ShipVendorFramework.esm#MESG:0100090D:DESC:1", "PTBR": "<p align='center'><font color='#ED0000'>!!! AVISO !!! AVISO !!! AVISO !!! AVISO !!!</font>\r\nCorrupção detectada!\r\n<font color='#ED0000'>!!! AVISO !!! AVISO !!! AVISO !!! AVISO !!!</font></p>\r\nO Ship Vendor Framework detectou uma nave corrompida corrompendo sua sessão atual. ESTA SITUAÇÃO É IRRECUPERÁVEL.\r\n\r\nPor favor, faça uma captura de tela desta mensagem, tenha sua ordem de carregamento em mãos, e peça ajuda ao autor do Ship Vendor Framework. Os dados de contato estão no arquivo lisez-moi, e mais informações figuram na seção \"Dealing with Corruption\".\r\n\r\nID do mercador: %.0f\r\nID da nave: %.0f\r\nNível do jogador: %.0f\r\n\r\nO jogo agora vai fechar e voltar ao menu principal."}
+{"id": "ShipVendorFramework.esm#MESG:0100090D:FULL:1", "PTBR": "SVF: Corrupção detectada"}
+{"id": "ShipVendorFramework.esm#MESG:0100090D:NNAM:1", "PTBR": "Corrupção detectada"}
+{"id": "ShipVendorFramework.esm#GPOF:01000896:NNAM:1", "PTBR": "    Serviços de naves de Eleos Retreat: Mín"}
+{"id": "ShipVendorFramework.esm#GPOF:01000896:DNAM:1", "PTBR": "<font color=\"#EDEDED\">OBSERVAÇÃO: se o valor desta opção for superior ao da opção \"Máx\" associada, o valor desta última será usado em seu lugar.</font>\r\n\r\nO número mínimo de naves na categoria \"aleatória\" que o técnico dos serviços de naves de Eleos Retreat tentará vender.\r\n\r\n<font color=\"#EDEDED\">4</font>: valor padrão desta opção."}
+{"id": "ShipVendorFramework.esm#GPOF:010008E6:NNAM:1", "PTBR": "  Mercadores de naves abastados"}
+{"id": "ShipVendorFramework.esm#GPOF:010008E6:DNAM:1", "PTBR": "Determina se os mercadores de naves disporão de uma grande quantidade de créditos, regenerada cada vez que você acessar a interface de compra.\r\n\r\n<font color=\"#EDEDED\">DESATIVADO</font>: valor padrão desta opção."}
+{"id": "ShipVendorFramework.esm#GPOF:0100093F:NNAM:1", "PTBR": "    [Atualização: Free Lanes]"}
+{"id": "ShipVendorFramework.esm#GPOF:0100093F:DNAM:1", "PTBR": "Estas configurações só serão utilizadas quando a atualização Free Lanes e seu patch associado do Ship Vendor Framework estiverem ambos ativados.\r\n\r\nStatus atual: <font color=\"#ED0000\">Inativo</font>"}
+{"id": "ShipVendorFramework.esm#GPOF:0100085F:NNAM:1", "PTBR": "    Serviços de naves de Hope Town: Máx"}
+{"id": "ShipVendorFramework.esm#GPOF:0100085F:DNAM:1", "PTBR": "<font color=\"#EDEDED\">OBSERVAÇÃO: se o valor desta opção for inferior ao da opção \"Mín\" associada, o valor desta última será usado em seu lugar.</font>\r\n\r\nO número máximo de naves na categoria \"aleatória\" que o técnico dos serviços de naves de Hope Town tentará vender.\r\n\r\n<font color=\"#EDEDED\">8</font>: valor padrão desta opção."}
+{"id": "ShipVendorFramework.esm#GPOF:01000890:NNAM:1", "PTBR": "    Serviços de naves de Vandor-3: Mín"}
+{"id": "ShipVendorFramework.esm#GPOF:01000890:DNAM:1", "PTBR": "<font color=\"#EDEDED\">OBSERVAÇÃO: se o valor desta opção for superior ao da opção \"Máx\" associada, o valor desta última será usado em seu lugar.</font>\r\n\r\nO número mínimo de naves na categoria \"aleatória\" que o técnico dos serviços de naves de Vandor-3 tentará vender.\r\n\r\n<font color=\"#EDEDED\">4</font>: valor padrão desta opção."}
+{"id": "ShipVendorFramework.esm#GPOF:01000858:NNAM:1", "PTBR": "    Serviços de naves de Eleos Retreat: Máx"}
+{"id": "ShipVendorFramework.esm#GPOF:01000858:DNAM:1", "PTBR": "<font color=\"#EDEDED\">OBSERVAÇÃO: se o valor desta opção for inferior ao da opção \"Mín\" associada, o valor desta última será usado em seu lugar.</font>\r\n\r\nO número máximo de naves na categoria \"aleatória\" que o técnico dos serviços de naves de Eleos Retreat tentará vender.\r\n\r\n<font color=\"#EDEDED\">8</font>: valor padrão desta opção."}
+{"id": "ShipVendorFramework.esm#GPOF:0100086C:NNAM:1", "PTBR": "    Serviços de naves da Instalação de Mineração Imperial: Máx"}
+{"id": "ShipVendorFramework.esm#GPOF:0100086C:DNAM:1", "PTBR": "<font color=\"#EDEDED\">OBSERVAÇÃO: se o valor desta opção for inferior ao da opção \"Mín\" associada, o valor desta última será usado em seu lugar.</font>\r\n\r\nO número máximo de naves na categoria \"aleatória\" que o técnico dos serviços de naves da Instalação de Mineração Imperial tentará vender.\r\n\r\n<font color=\"#EDEDED\">8</font>: valor padrão desta opção."}
+{"id": "ShipVendorFramework.esm#GPOF:01000008:NNAM:1", "PTBR": "    Jasmine Durand: Máx"}
+{"id": "ShipVendorFramework.esm#GPOF:01000008:DNAM:1", "PTBR": "<font color=\"#EDEDED\">OBSERVAÇÃO: se o valor desta opção for inferior ao da opção \"Mín\" associada, o valor desta última será usado em seu lugar.</font>\r\n\r\nO número máximo de naves na categoria \"aleatória\" que Jasmine Durand tentará vender.\r\n\r\n<font color=\"#EDEDED\">8</font>: valor padrão desta opção."}
